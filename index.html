@@ -2477,19 +2477,21 @@ body>header .dex-nav a[aria-current=page]{color:inherit;font-weight:700}
 body>header .dex-nav a[aria-current=page]::after{content:"";position:absolute;left:0;right:0;top:auto;bottom:2px;width:auto;height:2px;background:currentColor;transform:none}
 body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{color:inherit;opacity:.68}
 }
-/* Desktop nav: angular indicator slides to the hovered link; brief RGB glitch on hover (2026-12). */
+/* Desktop nav: fixed block marks the current page; a light angular block follows the pointer and
+   fades out in place on leave; brief RGB glitch on hover (2026-12). */
 @media(min-width:761px){
 body>header .dex-nav{position:relative;inset:auto;isolation:isolate}
-body>header .dex-nav a,body>header .dex-nav.is-open a{z-index:1;padding:8px 2px;transition:color .22s ease}
-body>header .dex-nav a[aria-current=page]::after{display:none}
-body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{opacity:1}
-body>header .dex-nav a.is-lit{color:var(--nav-inverse,#fcee09)}
-.dex-nav-indicator{position:absolute;z-index:0;left:0;top:50%;width:var(--w,0px);height:34px;translate:var(--x,0px) -50%;background:currentColor;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%);opacity:0;pointer-events:none;transition:translate .42s cubic-bezier(.2,.85,.25,1),width .42s cubic-bezier(.2,.85,.25,1),opacity .2s ease}
-.dex-nav-indicator.no-anim{transition:none}
+body>header .dex-nav a,body>header .dex-nav.is-open a{z-index:1;padding:8px 2px}
+body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{opacity:1;color:inherit}
+body>header .dex-nav a[aria-current=page]{color:var(--nav-inverse,#fcee09)}
+body>header .dex-nav a[aria-current=page]::after{content:"";display:block;position:absolute;z-index:-1;inset:0 -12px;width:auto;height:auto;left:-12px;right:-12px;top:0;bottom:0;background:var(--nav-ink,#151515);clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%);transform:none}
+.dex-nav-indicator{position:absolute;z-index:0;left:0;top:50%;width:var(--w,0px);height:34px;translate:var(--x,0px) -50%;background:currentColor;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%);opacity:0;pointer-events:none;transition:translate .38s cubic-bezier(.2,.85,.25,1),width .38s cubic-bezier(.2,.85,.25,1),opacity .2s ease}
+.dex-nav-indicator.on{opacity:.13}
+.dex-nav-indicator.no-anim{transition:opacity .2s ease}
 body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
 @keyframes dexNavGlitch{0%{text-shadow:2px 0 #ff465d,-2px 0 #41d9ca;translate:1px 0}25%{text-shadow:-2px 0 #ff465d,2px 0 #41d9ca;translate:-1px 0}50%{text-shadow:1px 0 #ff465d,-1px 0 #41d9ca;translate:0 0}75%{text-shadow:none;translate:0 0}100%{text-shadow:none;translate:0 0}}
 }
-@media(min-width:761px) and (prefers-reduced-motion:reduce){.dex-nav-indicator{transition:none}body>header .dex-nav a.nav-glitch{animation:none}}
+@media(min-width:761px) and (prefers-reduced-motion:reduce){.dex-nav-indicator,.dex-nav-indicator.no-anim{transition:none}body>header .dex-nav a.nav-glitch{animation:none}}
 /* Pack opening: weightier flip, rarity-tiered reveal, price under each card (2026-12). */
 #draw-dialog #pack-grid .pack-card.revealed .hero-flip{animation:dexPackTurn .48s cubic-bezier(.25,.75,.2,1) both}
 @keyframes dexPackTurn{from{transform:rotateY(180deg)}to{transform:rotateY(0)}}
@@ -3221,13 +3223,16 @@ body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
         function rankingUrl(view,extras={}){const p=new URLSearchParams(extras);if(view!=='home')p.set('view',view);if(rankDev)p.set('dev','1');return './'+(p.size?'?'+p:'')}
         document.querySelectorAll('.dex-nav a').forEach(a=>{a.href=rankingUrl(a.dataset.view);if(a.dataset.view===rankView)a.setAttribute('aria-current','page')});
         const menuToggle=document.querySelector('.dex-menu-toggle'),mainNav=$('dex-nav');const mobileNav=matchMedia('(max-width:760px)');mainNav.inert=mobileNav.matches;mobileNav.addEventListener('change',()=>setMenu(false));function setMenu(open){mainNav.inert=mobileNav.matches&&!open;mainNav.classList.toggle('is-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'關閉主選單':'開啟主選單')}menuToggle.onclick=()=>setMenu(menuToggle.getAttribute('aria-expanded')!=='true');mainNav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});document.addEventListener('pointerdown',e=>{if(!menuToggle.contains(e.target)&&!mainNav.contains(e.target))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){setMenu(false);menuToggle.focus()}});matchMedia('(max-width:760px)').addEventListener('change',()=>setMenu(false));
-        (()=>{const nav=mainNav,links=[...nav.querySelectorAll('a')],current=links.find(a=>a.getAttribute('aria-current')==='page'),desktop=matchMedia('(min-width:761px)'),header=nav.closest('header');let ind=null;
+        // Desktop nav: the current page keeps a fixed block; a lighter block follows the pointer between
+        // links and fades out in place when the pointer leaves (it never travels back to another link).
+        (()=>{const nav=mainNav,links=[...nav.querySelectorAll('a')],desktop=matchMedia('(min-width:761px)'),header=nav.closest('header');let ind=null;
             function inkFor(){const bg=getComputedStyle(header).backgroundColor,m=bg.match(/[\d.]+/g);return m&&(m[3]===undefined||Number(m[3])>.5)?bg:'#181a1e'}
-            function moveTo(a,instant){if(!ind)return;links.forEach(l=>l.classList.toggle('is-lit',l===a));if(!a){ind.style.opacity='0';return}const r=a.getBoundingClientRect(),n=nav.getBoundingClientRect();if(instant)ind.classList.add('no-anim');ind.style.setProperty('--x',(r.left-n.left-12)+'px');ind.style.setProperty('--w',(r.width+24)+'px');ind.style.opacity='1';if(instant){void ind.offsetWidth;ind.classList.remove('no-anim')}}
-            function sync(){if(desktop.matches){if(!ind){ind=document.createElement('span');ind.className='dex-nav-indicator';ind.setAttribute('aria-hidden','true');nav.append(ind)}nav.style.setProperty('--nav-inverse',inkFor());moveTo(current,true)}else if(ind){ind.remove();ind=null;links.forEach(l=>l.classList.remove('is-lit'))}}
-            links.forEach(a=>{a.addEventListener('pointerenter',()=>{if(!ind)return;moveTo(a);a.classList.remove('nav-glitch');void a.offsetWidth;a.classList.add('nav-glitch')});a.addEventListener('animationend',()=>a.classList.remove('nav-glitch'));a.addEventListener('focus',()=>moveTo(a))});
-            nav.addEventListener('pointerleave',()=>moveTo(current));nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))moveTo(current)});
-            desktop.addEventListener('change',sync);addEventListener('resize',()=>{if(ind)moveTo(current,true)});document.fonts?.ready.then(sync);sync()})();
+            function show(a){if(!ind||!a)return;const r=a.getBoundingClientRect(),n=nav.getBoundingClientRect(),appearing=!ind.classList.contains('on');if(appearing)ind.classList.add('no-anim');ind.style.setProperty('--x',(r.left-n.left-12)+'px');ind.style.setProperty('--w',(r.width+24)+'px');if(appearing){void ind.offsetWidth;ind.classList.remove('no-anim')}ind.classList.add('on')}
+            function hide(){ind?.classList.remove('on')}
+            function sync(){if(desktop.matches){if(!ind){ind=document.createElement('span');ind.className='dex-nav-indicator';ind.setAttribute('aria-hidden','true');nav.append(ind)}nav.style.setProperty('--nav-inverse',inkFor());nav.style.setProperty('--nav-ink',getComputedStyle(nav).color)}else if(ind){ind.remove();ind=null}}
+            links.forEach(a=>{a.addEventListener('pointerenter',()=>{if(!ind)return;show(a);a.classList.remove('nav-glitch');void a.offsetWidth;a.classList.add('nav-glitch')});a.addEventListener('animationend',()=>a.classList.remove('nav-glitch'));a.addEventListener('focus',()=>show(a))});
+            nav.addEventListener('pointerleave',hide);nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))hide()});
+            desktop.addEventListener('change',sync);addEventListener('resize',hide);document.fonts?.ready.then(sync);sync()})();
         const ranking=$('market-ranking');if(rankView==='ranking'){ranking.hidden=false;document.title='CyberDEX — 價格排行'}
         function dataDateLabel(d){return /^\d{4}-\d{2}-\d{2}$/.test(d||'')?d.replaceAll('-','/'):''}
         function rankChange(code,p){const end=Date.parse(p.observedDate),target=end-30*86400000;if(!Number.isFinite(end))return null;const history=((rankEdition==='retail'?retailHistoryCards:historyCards)[code]||[]).filter(x=>Number.isFinite(x.usd)&&x.usd>0&&Math.abs(Date.parse(x.date)-target)<=7*86400000).sort((a,b)=>Math.abs(Date.parse(a.date)-target)-Math.abs(Date.parse(b.date)-target));return history.length?(p.usd/history[0].usd-1)*100:null}
