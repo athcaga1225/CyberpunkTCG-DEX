@@ -1,0 +1,74 @@
+name: Backfill price history from TCGCSV archives
+
+# Fills missing dates in price-history.json / retail-price-history.json from
+# TCGCSV's daily price archives, and refreshes current prices that are more
+# than 3 days old (Beta box toppers T001–T006). Existing observations are never
+# changed. Commits to the branch the workflow is run on, so it can be reviewed
+# on v2 before being run on main.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "First date (YYYY-MM-DD); empty = last N days"
+        required: false
+      end:
+        description: "Last date (YYYY-MM-DD); empty = yesterday (UTC)"
+        required: false
+      days:
+        description: "N days when start is empty"
+        default: "7"
+      dry_run:
+        description: "Report only, do not commit"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ensure 7-Zip
+        run: command -v 7z || (sudo apt-get update && sudo apt-get install -y p7zip-full)
+
+      - name: Backfill
+        env:
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          args=(--days "${DAYS:-7}")
+          [ -n "$START" ] && args+=(--start "$START")
+          [ -n "$END" ] && args+=(--end "$END")
+          [ "${{ inputs.dry_run }}" = "true" ] && args+=(--dry-run)
+          python scripts/backfill-tcgcsv-history.py "${args[@]}"
+
+      - name: Commit
+        if: ${{ !inputs.dry_run }}
+        run: |
+          files="prices.json retail-prices.json price-history.json retail-price-history.json"
+          if git diff --quiet -- $files; then echo "Nothing to add."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $files
+          git commit -m "data: backfill price history from TCGCSV archives"
+          branch="${GITHUB_REF_NAME}"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "$branch" && git push origin HEAD:"$branch" && exit 0
+            sleep 5
+          done
+          echo "Push failed after 3 attempts" >&2
+          exit 1
