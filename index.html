@@ -2548,7 +2548,7 @@ html.pack-view #draw-dialog #pack-results .pack-controls{position:fixed;left:0;r
 /* Tear stage: the pack itself has no halo (it vanished when the drag mesh took over). The light lives
    behind the pack instead: a slow breathing backlight that invites a tap/swipe, brightens while
    dragging, then hands off to the shockwave bloom on tear. */
-#draw-dialog #pack-stage.pack-selected .pack-art::after{width:min(600px,105vw);background:radial-gradient(circle,rgba(252,238,9,.5) 0%,rgba(252,238,9,.26) 24%,rgba(252,238,9,.08) 44%,transparent 62%)}
+#draw-dialog #pack-stage.pack-selected .pack-art::after{width:min(600px,105vw);background:radial-gradient(circle,rgba(255,255,255,.34) 0%,rgba(255,255,255,.16) 24%,rgba(255,255,255,.05) 44%,transparent 62%)}
 @media(prefers-reduced-motion:no-preference){
  #draw-dialog #pack-stage.pack-selected .pack-art:not(:has(#pack-wrapper.dragging)):not(:has(#pack-wrapper.torn))::after{animation:packBacklight 2.6s ease-in-out infinite}
 }
