@@ -1516,7 +1516,7 @@ header .brand{font-family:'Barlow Condensed',var(--dex-display);font-stretch:nor
 @media(min-width:761px){.dex-hero::before,html.pack-view #draw-dialog:has(#pack-stage:not([hidden]):not(.pack-selected))::before{background-image:none}.hero-slider-controls{left:12%}}
 @media(max-width:760px){.hero-art::before,#draw-dialog .slider-visual::before{background-image:none}}
 #draw-dialog #pack-stage.pack-selected #pack-wrapper{filter:none}
-#draw-dialog #pack-wrapper .pack-intact{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 0 9px #ffffff45) drop-shadow(0 0 20px #ffffff13) drop-shadow(0 7px 10px #0006)}
+#draw-dialog #pack-wrapper .pack-intact{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 7px 10px #0006)}
 #draw-dialog #pack-wrapper:not(.torn) .pack-emerging{display:none}
 #draw-dialog #pack-wrapper:not(.torn) .pack-top,#draw-dialog #pack-wrapper:not(.torn) .pack-body{display:none}
 #draw-dialog #pack-wrapper.torn .pack-intact{display:none}
@@ -2545,6 +2545,14 @@ html.pack-view #draw-dialog #pack-results .pack-controls{position:fixed;left:0;r
    drawn without antialiasing (jagged when rotated). A transparent outline grows the layer by 2px so
    the visible card edge sits inside the texture and gets smoothed. No mid-animation layer switch. */
 .hero-deck .hero-face{outline:2px solid transparent;outline-offset:0}
+/* Tear stage: the pack itself has no halo (it vanished when the drag mesh took over). The light lives
+   behind the pack instead: a slow breathing backlight that invites a tap/swipe, brightens while
+   dragging, then hands off to the shockwave bloom on tear. */
+#draw-dialog #pack-stage.pack-selected .pack-art::after{background:radial-gradient(circle,rgba(252,238,9,.24) 0%,rgba(252,238,9,.09) 30%,transparent 60%)}
+@media(prefers-reduced-motion:no-preference){
+ #draw-dialog #pack-stage.pack-selected .pack-art:not(:has(#pack-wrapper.dragging)):not(:has(#pack-wrapper.torn))::after{animation:packBacklight 2.6s ease-in-out infinite}
+}
+@keyframes packBacklight{0%,100%{opacity:.55;scale:.94}50%{opacity:1;scale:1.04}}
 </style>
 </head>
 
