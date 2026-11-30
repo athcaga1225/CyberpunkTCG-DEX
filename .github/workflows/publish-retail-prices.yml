@@ -1,6 +1,8 @@
 name: Publish verified Retail prices
 on:
   push:
+    branches:
+      - main
     paths:
       - '.github/workflows/publish-retail-prices.yml'
       - 'scripts/update-retail-prices.py'
@@ -15,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   retail:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
