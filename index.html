@@ -2458,6 +2458,16 @@ html.dex-detail-restoring .browser-toolbar{
   max-height:calc(100dvh - 48px);
  }
 }
+/* Readability + loading polish (2026-12). Follows DESIGN.md: 12px caption floor, 14px body; no visual restyle. */
+.browser-card small,.browser-rarity,.browser-price,.history-stats small,.pack-stats small,#pack-summary small,.draw-note,#draw-dialog .pack-card-label,#draw-dialog .pack-config,footer{font-size:12px}
+#result #pricenote,#result .market-fx-note .small,#result .market-fx-note .note,#history-note,#imgnote{font-size:12px;line-height:1.65}
+#result .links a#tcg,#result .links a#cataloglink,.links a#tcg,.links a#cataloglink{font-size:14px}
+@media(max-width:600px){.pack-card-label{font-size:12px}}
+.browser-art:has(>img):not(.art-loaded){background:linear-gradient(110deg,#17191c 30%,#23272c 50%,#17191c 70%) 0 0/250% 100%;animation:dexArtShimmer 1.4s linear infinite}
+.browser-art>img{opacity:0;transition:opacity .28s ease}
+.browser-art.art-loaded>img{opacity:1}
+@keyframes dexArtShimmer{to{background-position:-150% 0}}
+@media(prefers-reduced-motion:reduce){.browser-art:has(>img):not(.art-loaded){animation:none}.browser-art>img{transition:none}}
 </style>
 </head>
 
@@ -2696,7 +2706,7 @@ html.dex-detail-restoring .browser-toolbar{
             for(const [index,[code,entry]] of rows.slice(start,limit).entries()){
                 const tile=document.createElement('button');tile.type='button';tile.className='browser-card';tile.dataset.rarity=entry.rarity;tile.setAttribute('aria-label',code+' '+entry.name+'，'+entry.rarity+'，查看價格');if(append){tile.classList.add("browser-enter");tile.style.setProperty("--browser-delay",Math.min(index,23)*35+"ms")}
                 const art=document.createElement('span');art.className='browser-art';const record=activeEdition==='retail'?(retailIconicVerified[code]||retailImages[code]):activeSection==='starter'?{url:entry.imageUrl}:cardImages[code];
-                if(record?.url){const img=document.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';img.width=480;img.height=672;img.src=record.url;img.onerror=()=>{if(record.fallbackUrl&&img.src!==record.fallbackUrl){img.src=record.fallbackUrl;return}img.remove();art.textContent='卡圖待補'};art.append(img)}else art.textContent='卡圖待補';
+                if(record?.url){const img=document.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';img.width=480;img.height=672;img.onload=()=>art.classList.add('art-loaded');img.src=record.url;img.onerror=()=>{if(record.fallbackUrl&&img.src!==record.fallbackUrl){img.src=record.fallbackUrl;return}img.remove();art.classList.add('art-loaded');art.textContent='卡圖待補'};art.append(img)}else art.textContent='卡圖待補';
                 const title=document.createElement('strong'),meta=document.createElement('small'),price=document.createElement('span');const [primary,...secondary]=entry.name.split(':');title.textContent=primary;const subtitle=document.createElement('span');subtitle.className='browser-subtitle';subtitle.textContent=secondary.join(':').trim()||' ';const codeLabel=document.createElement('span'),rarity=document.createElement('span');codeLabel.textContent=code;rarity.className='browser-rarity';rarity.textContent=entry.rarity;meta.append(codeLabel,rarity);price.className='browser-price';if(Number.isFinite(market[code]?.usd)){const amount=document.createElement('strong'),nt=document.createElement('span');const prefix=document.createElement('span');prefix.className='browser-currency-prefix';prefix.textContent='$';amount.append(makeUsLabel(),prefix,document.createTextNode(fmtUSD(market[code].usd).replace(/^US\$|^\$/,'')));nt.dataset.browserUsd=String(market[code].usd);nt.textContent=currency(market[code].usd);price.append(amount,nt)}else price.textContent='尚無報價';
                 tile.append(art,title,subtitle,meta,price);tile.onclick=()=>openBrowserDetail(code,tile);grid.append(tile)
             }
