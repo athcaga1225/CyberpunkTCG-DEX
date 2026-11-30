@@ -1,6 +1,8 @@
 name: Publish complete Beta prices
 on:
   push:
+    branches:
+      - main
     paths:
       - '.github/workflows/publish-beta-prices.yml'
       - 'scripts/update-beta-prices.py'
@@ -12,6 +14,7 @@ permissions:
   contents: write
 jobs:
   prices:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

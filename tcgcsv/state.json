@@ -1,0 +1,9 @@
+{
+  "sourceUpdatedAt": "2026-11-29T20:06:01+0000",
+  "observedDate": "2026-11-29",
+  "requests": 9,
+  "counts": {
+    "beta": 178,
+    "retail": 178
+  }
+}

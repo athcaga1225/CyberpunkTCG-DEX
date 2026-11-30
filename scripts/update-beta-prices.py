@@ -24,43 +24,53 @@ def observed_date(day,month):
     if stamp>today+timedelta(days=1):
         stamp=calendar_date(today.year-1,month_no,int(day))
     return stamp.isoformat()
-for page in range(1,4):
-    url=GUIDE+("?page="+str(page) if page>1 else "")
-    response=session.get(url,timeout=25)
-    response.raise_for_status()
-    soup=BeautifulSoup(response.text,"html.parser")
-    anchors=soup.find_all("a",href=re.compile(r"^/card/\d+"))
-    print("PAGE",page,"CARD ROWS",len(anchors),flush=True)
-    for link in anchors:
-        title=link.get_text(" ",strip=True)
-        match=re.search(r"#\s*(B\d{3}[ab]?)\s+(.+?)\s+(IL|IS|IO|UC|C|R|E|S)\s+\$(\d+(?:\.\d+)?)\s+(Foil|Normal)\s+Updated\s+(\d+)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)",title,re.I)
-        if not match:
-            failures.append(("unparsed",title))
-            continue
-        code,source_name,rarity_code,usd,printing,day,month=match.groups()
-        code=code.upper()
-        card=catalog.get(code)
-        if not card:
-            failures.append(("unrecognized-card",code,source_name))
-            continue
-        expected=RARITY_CODES.get(card.get("rarity"))
-        if rarity_code.upper()!=expected:
-            failures.append(("rarity-conflict",code,rarity_code,expected))
-            continue
-        def norm(s):
-            s=re.sub(r"\((?:ISecret|ILegend|IO|Rare|Secret|Epic|Uncommon|Common|a|b)\)","",s,flags=re.I)
-            s=unicodedata.normalize("NFKD",s)
-            return "".join(c for c in s.lower() if c.isascii() and c.isalnum())
-        similarity=SequenceMatcher(None,norm(source_name),norm(card["name"])).ratio()
-        if similarity<0.86:
-            failures.append(("name-conflict",code,source_name,card["name"],round(similarity,3)))
-            continue
-        if code in results:
-            failures.append(("duplicate",code))
-            continue
-        date=observed_date(day,month)
-        href=link.get("href","")
-        results[code]={"usd":float(usd),"name":card["name"],"source":"ValueMyCard — TCGplayer US market reference","sourceUrl":BASE+href,"observedDate":date,"printing":"Welcome to Night City Beta "+code+" "+card["rarity"]+" "+printing,"condition":"Ungraded market reference"}
+# Re-fetch all guide pages when dynamic price sorting creates overlaps.
+# Keep full catalog validation; never publish a partial/inconsistent snapshot.
+for attempt in range(1,5):
+    results.clear()
+    failures.clear()
+    print("GUIDE PASS",attempt,flush=True)
+    for page in range(1,4):
+        url=GUIDE+("?page="+str(page) if page>1 else "")
+        response=session.get(url,timeout=25)
+        response.raise_for_status()
+        soup=BeautifulSoup(response.text,"html.parser")
+        anchors=soup.find_all("a",href=re.compile(r"^/card/\d+"))
+        print("PAGE",page,"CARD ROWS",len(anchors),flush=True)
+        for link in anchors:
+            title=link.get_text(" ",strip=True)
+            match=re.search(r"#\s*(B\d{3}[ab]?)\s+(.+?)\s+(IL|IS|IO|UC|C|R|E|S)\s+\$(\d+(?:\.\d+)?)\s+(Foil|Normal)\s+Updated\s+(\d+)\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)",title,re.I)
+            if not match:
+                failures.append(("unparsed",title))
+                continue
+            code,source_name,rarity_code,usd,printing,day,month=match.groups()
+            code=code.upper()
+            card=catalog.get(code)
+            if not card:
+                failures.append(("unrecognized-card",code,source_name))
+                continue
+            expected=RARITY_CODES.get(card.get("rarity"))
+            if rarity_code.upper()!=expected:
+                failures.append(("rarity-conflict",code,rarity_code,expected))
+                continue
+            def norm(s):
+                s=re.sub(r"\((?:ISecret|ILegend|IO|Rare|Secret|Epic|Uncommon|Common|a|b)\)","",s,flags=re.I)
+                s=unicodedata.normalize("NFKD",s)
+                return "".join(c for c in s.lower() if c.isascii() and c.isalnum())
+            similarity=SequenceMatcher(None,norm(source_name),norm(card["name"])).ratio()
+            if similarity<0.86:
+                failures.append(("name-conflict",code,source_name,card["name"],round(similarity,3)))
+                continue
+            if code in results:
+                # Dynamic sorting can overlap a card across consecutive pages.
+                # Keep the first individually verified observation in this pass.
+                continue
+            date=observed_date(day,month)
+            href=link.get("href","")
+            results[code]={"usd":float(usd),"name":card["name"],"source":"ValueMyCard — TCGplayer US market reference","sourceUrl":BASE+href,"observedDate":date,"printing":"Welcome to Night City Beta "+code+" "+card["rarity"]+" "+printing,"condition":"Ungraded market reference"}
+    expected_codes={code for code in catalog if code.startswith("B")}
+    if not failures and expected_codes==set(results):
+        break
 expected_codes={code for code in catalog if code.startswith("B")}
 missing=sorted(expected_codes-set(results))
 if failures or missing or len(results)!=172:
