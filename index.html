@@ -3534,7 +3534,9 @@ refreshRankingGlow();
  const schedule=()=>{if(!frame)frame=requestAnimationFrame(check)};
  window.addEventListener('scroll',schedule,{passive:true});
  header.addEventListener('focusin',show);
- window.addEventListener('resize',reset);
+ // iOS Safari resizes the viewport when its toolbars expand on scroll-up; don't treat that as a
+ // reason to reveal the header (ranking keeps it hidden until the top). Just re-baseline.
+ window.addEventListener('resize',()=>{last=Math.max(0,scrollY);direction=0;distance=0;if(!root.classList.contains('ranking-view')||scrollY<=header.offsetHeight)show()});
  window.addEventListener('pageshow',reset);
  const observer=new MutationObserver(reset);
  observer.observe(root,{attributes:true,attributeFilter:['class']});
