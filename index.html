@@ -2533,12 +2533,12 @@ html.pack-view:has(#pack-stage.pack-selected:not([hidden])) .pack-ambient,html.p
 #draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.torn)::after{animation:dexShockBloom .8s ease-out forwards}
 @keyframes dexShockBloom{0%{opacity:1;scale:.9;filter:brightness(1)}18%{opacity:1;scale:1.25;filter:brightness(3)}100%{opacity:.6;scale:1.6;filter:brightness(1)}}
 @media(prefers-reduced-motion:reduce){.pack-ambient{transition:none}#draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.torn)::before{display:none}#draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.torn)::after{animation:none}}
-/* Pack results on phones (2026-12): keep the actions in reach (no bar, buttons carry a shadow), and hide
+/* Pack results on phones (2026-12): actions pinned in a full-width bottom bar, and hide
    the card front until revealed (Safari can bleed a 1px edge of a back-facing, slightly scaled face). */
 #draw-dialog #pack-grid .pack-card:not(.revealed) .hero-front{visibility:hidden}
 @media(max-width:760px){
-html.pack-view #draw-dialog #pack-results .pack-controls{position:sticky;bottom:0;z-index:5;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
-html.pack-view #draw-dialog #pack-results .pack-controls button{filter:drop-shadow(0 6px 14px rgba(0,0,0,.65))}
+html.pack-view #draw-dialog #pack-results .pack-controls{position:sticky;bottom:0;z-index:5;isolation:isolate;padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+html.pack-view #draw-dialog #pack-results .pack-controls::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:rgba(12,14,17,.96);border-top:1px solid #2c3136;pointer-events:none}
 }
 </style>
 </head>
