@@ -2504,6 +2504,7 @@ body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
 #draw-dialog .pack-hit-fx{position:absolute;inset:0;z-index:3;border-radius:4.5%/3.2%;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.6) 50%,transparent 62%) no-repeat;background-size:250% 100%;background-position:150% 0;mix-blend-mode:screen;animation:dexHitSweep .85s .28s ease-out both}
 @keyframes dexHitSweep{from{background-position:150% 0;opacity:1}to{background-position:-60% 0;opacity:.2}}
 #draw-dialog .pack-hit-flash{position:fixed;inset:0;z-index:999;pointer-events:none;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--hit) 30%,transparent),transparent 62%);animation:dexGodFlash 1s ease-out both}
+@media(max-width:760px){#draw-dialog .pack-card-label:has(.pack-card-price){height:auto}}
 #draw-dialog .pack-card-price{display:block;margin-top:2px;color:#f4f4f4;font-weight:700;font-variant-numeric:tabular-nums}
 #draw-dialog .pack-card.hit-tier-2+.pack-card-label .pack-card-price,#draw-dialog .pack-card.hit-tier-3+.pack-card-label .pack-card-price{color:var(--hit)}
 @media(prefers-reduced-motion:reduce){#draw-dialog #pack-grid .pack-card.revealed .hero-flip,#draw-dialog #pack-grid .pack-card.is-charging,#draw-dialog #pack-grid .pack-card.hit-tier-2,#draw-dialog #pack-grid .pack-card.hit-tier-3{animation:none}#draw-dialog .pack-hit-fx,#draw-dialog .pack-hit-flash{display:none}}
