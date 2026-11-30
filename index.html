@@ -2515,6 +2515,18 @@ body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
 #market-ranking .ranking-row.ranking-row-enter{animation:dexRankRowIn .46s cubic-bezier(.2,.75,.25,1) var(--row-delay,0ms) both}
 @keyframes dexRankRowIn{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:reduce){#market-ranking .ranking-row.ranking-row-enter{animation:none}}
+/* Tear stage immersion (2026-12): seam guide on the real tear line (18%), spotlight behind the
+   pack that brightens while dragging, and a short jolt when the seal tears. Pack size unchanged. */
+#draw-dialog #pack-stage.pack-selected .pack-art::after{content:"";position:absolute;left:50%;top:50%;z-index:0;width:min(760px,90vw);aspect-ratio:1;translate:-50% -50%;pointer-events:none;background:radial-gradient(circle,rgba(252,238,9,.13) 0%,rgba(252,238,9,.05) 32%,transparent 62%);opacity:.75;transition:opacity .3s ease,scale .3s ease}
+#draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.dragging)::after{opacity:1;scale:1.08}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper{z-index:1}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper::before{content:"";position:absolute;z-index:6;left:2%;right:2%;top:calc(18% - 1px);height:2px;pointer-events:none;background:linear-gradient(90deg,#fcee09 calc(var(--tear-p,0)*100%),rgba(252,238,9,.55) calc(var(--tear-p,0)*100%)),linear-gradient(90deg,transparent 0,#fff 50%,transparent 100%);background-size:100% 100%,30% 100%;background-repeat:no-repeat;background-position:0 0,-40% 0;-webkit-mask:repeating-linear-gradient(90deg,#000 0 7px,transparent 7px 11px);mask:repeating-linear-gradient(90deg,#000 0 7px,transparent 7px 11px);filter:drop-shadow(0 0 4px rgba(252,238,9,.9));animation:dexSeamPulse 1.9s ease-in-out infinite;transition:opacity .2s ease}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper.dragging::before{animation:none;background-position:0 0,-40% 0}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper.torn::before,#draw-dialog #pack-stage.pack-selected #pack-wrapper.v3-approach::before,#draw-dialog #pack-stage.pack-selected #pack-wrapper:disabled::before{opacity:0;animation:none}
+@keyframes dexSeamPulse{0%{background-position:0 0,-40% 0}70%,100%{background-position:0 0,140% 0}}
+#draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.torn){animation:pickerIn .4s both,dexTearJolt .34s cubic-bezier(.3,.7,.4,1)}
+@keyframes dexTearJolt{0%{translate:0 0}25%{translate:3px -2px}50%{translate:-2px 1px}75%{translate:1px 0}100%{translate:0 0}}
+@media(prefers-reduced-motion:reduce){#draw-dialog #pack-stage.pack-selected #pack-wrapper::before{animation:none}#draw-dialog #pack-stage.pack-selected .pack-art:has(#pack-wrapper.torn){animation:none}#draw-dialog #pack-stage.pack-selected .pack-art::after{transition:none}}
 </style>
 </head>
 
@@ -3356,9 +3368,9 @@ let tearStart=null,suppressClick=false;
 stage.querySelector('.pack-art').addEventListener('pointerdown',e=>{if(!stage.classList.contains('pack-selected')||wrapper.disabled||e.isPrimary===false||(e.pointerType==='mouse'&&e.button!==0))return;tearStart={id:e.pointerId,x:e.clientX,y:e.clientY};suppressClick=false;if(wrapper.contains(e.target)){try{wrapper.setPointerCapture(e.pointerId)}catch{}}});
 function tearThreshold(){const desired=wrapper.clientWidth*.85;return Math.max(35,Math.min(desired,tearStart?innerWidth-tearStart.x-8:desired))}
 function dragProgress(dx){return Math.max(0,Math.min(.85,dx/tearThreshold()*.85))}
-function clearTear(){tearStart=null;wrapper.classList.remove('dragging');wrapper.style.removeProperty('--tear-x');stopFoil()}
-function completeTear(dx){const progress=dragProgress(dx);suppressClick=true;clearTear();openBooster(progress)}
-window.addEventListener('pointermove',e=>{if(!tearStart||e.pointerId!==tearStart.id||wrapper.disabled)return;const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;if((dx>5&&dx>Math.abs(dy)*1.15)||wrapper.classList.contains('dragging')){if(dx>=tearThreshold())completeTear(dx);else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){wrapper.classList.add('dragging');startFoil(dragProgress(dx),true)}}});
+function clearTear(){tearStart=null;wrapper.classList.remove('dragging');wrapper.style.removeProperty('--tear-x');wrapper.style.removeProperty('--tear-p');stopFoil()}
+function completeTear(dx){const progress=dragProgress(dx);suppressClick=true;clearTear();try{navigator.vibrate?.(18)}catch{}openBooster(progress)}
+window.addEventListener('pointermove',e=>{if(!tearStart||e.pointerId!==tearStart.id||wrapper.disabled)return;const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;if((dx>5&&dx>Math.abs(dy)*1.15)||wrapper.classList.contains('dragging')){if(dx>=tearThreshold())completeTear(dx);else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){wrapper.classList.add('dragging');wrapper.style.setProperty('--tear-p',(dragProgress(dx)/.85).toFixed(3));startFoil(dragProgress(dx),true)}}});
 function finishTear(e,cancelled=false){if(!tearStart||e.pointerId!==tearStart.id)return;const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;suppressClick=cancelled||wrapper.classList.contains('dragging')||Math.abs(dx)>8||Math.abs(dy)>8;if(!cancelled&&dx>=tearThreshold()&&dx>Math.abs(dy)*1.15){completeTear(dx);return}clearTear()}
 window.addEventListener('pointerup',e=>finishTear(e));window.addEventListener('pointercancel',e=>finishTear(e,true));wrapper.addEventListener('lostpointercapture',e=>finishTear(e,true));
 let wheelTear=0,wheelTimer=null;
