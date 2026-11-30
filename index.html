@@ -2479,7 +2479,7 @@ body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{color:inherit;
 }
 /* Desktop nav: angular indicator slides to the hovered link; brief RGB glitch on hover (2026-12). */
 @media(min-width:761px){
-body>header .dex-nav{position:relative;isolation:isolate}
+body>header .dex-nav{position:relative;inset:auto;isolation:isolate}
 body>header .dex-nav a,body>header .dex-nav.is-open a{z-index:1;padding:8px 2px;transition:color .22s ease}
 body>header .dex-nav a[aria-current=page]::after{display:none}
 body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{opacity:1}
