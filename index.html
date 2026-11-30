@@ -2477,21 +2477,17 @@ body>header .dex-nav a[aria-current=page]{color:inherit;font-weight:700}
 body>header .dex-nav a[aria-current=page]::after{content:"";position:absolute;left:0;right:0;top:auto;bottom:2px;width:auto;height:2px;background:currentColor;transform:none}
 body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{color:inherit;opacity:.68}
 }
-/* Desktop nav: fixed block marks the current page; a light angular block follows the pointer and
-   fades out in place on leave; brief RGB glitch on hover (2026-12). */
+/* Desktop nav: fixed block marks the current page; hover = brief RGB glitch on the text only (2026-12). */
 @media(min-width:761px){
 body>header .dex-nav{position:relative;inset:auto;isolation:isolate}
 body>header .dex-nav a,body>header .dex-nav.is-open a{z-index:1;padding:8px 2px}
 body>header .dex-nav a:hover,body>header .dex-nav a:focus-visible{opacity:1;color:inherit}
 body>header .dex-nav a[aria-current=page]{color:var(--nav-inverse,#fcee09)}
 body>header .dex-nav a[aria-current=page]::after{content:"";display:block;position:absolute;z-index:-1;inset:0 -12px;width:auto;height:auto;left:-12px;right:-12px;top:0;bottom:0;background:var(--nav-ink,#151515);clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%);transform:none}
-.dex-nav-indicator{position:absolute;z-index:0;left:0;top:50%;width:var(--w,0px);height:34px;translate:var(--x,0px) -50%;background:currentColor;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%);opacity:0;pointer-events:none;transition:translate .38s cubic-bezier(.2,.85,.25,1),width .38s cubic-bezier(.2,.85,.25,1),opacity .2s ease}
-.dex-nav-indicator.on{opacity:.13}
-.dex-nav-indicator.no-anim{transition:opacity .2s ease}
 body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
 @keyframes dexNavGlitch{0%{text-shadow:2px 0 #ff465d,-2px 0 #41d9ca;translate:1px 0}25%{text-shadow:-2px 0 #ff465d,2px 0 #41d9ca;translate:-1px 0}50%{text-shadow:1px 0 #ff465d,-1px 0 #41d9ca;translate:0 0}75%{text-shadow:none;translate:0 0}100%{text-shadow:none;translate:0 0}}
 }
-@media(min-width:761px) and (prefers-reduced-motion:reduce){.dex-nav-indicator,.dex-nav-indicator.no-anim{transition:none}body>header .dex-nav a.nav-glitch{animation:none}}
+@media(min-width:761px) and (prefers-reduced-motion:reduce){body>header .dex-nav a.nav-glitch{animation:none}}
 /* Pack opening: weightier flip, rarity-tiered reveal, price under each card (2026-12). */
 #draw-dialog #pack-grid .pack-card.revealed .hero-flip{animation:dexPackTurn .48s cubic-bezier(.25,.75,.2,1) both}
 @keyframes dexPackTurn{from{transform:rotateY(180deg)}to{transform:rotateY(0)}}
@@ -2510,6 +2506,11 @@ body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
 #draw-dialog .pack-card-price{display:block;margin-top:2px;color:#f4f4f4;font-weight:700;font-variant-numeric:tabular-nums}
 #draw-dialog .pack-card.hit-tier-2+.pack-card-label .pack-card-price,#draw-dialog .pack-card.hit-tier-3+.pack-card-label .pack-card-price{color:var(--hit)}
 @media(prefers-reduced-motion:reduce){#draw-dialog #pack-grid .pack-card.revealed .hero-flip,#draw-dialog #pack-grid .pack-card.is-charging,#draw-dialog #pack-grid .pack-card.hit-tier-2,#draw-dialog #pack-grid .pack-card.hit-tier-3{animation:none}#draw-dialog .pack-hit-fx,#draw-dialog .pack-hit-flash{display:none}}
+/* Pack landing: light follows the pointer across the foil (pack itself stays flat: 3D tilt was
+   disabled earlier because of Safari blur). Masked to the pack silhouette. (2026-12) */
+#draw-dialog .slider-pack-hit .slider-tilt::after{content:"";display:block;position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,35%),rgba(255,255,255,.42),rgba(255,255,255,.08) 22%,transparent 42%),linear-gradient(115deg,transparent 30%,rgba(65,217,202,.28) 44%,rgba(252,238,9,.24) 50%,rgba(255,70,93,.24) 56%,transparent 70%);background-size:100% 100%,260% 260%;background-position:0 0,var(--mx,50%) var(--my,50%);background-repeat:no-repeat;mix-blend-mode:screen;-webkit-mask-image:var(--pack-mask);mask-image:var(--pack-mask);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;opacity:0;transition:opacity .35s ease}
+#draw-dialog .slider-pack-hit .slider-tilt.is-tilting::after{opacity:.75}
+@media(prefers-reduced-motion:reduce){#draw-dialog .slider-pack-hit .slider-tilt::after{display:none}}
 </style>
 </head>
 
@@ -3223,16 +3224,12 @@ body>header .dex-nav a.nav-glitch{animation:dexNavGlitch .34s steps(1,end)}
         function rankingUrl(view,extras={}){const p=new URLSearchParams(extras);if(view!=='home')p.set('view',view);if(rankDev)p.set('dev','1');return './'+(p.size?'?'+p:'')}
         document.querySelectorAll('.dex-nav a').forEach(a=>{a.href=rankingUrl(a.dataset.view);if(a.dataset.view===rankView)a.setAttribute('aria-current','page')});
         const menuToggle=document.querySelector('.dex-menu-toggle'),mainNav=$('dex-nav');const mobileNav=matchMedia('(max-width:760px)');mainNav.inert=mobileNav.matches;mobileNav.addEventListener('change',()=>setMenu(false));function setMenu(open){mainNav.inert=mobileNav.matches&&!open;mainNav.classList.toggle('is-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'關閉主選單':'開啟主選單')}menuToggle.onclick=()=>setMenu(menuToggle.getAttribute('aria-expanded')!=='true');mainNav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});document.addEventListener('pointerdown',e=>{if(!menuToggle.contains(e.target)&&!mainNav.contains(e.target))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){setMenu(false);menuToggle.focus()}});matchMedia('(max-width:760px)').addEventListener('change',()=>setMenu(false));
-        // Desktop nav: the current page keeps a fixed block; a lighter block follows the pointer between
-        // links and fades out in place when the pointer leaves (it never travels back to another link).
-        (()=>{const nav=mainNav,links=[...nav.querySelectorAll('a')],desktop=matchMedia('(min-width:761px)'),header=nav.closest('header');let ind=null;
+        // Desktop nav: the current page keeps a fixed block; hovering a link only plays a short RGB glitch.
+        (()=>{const nav=mainNav,links=[...nav.querySelectorAll('a')],desktop=matchMedia('(min-width:761px)'),header=nav.closest('header');
             function inkFor(){const bg=getComputedStyle(header).backgroundColor,m=bg.match(/[\d.]+/g);return m&&(m[3]===undefined||Number(m[3])>.5)?bg:'#181a1e'}
-            function show(a){if(!ind||!a)return;const r=a.getBoundingClientRect(),n=nav.getBoundingClientRect(),appearing=!ind.classList.contains('on');if(appearing)ind.classList.add('no-anim');ind.style.setProperty('--x',(r.left-n.left-12)+'px');ind.style.setProperty('--w',(r.width+24)+'px');if(appearing){void ind.offsetWidth;ind.classList.remove('no-anim')}ind.classList.add('on')}
-            function hide(){ind?.classList.remove('on')}
-            function sync(){if(desktop.matches){if(!ind){ind=document.createElement('span');ind.className='dex-nav-indicator';ind.setAttribute('aria-hidden','true');nav.append(ind)}nav.style.setProperty('--nav-inverse',inkFor());nav.style.setProperty('--nav-ink',getComputedStyle(nav).color)}else if(ind){ind.remove();ind=null}}
-            links.forEach(a=>{a.addEventListener('pointerenter',()=>{if(!ind)return;show(a);a.classList.remove('nav-glitch');void a.offsetWidth;a.classList.add('nav-glitch')});a.addEventListener('animationend',()=>a.classList.remove('nav-glitch'));a.addEventListener('focus',()=>show(a))});
-            nav.addEventListener('pointerleave',hide);nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))hide()});
-            desktop.addEventListener('change',sync);addEventListener('resize',hide);document.fonts?.ready.then(sync);sync()})();
+            function sync(){if(!desktop.matches)return;nav.style.setProperty('--nav-inverse',inkFor());nav.style.setProperty('--nav-ink',getComputedStyle(nav).color)}
+            links.forEach(a=>{a.addEventListener('pointerenter',()=>{if(!desktop.matches)return;a.classList.remove('nav-glitch');void a.offsetWidth;a.classList.add('nav-glitch')});a.addEventListener('animationend',()=>a.classList.remove('nav-glitch'))});
+            desktop.addEventListener('change',sync);document.fonts?.ready.then(sync);sync()})();
         const ranking=$('market-ranking');if(rankView==='ranking'){ranking.hidden=false;document.title='CyberDEX — 價格排行'}
         function dataDateLabel(d){return /^\d{4}-\d{2}-\d{2}$/.test(d||'')?d.replaceAll('-','/'):''}
         function rankChange(code,p){const end=Date.parse(p.observedDate),target=end-30*86400000;if(!Number.isFinite(end))return null;const history=((rankEdition==='retail'?retailHistoryCards:historyCards)[code]||[]).filter(x=>Number.isFinite(x.usd)&&x.usd>0&&Math.abs(Date.parse(x.date)-target)<=7*86400000).sort((a,b)=>Math.abs(Date.parse(a.date)-target)-Math.abs(Date.parse(b.date)-target));return history.length?(p.usd/history[0].usd-1)*100:null}
@@ -3345,7 +3342,7 @@ picker.querySelector('.slider-art').addEventListener('pointerdown',e=>{if(e.poin
 picker.querySelector('.slider-art').addEventListener('pointerup',e=>{if(pickerTouch){const dx=e.clientX-pickerTouch.x,dy=e.clientY-pickerTouch.y;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3){pickerSwiped=true;renderPicker(pickerIndex+(dx<0?1:-1));setTimeout(()=>pickerSwiped=false,350)}pickerTouch=null}});
 picker.querySelector('.slider-art').addEventListener('pointercancel',()=>pickerTouch=null);const backPicker=stage.querySelector('.picker-back');dialog.querySelector('.draw-head').prepend(backPicker);backPicker.hidden=true;backPicker.onclick=()=>{if(!wrapper.disabled){backPicker.hidden=true;document.documentElement.classList.remove('pack-opening');reset()}};renderPicker(Math.max(0,editions.indexOf(activeEdition)),false);
 const tiltSurface=picker.querySelector('.slider-pack-hit'),tilt=picker.querySelector('.slider-tilt');
-function applyHoverTilt(e,target,rect,range=10){if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const clamp=v=>Math.max(-.5,Math.min(.5,v));const x=clamp((e.clientX-rect.left)/rect.width-.5),y=clamp((e.clientY-rect.top)/rect.height-.5);target.style.setProperty('--rx',(-y*range)+'deg');target.style.setProperty('--ry',(x*range)+'deg');target.classList.add('is-tilting')}
+function applyHoverTilt(e,target,rect,range=10){if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const clamp=v=>Math.max(-.5,Math.min(.5,v));const x=clamp((e.clientX-rect.left)/rect.width-.5),y=clamp((e.clientY-rect.top)/rect.height-.5);target.style.setProperty('--rx',(-y*range)+'deg');target.style.setProperty('--ry',(x*range)+'deg');target.style.setProperty('--mx',((x+.5)*100).toFixed(1)+'%');target.style.setProperty('--my',((y+.5)*100).toFixed(1)+'%');target.classList.add('is-tilting')}
 function resetHoverTilt(target){target.style.setProperty('--rx','0deg');target.style.setProperty('--ry','0deg');target.classList.remove('is-tilting')}
 tiltSurface.addEventListener('pointermove',e=>applyHoverTilt(e,tilt,tiltSurface.getBoundingClientRect(),12));tiltSurface.addEventListener('pointerleave',()=>resetHoverTilt(tilt));
 let tearStart=null,suppressClick=false;
