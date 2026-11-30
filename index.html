@@ -2563,7 +2563,9 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 /* Card detail: the scroll hint is a button that scrolls the panel down. */
 #browser-detail-dialog .detail-scroll-hint{width:100%;margin:0;padding:0;border:0;background:transparent;-webkit-appearance:none;appearance:none}
 #browser-detail-dialog[open] .detail-scroll-hint.has-more{pointer-events:auto;cursor:pointer}
-#browser-detail-dialog[open] .detail-scroll-hint.has-more:hover{color:#fcee09}
+/* Catalog: cards slide in after switching series or edition. */
+#browser-grid.browser-switching>*{animation:browserSwitchIn .46s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--switch-i,0)*35ms)}
+@keyframes browserSwitchIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 </style>
 </head>
 
@@ -2672,7 +2674,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
                     target="_blank" rel="noopener noreferrer">查看卡牌圖鑑</a></div>
         </section>
 
-    <dialog id="browser-detail-dialog" aria-labelledby="name"><div class="browser-dialog-head"><button type="button" id="browser-detail-close" aria-label="關閉卡牌價格"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="browser-detail-scroll"></div><button class="detail-scroll-hint" type="button" tabindex="-1"><span>向下滑動查看更多</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></dialog>
+    <dialog id="browser-detail-dialog" aria-labelledby="name"><div class="browser-dialog-head"><button type="button" id="browser-detail-close" aria-label="關閉卡牌價格"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="browser-detail-scroll"></div><button class="detail-scroll-hint" type="button" tabindex="-1"><span>點擊或向下滑動查看更多</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></dialog>
     <section id="card-browser" aria-labelledby="browser-title"><div class="browser-head"><h2 id="browser-title">CARD DATABASE / 卡牌圖鑑</h2><span id="browser-total" hidden></span></div><div class="browser-toolbar"><div id="browser-rarities" role="group" aria-label="稀有度篩選"><div id="browser-rarity-scroll"></div></div><div class="browser-editions" role="group" aria-label="圖鑑版本"><button type="button" data-browser-edition="beta" aria-pressed="true">BETA</button><button type="button" data-browser-edition="retail" aria-pressed="false">RETAIL</button></div><label class="browser-sort">排序 <select id="browser-sort"><option value="high">價格高 → 低</option><option value="rarity">稀有度高 → 低</option><option value="code">卡牌編號 小 → 大</option><option value="code-desc">卡牌編號 大 → 小</option></select></label></div><p id="browser-count" role="status"></p><div id="browser-grid"></div><button type="button" id="browser-more" class="primary dex-load-more" aria-controls="browser-grid" hidden>顯示更多 <span aria-hidden="true">↓</span></button></section>
         <footer>CyberDEX 是非官方收藏工具。與 Cyberpunk TCG、TCGplayer 無關；卡圖版權歸原權利人所有。價格不能作為保證成交報價。</footer>
 </main>
@@ -2851,10 +2853,32 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             renderBrowser();
             $('query').value='';
         }
-        $('collection-select').onchange = e => e.target.value === "main" ? chooseSection("main") : chooseSection("starter", e.target.value);
-        $('edition-beta').onclick = () => chooseEdition("beta");
-        $('edition-retail').onclick = () => chooseEdition("retail");
-        document.querySelectorAll('[data-browser-edition]').forEach(b=>b.addEventListener('click',()=>{if(activeEdition!==b.dataset.browserEdition){chooseEdition(b.dataset.browserEdition);returnToCatalogControls()}}));
+        // Switching series/edition re-renders the status text and grid, which can change the height of
+        // content above; keep the control the user touched at the same screen position, then let the
+        // new cards slide in.
+        function keepPlace(anchor, change) {
+            const before = anchor.getBoundingClientRect().top;
+            change();
+            const diff = anchor.getBoundingClientRect().top - before;
+            if (Math.abs(diff) > 1) window.scrollBy({ top: diff, behavior: 'instant' });
+            animateBrowserSwitch();
+        }
+        function animateBrowserSwitch() {
+            const grid = $('browser-grid');
+            if (!grid || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            grid.classList.remove('browser-switching');
+            [...grid.children].forEach((tile, i) => tile.style.setProperty('--switch-i', Math.min(i, 9)));
+            void grid.offsetWidth;
+            grid.classList.add('browser-switching');
+            clearTimeout(grid.switchTimer);
+            grid.switchTimer = setTimeout(() => grid.classList.remove('browser-switching'), 900);
+        }
+        document.addEventListener('click',e=>{if(e.target.closest('#card-browser .browser-toolbar,.collection-field,.collection-editions,#collection-select,[id^="edition-"]')){cancelPendingFilterReveal();document.documentElement.classList.remove('dex-detail-restoring')}},true);
+        document.addEventListener('change',e=>{if(e.target.closest('#collection-select,#browser-sort')){cancelPendingFilterReveal();document.documentElement.classList.remove('dex-detail-restoring')}},true);
+        $('collection-select').onchange = e => keepPlace(e.target.closest('.collection-select-wrap') || e.target, () => e.target.value === "main" ? chooseSection("main") : chooseSection("starter", e.target.value));
+        $('edition-beta').onclick = () => keepPlace($('edition-beta'), () => chooseEdition("beta"));
+        $('edition-retail').onclick = () => keepPlace($('edition-retail'), () => chooseEdition("retail"));
+        document.querySelectorAll('[data-browser-edition]').forEach(b=>b.addEventListener('click',()=>{if(activeEdition!==b.dataset.browserEdition){chooseEdition(b.dataset.browserEdition);returnToCatalogControls();animateBrowserSwitch()}}));
                 function clearCardMatches() {
             const list = $('card-match-list');
             list.hidden = true;
@@ -3049,6 +3073,9 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             setTimeout(()=>{
                 if(browserDetailDialog.open)return;
                 const originalY=window.scrollY;
+                const toolbar=document.querySelector('.browser-toolbar'),head=document.querySelector('.browser-head');
+                const stuck=toolbar&&head&&head.getBoundingClientRect().bottom<(parseFloat(getComputedStyle(toolbar).top)||0);
+                if(!stuck){document.documentElement.classList.remove('dex-detail-restoring');return}
                 revealFiltersOnScroll=()=>{
                     if(Math.abs(window.scrollY-originalY)<6)return;
                     cancelPendingFilterReveal();
