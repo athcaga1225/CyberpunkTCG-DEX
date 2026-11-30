@@ -2571,8 +2571,9 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 @media(max-width:760px){
  #draw-dialog .slider-peek{display:block;position:absolute;top:50%;z-index:-1;width:clamp(150px,42vw,190px);aspect-ratio:190/290;object-fit:contain;filter:drop-shadow(0 6px 10px #0005);pointer-events:none;user-select:none;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .32s ease}
  #draw-dialog .slider-art.is-dragging .slider-peek{transition:none}
- #draw-dialog .slider-peek-prev{left:0;opacity:calc(.42 + var(--prev-pull,0)*.45);transform:translate(calc(-78% + var(--prev-dx,0px)),-50%) rotate(calc(-9deg + var(--prev-pull,0)*6deg)) scale(calc(.86 + var(--prev-pull,0)*.1))}
- #draw-dialog .slider-peek-next{right:0;opacity:calc(.42 + var(--next-pull,0)*.45);transform:translate(calc(78% + var(--next-dx,0px)),-50%) rotate(calc(7deg - var(--next-pull,0)*5deg)) scale(calc(.86 + var(--next-pull,0)*.1))}
+ #draw-dialog .slider-art.is-dragging>.slider-pack-hint{opacity:0;transition:opacity .12s}
+ #draw-dialog .slider-peek-prev{left:0;opacity:calc(.42 + var(--prev-pull,0)*.45);transform:translate(calc(-60% + var(--prev-dx,0px)),-50%) rotate(calc(-9deg + var(--prev-pull,0)*6deg)) scale(calc(.86 + var(--prev-pull,0)*.1))}
+ #draw-dialog .slider-peek-next{right:0;opacity:calc(.42 + var(--next-pull,0)*.45);transform:translate(calc(60% + var(--next-dx,0px)),-50%) rotate(calc(7deg - var(--next-pull,0)*5deg)) scale(calc(.86 + var(--next-pull,0)*.1))}
  #draw-dialog .slider-art .slider-pack-hit{will-change:transform}
 }
 </style>
