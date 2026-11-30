@@ -1474,8 +1474,8 @@ html.pack-view{overflow-x:clip}
 #draw-dialog .slider-pack-hit .slider-tilt.is-tilting{transition:transform .14s ease-out}
 #draw-dialog #pack-results{background:transparent}
 #draw-dialog #pack-stage.pack-selected,#draw-dialog #pack-stage.pack-selected .pack-art{background:transparent}
-#draw-dialog #pack-summary:not([hidden]){overflow:hidden;animation:packSummaryIn .45s .25s ease-out backwards}
-@keyframes packSummaryIn{0%{opacity:0;max-height:0;padding-top:0}35%{opacity:0}100%{opacity:1;max-height:180px;padding-top:22px}}
+#draw-dialog #pack-summary:not([hidden]){animation:packSummaryIn .4s ease-out backwards}
+@keyframes packSummaryIn{0%{opacity:0;transform:translateY(12px)}100%{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#draw-dialog #pack-summary:not([hidden]){animation:none}}
 #draw-dialog .slider-pack-hit .slider-tilt,#draw-dialog .slider-pack-hit .slider-tilt.is-tilting{transform:perspective(560px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotateZ(-5deg);transform-origin:center}
 #draw-dialog .slider-art .slider-tilt img{filter:drop-shadow(10px 20px 20px #0009)}
@@ -3349,8 +3349,8 @@ function update(){const n=grid.querySelectorAll('.revealed').length;progress.tex
 // this set and intentionally flip like commons. Colours follow the site's rarity palette.
 const PACK_TIER={'Iconic Legend':3,'Iconic Other':3,'Iconic Secret':3},PACK_HIT={'Iconic Legend':'#fcee09','Iconic Other':'#41d9ca','Iconic Secret':'#ff465d'};
 function packHitFx(b,tier){const front=b.querySelector('.hero-front');if(front){const fx=document.createElement('span');fx.className='pack-hit-fx';fx.setAttribute('aria-hidden','true');front.append(fx);setTimeout(()=>fx.remove(),1600)}if(tier===3){const flash=document.createElement('div');flash.className='pack-hit-flash';flash.setAttribute('aria-hidden','true');flash.style.setProperty('--hit',PACK_HIT[b.dataset.rarity]);dialog.append(flash);setTimeout(()=>flash.remove(),1100)}}
-// Show the pack total: scroll to the page bottom now and again once the summary has finished growing.
-function packScrollToTotal(){const sum=document.getElementById('pack-summary');let done=false;const go=()=>{if(done)return;done=true;window.scrollTo({top:document.documentElement.scrollHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};requestAnimationFrame(()=>{const growing=sum&&!sum.hidden&&sum.getAnimations().some(a=>a.playState==='running');if(growing){sum.addEventListener('animationend',go,{once:true});setTimeout(go,1200)}else setTimeout(go,60)})}
+// Show the pack total: the summary no longer grows in height, so one scroll right away lands at the bottom.
+function packScrollToTotal(){requestAnimationFrame(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}))}
 function reveal(b,updateProgress=true){if(b.classList.contains('revealed')||b.classList.contains('is-charging'))return;const tier=PACK_TIER[b.dataset.rarity]||0,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;if(tier)(b.parentElement||b).style.setProperty('--hit',PACK_HIT[b.dataset.rarity]);const flip=()=>{b.classList.remove('is-charging');b.classList.add('revealed');if(tier&&!reduced){b.classList.add('hit-tier-'+tier);packHitFx(b,tier)}b.setAttribute('aria-pressed','true');b.setAttribute('aria-label','查看 '+b.dataset.cardName+' 卡牌價格');if(updateProgress)update()};if(tier>=2&&!reduced&&updateProgress&&!revealingAll){b.classList.add('is-charging');b.style.setProperty('--charge',tier===3?'.62s':'.38s');setTimeout(()=>{if(b.isConnected)flip()},tier===3?620:380)}else flip()}
 // Ambient backdrop for the tear/reveal stages (grain from the page still shows through).
 if(!document.querySelector('.pack-ambient')){const amb=document.createElement('div');amb.className='pack-ambient';amb.setAttribute('aria-hidden','true');document.body.prepend(amb)}
