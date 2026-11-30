@@ -1,0 +1,42 @@
+name: Publish verified Retail prices
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-retail-prices.yml'
+      - 'scripts/update-retail-prices.py'
+  workflow_dispatch:
+  schedule:
+    # Daily at 10:30 Asia/Taipei (02:30 UTC); GitHub schedules can be delayed.
+    - cron: '30 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: retail-price-refresh
+  cancel-in-progress: false
+jobs:
+  retail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTML parser
+        run: python -m pip install --quiet requests beautifulsoup4
+      - name: Verify every Retail price and preserve dated observations
+        run: python scripts/update-retail-prices.py
+      - name: Publish verified Retail price data
+        run: |
+          git add retail-prices.json retail-price-history.json
+          if ! git diff --cached --quiet -- retail-prices.json retail-price-history.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: refresh Retail market references and history"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No new Retail observations"
+          fi
