@@ -15,8 +15,14 @@ Rules (same as the rest of the project):
   * Exits quietly when retail-starter-catalog.json does not exist (branches
     without the starter feature).
 
+History backfill: with --archive-from DATE, any day from DATE to the day
+before today's observation that has no history point at all is filled from
+TCGCSV's daily archive (https://tcgcsv.com/archive/tcgplayer/prices-DATE.ppmd.7z,
+needs the 7z tool). Days already present are never downloaded again, so this is
+cheap to leave on.
+
 Usage:
-  python scripts/update-retail-starter-prices.py [--fixtures DIR]
+  python scripts/update-retail-starter-prices.py [--fixtures DIR] [--archive-from 2026-11-06]
 """
 
 from __future__ import annotations
@@ -28,7 +34,10 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 
 BASE_URL = "https://tcgcsv.com"
@@ -99,9 +108,63 @@ class Fetcher:
         return payload
 
 
+def backfill(history: dict, catalog: dict, prices: dict, start: date, end: date) -> None:
+    import urllib.request
+
+    present = {p["date"] for cards in history["sets"].values() for series in cards.values() for p in series}
+    days = [start + timedelta(days=n) for n in range((end - start).days + 1)]
+    missing = [d.isoformat() for d in days if d.isoformat() not in present]
+    if not missing:
+        return
+    print(f"Backfilling {len(missing)} archive days: {missing[0]} .. {missing[-1]}")
+    work = Path(tempfile.mkdtemp(prefix="starter-archive-"))
+    try:
+        for day in missing:
+            target = work / f"{day}.7z"
+            url = f"{BASE_URL}/archive/tcgplayer/prices-{day}.ppmd.7z"
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(req, timeout=60) as response, target.open("wb") as out:
+                    shutil.copyfileobj(response, out)
+            except Exception as exc:
+                print(f"  {day}: no archive ({exc})")
+                continue
+            subprocess.run(["7z", "x", "-y", f"-o{work}", str(target), f"{day}/{CATEGORY_ID}/*", "-r"],
+                           check=True, stdout=subprocess.DEVNULL)
+            added = 0
+            for set_key, group in GROUPS.items():
+                path = work / day / str(CATEGORY_ID) / str(group) / "prices"
+                if not path.exists():
+                    continue
+                payload = load(path)
+                rows: dict[int, dict[str, dict]] = {}
+                for row in payload.get("results", payload) if isinstance(payload, dict) else payload:
+                    rows.setdefault(row["productId"], {})[row.get("subTypeName") or "Normal"] = row
+                series_set = history["sets"].setdefault(set_key, {})
+                for code, card in catalog["sets"][set_key]["cards"].items():
+                    printings = {k: v.get("marketPrice") for k, v in rows.get(card.get("tcgplayerProductId"), {}).items()
+                                 if v.get("marketPrice") is not None}
+                    if not printings:
+                        continue
+                    want = (prices["sets"][set_key]["prices"].get(code) or {}).get("printing")
+                    printing = want if want in printings else ("Normal" if "Normal" in printings else next(iter(printings)))
+                    series = series_set.setdefault(code, [])
+                    if any(p["date"] == day for p in series):
+                        continue
+                    series.append({"date": day, "usd": round(float(printings[printing]), 2)})
+                    series.sort(key=lambda p: p["date"])
+                    added += 1
+            print(f"  {day}: {added} points")
+            target.unlink(missing_ok=True)
+            shutil.rmtree(work / day, ignore_errors=True)
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixtures", type=Path)
+    parser.add_argument("--archive-from", help="fill missing history days from TCGCSV archives starting at this date")
     args = parser.parse_args()
 
     if not CATALOG.exists():
@@ -184,6 +247,9 @@ def main() -> int:
         target["observedDate"] = day
         target["sourceUrl"] = f"https://www.tcgplayer.com/search/cyberpunk-tcg/product?setName=all&productLineName=cyberpunk-tcg&groupId={group}"
         print(f"{set_key}: {len(staged[set_key])}/{len(catalog['sets'][set_key]['cards'])} cards priced")
+
+    if args.archive_from and not args.fixtures:
+        backfill(history, catalog, prices, date.fromisoformat(args.archive_from), date.fromisoformat(day) - timedelta(days=1))
 
     prices["source"] = SOURCE_NAME
     prices["kind"] = "daily observed market-price reference"

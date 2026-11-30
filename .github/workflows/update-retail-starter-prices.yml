@@ -33,7 +33,9 @@ jobs:
           python-version: "3.12"
 
       - name: Update starter prices
-        run: python scripts/update-retail-starter-prices.py
+        run: |
+          command -v 7z || (sudo apt-get update && sudo apt-get install -y p7zip-full)
+          python scripts/update-retail-starter-prices.py --archive-from 2026-11-06
 
       - name: Commit
         run: |
