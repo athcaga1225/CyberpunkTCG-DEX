@@ -1,0 +1,212 @@
+{
+  "source": "ValueMyCard — TCGplayer US market reference",
+  "kind": "non-live observed market-price snapshot",
+  "notes": "Retail starter printings only; prices on source are labeled Updated 16 Nov 2026. Blank prices not replaced with Beta or Retail booster prices. Snapshot of 14/20 Heist and 7/20 Power priced source listings.",
+  "sets": {
+    "heist": {
+      "label": "The Heist · Retail",
+      "setCode": "SD01",
+      "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+      "observedDate": "2026-11-16",
+      "prices": {
+        "001": {
+          "usd": 4.4,
+          "printing": "Foil",
+          "name": "Viktor Vektor: Sit Down and Relax",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "002": {
+          "usd": 7,
+          "printing": "Normal",
+          "name": "Dexter DeShawn: One Last Chance",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "005": {
+          "usd": 0.49,
+          "printing": "Normal",
+          "name": "Secondhand Bombus",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "007": {
+          "usd": 0.15,
+          "printing": "Normal",
+          "name": "Kiroshi Optics",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "009": {
+          "usd": 0.15,
+          "printing": "Normal",
+          "name": "Zetatech Faceplate",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "010": {
+          "usd": 0.15,
+          "printing": "Normal",
+          "name": "Afterparty at Lizzie's",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "011": {
+          "usd": 13.25,
+          "printing": "Foil",
+          "name": "Jackie Welles: Pour One Out For Me",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "012": {
+          "usd": 4.65,
+          "printing": "Foil",
+          "name": "V: Corporate Exile",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "013": {
+          "usd": 0.1,
+          "printing": "Normal",
+          "name": "Delamain Cab",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "014": {
+          "usd": 0.1,
+          "printing": "Normal",
+          "name": "Evelyn Parker: Scheming Siren",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "015": {
+          "usd": 8.94,
+          "printing": "Normal",
+          "name": "MT0D12 Flathead",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "016": {
+          "usd": 0.14,
+          "printing": "Normal",
+          "name": "Psycho Squad",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "017": {
+          "usd": 0.15,
+          "printing": "Foil",
+          "name": "Dying Night: V's Pistol",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "018": {
+          "usd": 0.15,
+          "printing": "Normal",
+          "name": "Tetratonic Rippler",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24859-the-heist-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        }
+      }
+    },
+    "power": {
+      "label": "Embracing Power · Retail",
+      "setCode": "SD02",
+      "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+      "observedDate": "2026-11-16",
+      "prices": {
+        "003": {
+          "usd": 8.51,
+          "printing": "Normal",
+          "name": "Minotaur",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "006": {
+          "usd": 0.1,
+          "printing": "Normal",
+          "name": "Arasaka Emergency Radioport",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "007": {
+          "usd": 0.18,
+          "printing": "Normal",
+          "name": "Mantis Blades",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "008": {
+          "usd": 0.13,
+          "printing": "Normal",
+          "name": "Satori: Sword of Saburo",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "014": {
+          "usd": 0.1,
+          "printing": "Normal",
+          "name": "Corpo Security",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "017": {
+          "usd": 8.67,
+          "printing": "Normal",
+          "name": "Goro Takemura: Losing His Way",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        },
+        "019": {
+          "usd": 0.14,
+          "printing": "Normal",
+          "name": "Sandevistan",
+          "observedDate": "2026-11-16",
+          "source": "ValueMyCard — TCGplayer US market reference",
+          "sourceUrl": "https://valuemycard.com/expansions/cyberpunk-tcg/24858-embracing-power-retail-starter-deck",
+          "condition": "Ungraded market reference"
+        }
+      }
+    }
+  }
+}
