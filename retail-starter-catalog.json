@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "notes": "Retail starter decks: two independent 20-card printing checklists, verified against ValueMyCard and HoloHoard. Card art omitted until separately verified, never substitute Beta art. Card IDs are unique within each starter deck.",
+  "sets": {
+    "heist": {
+      "label": "The Heist · Retail",
+      "code": "SD01",
+      "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck",
+      "cards": {
+        "001": {
+          "name": "Viktor Vektor: Sit Down and Relax",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "002": {
+          "name": "Dexter DeShawn: One Last Chance",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "003": {
+          "name": "Heywood Ripperdoc",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "004": {
+          "name": "Offduty Malfini",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "005": {
+          "name": "Secondhand Bombus",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "006": {
+          "name": "T-Bug: Amateur Philosopher",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "007": {
+          "name": "Kiroshi Optics",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "008": {
+          "name": "Mandibular Upgrade",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "009": {
+          "name": "Zetatech Faceplate",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "010": {
+          "name": "Afterparty at Lizzie's",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "011": {
+          "name": "Jackie Welles: Pour One Out For Me",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "012": {
+          "name": "V: Corporate Exile",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "013": {
+          "name": "Delamain Cab",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "014": {
+          "name": "Evelyn Parker: Scheming Siren",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "015": {
+          "name": "MT0D12 Flathead",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "016": {
+          "name": "Psycho Squad",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "017": {
+          "name": "Dying Night: V's Pistol",
+          "rarity": "Rare",
+          "rarityCode": "R",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "018": {
+          "name": "Tetratonic Rippler",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "019": {
+          "name": "Floor It",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        },
+        "020": {
+          "name": "Reboot Optics",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck"
+        }
+      }
+    },
+    "power": {
+      "label": "Embracing Power · Retail",
+      "code": "SD02",
+      "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck",
+      "cards": {
+        "001": {
+          "name": "Yorinobu Arasaka: Embracing Destruction",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "002": {
+          "name": "Chrome Fang",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "003": {
+          "name": "Minotaur",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "004": {
+          "name": "Ruthless Lowlife",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "005": {
+          "name": "Swordwise Huscle",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "006": {
+          "name": "Arasaka Emergency Radioport",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "007": {
+          "name": "Mantis Blades",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "008": {
+          "name": "Satori: Sword of Saburo",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "009": {
+          "name": "Industrial Assembly",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "010": {
+          "name": "Over the Edge",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "011": {
+          "name": "Shattered Memories",
+          "rarity": "Rare",
+          "rarityCode": "R",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "012": {
+          "name": "Goro Takemura: Hands Unclean",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "013": {
+          "name": "Saburo Arasaka: Stubborn Patriarch",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "014": {
+          "name": "Corpo Security",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "015": {
+          "name": "Emergency Atlus",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "016": {
+          "name": "Field Operator",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "017": {
+          "name": "Goro Takemura: Losing His Way",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "018": {
+          "name": "MaxTac AV",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "019": {
+          "name": "Sandevistan",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        },
+        "020": {
+          "name": "Corporate Surveillance",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck"
+        }
+      }
+    }
+  }
+}
