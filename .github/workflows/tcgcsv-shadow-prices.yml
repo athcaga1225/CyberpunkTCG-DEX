@@ -1,0 +1,71 @@
+name: TCGCSV shadow prices (comparison only)
+
+# Collects TCGplayer market prices from TCGCSV into tcgcsv/ and writes a
+# comparison report against the live ValueMyCard data. It never modifies
+# prices.json, retail-prices.json or their history files.
+
+on:
+  schedule:
+    # TCGCSV rebuilds once a day around 20:00 UTC (04:00 Taipei).
+    # 22:37 UTC = 06:37 Taipei. GitHub may delay scheduled runs.
+    - cron: "37 22 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if TCGCSV has not rebuilt"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tcgcsv-shadow-prices
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Collect TCGCSV prices
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python scripts/update-tcgcsv-prices.py --force
+          else
+            python scripts/update-tcgcsv-prices.py
+          fi
+
+      - name: Show comparison summary
+        if: always()
+        run: |
+          if [ -f tcgcsv/compare-report.md ]; then
+            cat tcgcsv/compare-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit shadow data
+        run: |
+          if git diff --quiet -- tcgcsv && [ -z "$(git ls-files --others --exclude-standard tcgcsv)" ]; then
+            echo "No new TCGCSV observations."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tcgcsv
+          git commit -m "Update TCGCSV shadow prices"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "Push failed after 3 attempts" >&2
+          exit 1
