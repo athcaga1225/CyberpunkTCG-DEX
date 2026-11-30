@@ -1474,8 +1474,8 @@ html.pack-view{overflow-x:clip}
 #draw-dialog .slider-pack-hit .slider-tilt.is-tilting{transition:transform .14s ease-out}
 #draw-dialog #pack-results{background:transparent}
 #draw-dialog #pack-stage.pack-selected,#draw-dialog #pack-stage.pack-selected .pack-art{background:transparent}
-#draw-dialog #pack-summary:not([hidden]){overflow:hidden;animation:packSummaryIn .45s .25s ease-out backwards}
-@keyframes packSummaryIn{0%{opacity:0;max-height:0;padding-top:0}35%{opacity:0}100%{opacity:1;max-height:180px;padding-top:22px}}
+#draw-dialog #pack-summary:not([hidden]){animation:packSummaryIn .4s ease-out backwards}
+@keyframes packSummaryIn{0%{opacity:0;transform:translateY(12px)}100%{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#draw-dialog #pack-summary:not([hidden]){animation:none}}
 #draw-dialog .slider-pack-hit .slider-tilt,#draw-dialog .slider-pack-hit .slider-tilt.is-tilting{transform:perspective(560px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotateZ(-5deg);transform-origin:center}
 #draw-dialog .slider-art .slider-tilt img{filter:drop-shadow(10px 20px 20px #0009)}
@@ -1516,7 +1516,7 @@ header .brand{font-family:'Barlow Condensed',var(--dex-display);font-stretch:nor
 @media(min-width:761px){.dex-hero::before,html.pack-view #draw-dialog:has(#pack-stage:not([hidden]):not(.pack-selected))::before{background-image:none}.hero-slider-controls{left:12%}}
 @media(max-width:760px){.hero-art::before,#draw-dialog .slider-visual::before{background-image:none}}
 #draw-dialog #pack-stage.pack-selected #pack-wrapper{filter:none}
-#draw-dialog #pack-wrapper .pack-intact{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 0 9px #ffffff45) drop-shadow(0 0 20px #ffffff13) drop-shadow(0 7px 10px #0006)}
+#draw-dialog #pack-wrapper .pack-intact{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 7px 10px #0006)}
 #draw-dialog #pack-wrapper:not(.torn) .pack-emerging{display:none}
 #draw-dialog #pack-wrapper:not(.torn) .pack-top,#draw-dialog #pack-wrapper:not(.torn) .pack-body{display:none}
 #draw-dialog #pack-wrapper.torn .pack-intact{display:none}
@@ -2545,6 +2545,19 @@ html.pack-view #draw-dialog #pack-results .pack-controls{position:fixed;left:0;r
    drawn without antialiasing (jagged when rotated). A transparent outline grows the layer by 2px so
    the visible card edge sits inside the texture and gets smoothed. No mid-animation layer switch. */
 .hero-deck .hero-face{outline:2px solid transparent;outline-offset:0}
+/* Tear stage: the pack itself has no halo (it vanished when the drag mesh took over). Instead a round,
+   soft WHITE light sits behind the pack and breathes as a tap/swipe cue; it fades out on tear so the
+   YELLOW shockwave ring/bloom reads as a separate event. */
+#draw-dialog #pack-stage.pack-selected #pack-wrapper::before{content:"";position:absolute;left:50%;top:50%;z-index:-1;width:150%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.34) 0%,rgba(255,255,255,.15) 26%,rgba(255,255,255,.04) 46%,transparent 64%);opacity:.6;pointer-events:none;transition:opacity .2s ease}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper.dragging::before{opacity:1}
+#draw-dialog #pack-stage.pack-selected #pack-wrapper.torn::before{opacity:0;animation:none}
+@media(prefers-reduced-motion:no-preference){
+ #draw-dialog #pack-stage.pack-selected #pack-wrapper:not(.dragging):not(.torn)::before{animation:packBacklight 2.6s ease-in-out infinite}
+}
+@keyframes packBacklight{0%,100%{opacity:.3;scale:.88}50%{opacity:1;scale:1.05}}
+/* Pack results: keep the card number/rarity and its price visually paired. */
+#draw-dialog .pack-card-label:has(.pack-card-price){line-height:1.3;padding-top:6px}
+#draw-dialog .pack-card-label .pack-card-price{margin-top:0;line-height:1.3}
 </style>
 </head>
 
@@ -3349,8 +3362,8 @@ function update(){const n=grid.querySelectorAll('.revealed').length;progress.tex
 // this set and intentionally flip like commons. Colours follow the site's rarity palette.
 const PACK_TIER={'Iconic Legend':3,'Iconic Other':3,'Iconic Secret':3},PACK_HIT={'Iconic Legend':'#fcee09','Iconic Other':'#41d9ca','Iconic Secret':'#ff465d'};
 function packHitFx(b,tier){const front=b.querySelector('.hero-front');if(front){const fx=document.createElement('span');fx.className='pack-hit-fx';fx.setAttribute('aria-hidden','true');front.append(fx);setTimeout(()=>fx.remove(),1600)}if(tier===3){const flash=document.createElement('div');flash.className='pack-hit-flash';flash.setAttribute('aria-hidden','true');flash.style.setProperty('--hit',PACK_HIT[b.dataset.rarity]);dialog.append(flash);setTimeout(()=>flash.remove(),1100)}}
-// Show the pack total: scroll to the page bottom now and again once the summary has finished growing.
-function packScrollToTotal(){const sum=document.getElementById('pack-summary');let done=false;const go=()=>{if(done)return;done=true;window.scrollTo({top:document.documentElement.scrollHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};requestAnimationFrame(()=>{const growing=sum&&!sum.hidden&&sum.getAnimations().some(a=>a.playState==='running');if(growing){sum.addEventListener('animationend',go,{once:true});setTimeout(go,1200)}else setTimeout(go,60)})}
+// Show the pack total: the summary no longer grows in height, so one scroll right away lands at the bottom.
+function packScrollToTotal(){requestAnimationFrame(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}))}
 function reveal(b,updateProgress=true){if(b.classList.contains('revealed')||b.classList.contains('is-charging'))return;const tier=PACK_TIER[b.dataset.rarity]||0,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;if(tier)(b.parentElement||b).style.setProperty('--hit',PACK_HIT[b.dataset.rarity]);const flip=()=>{b.classList.remove('is-charging');b.classList.add('revealed');if(tier&&!reduced){b.classList.add('hit-tier-'+tier);packHitFx(b,tier)}b.setAttribute('aria-pressed','true');b.setAttribute('aria-label','查看 '+b.dataset.cardName+' 卡牌價格');if(updateProgress)update()};if(tier>=2&&!reduced&&updateProgress&&!revealingAll){b.classList.add('is-charging');b.style.setProperty('--charge',tier===3?'.62s':'.38s');setTimeout(()=>{if(b.isConnected)flip()},tier===3?620:380)}else flip()}
 // Ambient backdrop for the tear/reveal stages (grain from the page still shows through).
 if(!document.querySelector('.pack-ambient')){const amb=document.createElement('div');amb.className='pack-ambient';amb.setAttribute('aria-hidden','true');document.body.prepend(amb)}
@@ -3387,13 +3400,15 @@ function applyHoverTilt(e,target,rect,range=10){if(e.pointerType!=='mouse'||matc
 function resetHoverTilt(target){target.style.setProperty('--rx','0deg');target.style.setProperty('--ry','0deg');target.classList.remove('is-tilting')}
 tiltSurface.addEventListener('pointermove',e=>applyHoverTilt(e,tilt,tiltSurface.getBoundingClientRect(),12));tiltSurface.addEventListener('pointerleave',()=>resetHoverTilt(tilt));
 let tearStart=null,suppressClick=false;
-stage.querySelector('.pack-art').addEventListener('pointerdown',e=>{if(!stage.classList.contains('pack-selected')||wrapper.disabled||e.isPrimary===false||(e.pointerType==='mouse'&&e.button!==0))return;tearStart={id:e.pointerId,x:e.clientX,y:e.clientY};suppressClick=false;if(wrapper.contains(e.target)){try{wrapper.setPointerCapture(e.pointerId)}catch{}}});
+stage.querySelector('.pack-art').addEventListener('pointerdown',e=>{if(!stage.classList.contains('pack-selected')||wrapper.disabled||e.isPrimary===false||(e.pointerType==='mouse'&&e.button!==0))return;tearStart={id:e.pointerId,x:e.clientX,y:e.clientY,lx:e.clientX,lt:e.timeStamp,vx:0};suppressClick=false;if(wrapper.contains(e.target)){try{wrapper.setPointerCapture(e.pointerId)}catch{}}});
 function tearThreshold(){const desired=wrapper.clientWidth*.85;return Math.max(35,Math.min(desired,tearStart?innerWidth-tearStart.x-8:desired))}
 function dragProgress(dx){return Math.max(0,Math.min(.85,dx/tearThreshold()*.85))}
 function clearTear(){tearStart=null;wrapper.classList.remove('dragging');wrapper.style.removeProperty('--tear-x');wrapper.style.removeProperty('--tear-p');stopFoil()}
 function completeTear(dx){const progress=dragProgress(dx);suppressClick=true;clearTear();try{navigator.vibrate?.(18)}catch{}openBooster(progress)}
-window.addEventListener('pointermove',e=>{if(!tearStart||e.pointerId!==tearStart.id||wrapper.disabled)return;const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;if((dx>5&&dx>Math.abs(dy)*1.15)||wrapper.classList.contains('dragging')){if(dx>=tearThreshold())completeTear(dx);else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){wrapper.classList.add('dragging');wrapper.style.setProperty('--tear-p',(dragProgress(dx)/.85).toFixed(3));startFoil(dragProgress(dx),true)}}});
-function finishTear(e,cancelled=false){if(!tearStart||e.pointerId!==tearStart.id)return;const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;suppressClick=cancelled||wrapper.classList.contains('dragging')||Math.abs(dx)>8||Math.abs(dy)>8;if(!cancelled&&dx>=tearThreshold()&&dx>Math.abs(dy)*1.15){completeTear(dx);return}clearTear()}
+window.addEventListener('pointermove',e=>{if(!tearStart||e.pointerId!==tearStart.id||wrapper.disabled)return;const dt=e.timeStamp-tearStart.lt;if(dt>0){const v=(e.clientX-tearStart.lx)/dt;tearStart.vx=tearStart.vx*.4+v*.6;tearStart.lx=e.clientX;tearStart.lt=e.timeStamp}const dx=e.clientX-tearStart.x,dy=e.clientY-tearStart.y;if((dx>5&&dx>Math.abs(dy)*1.15)||wrapper.classList.contains('dragging')){if(dx>=tearThreshold())completeTear(dx);else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){wrapper.classList.add('dragging');wrapper.style.setProperty('--tear-p',(dragProgress(dx)/.85).toFixed(3));startFoil(dragProgress(dx),true)}}});
+function finishTear(e,cancelled=false){if(!tearStart||e.pointerId!==tearStart.id)return;const dx=(cancelled?tearStart.lx:e.clientX)-tearStart.x,dy=e.clientY-tearStart.y;suppressClick=cancelled||wrapper.classList.contains('dragging')||Math.abs(dx)>8||Math.abs(dy)>8;// A quick flick often lifts before reaching the full drag distance, and iOS may cancel the
+// pointer mid-swipe; accept a fast rightward flick or a cancelled swipe that got halfway.
+const horizontal=dx>Math.abs(dy)*1.15,recent=e.timeStamp-tearStart.lt<120,flick=recent&&tearStart.vx>.45&&dx>=50;if(horizontal&&(cancelled?dx>=tearThreshold()*.5||flick:dx>=tearThreshold()||flick)){completeTear(Math.max(dx,tearThreshold()));return}clearTear()}
 window.addEventListener('pointerup',e=>finishTear(e));window.addEventListener('pointercancel',e=>finishTear(e,true));wrapper.addEventListener('lostpointercapture',e=>finishTear(e,true));
 let wheelTear=0,wheelTimer=null;
 stage.addEventListener('wheel',e=>{if(wrapper.disabled||!stage.classList.contains('pack-selected')||Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();const dx=Math.abs(e.deltaX)*(e.deltaMode===1?16:1);wheelTear+=dx;clearTimeout(wheelTimer);if(wheelTear>=tearThreshold()){completeTear(wheelTear);wheelTear=0}else{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){wrapper.classList.add('dragging');startFoil(dragProgress(wheelTear),true)}wheelTimer=setTimeout(()=>{wheelTear=0;clearTear()},180)}},{passive:false});
