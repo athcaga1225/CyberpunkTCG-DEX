@@ -3540,9 +3540,14 @@ refreshRankingGlow();
  // reason to reveal the header (ranking keeps it hidden until the top). Just re-baseline.
  window.addEventListener('resize',()=>{last=Math.max(0,scrollY);direction=0;distance=0;if(!root.classList.contains('ranking-view')||scrollY<=header.offsetHeight)show()});
  window.addEventListener('pageshow',reset);
- const observer=new MutationObserver(reset);
- observer.observe(root,{attributes:true,attributeFilter:['class']});
- if(stage)observer.observe(stage,{attributes:true,attributeFilter:['class','hidden']});
+ // Reset only when the view itself changes. Transient classes on <html> (e.g. history-resizing,
+ // toggled when iOS Safari's toolbars resize the viewport on scroll-up, or keyboard-focus) must not
+ // re-show the header mid-page on the ranking view.
+ const viewClasses=['ranking-view','pack-view','pack-opening','dex-modal-locked'];
+ const viewKey=()=>viewClasses.map(c=>root.classList.contains(c)?1:0).join('');
+ let lastView=viewKey();
+ new MutationObserver(()=>{const k=viewKey();if(k!==lastView){lastView=k;reset()}}).observe(root,{attributes:true,attributeFilter:['class']});
+ if(stage)new MutationObserver(reset).observe(stage,{attributes:true,attributeFilter:['class','hidden']});
 })();
 </script>
 <script>
