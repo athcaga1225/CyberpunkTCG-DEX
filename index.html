@@ -2579,6 +2579,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 .browser-query-clear{display:inline-flex;align-items:center;gap:2px;max-width:100%;margin:0;padding:3px 8px;border:1px solid #424b54;background:transparent;color:#d4dfe2;font:inherit;font-size:12px;line-height:1.4;vertical-align:middle;cursor:pointer}
 .browser-query-term{min-width:0;max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .browser-countbar #browser-count{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser-countbar #browser-count:has(.browser-query-clear){display:flex;align-items:center;gap:10px}
 .browser-query-clear:hover{border-color:#69767b;color:#e0e2e5;background:#ffffff08}
 .browser-empty{grid-column:1/-1;margin:24px 0;color:#aab8bf;text-align:center}
 /* Catalog controls polish. */
@@ -2835,7 +2836,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
                 if(mode==='high'){if(Number.isFinite(pa)!==Number.isFinite(pb))return Number.isFinite(pa)?-1:1;if(Number.isFinite(pa)&&pa!==pb)return pb-pa}
                 return (mode==='code-desc'?-1:1)*(a.replace(/^B/,'').localeCompare(b.replace(/^B/,''),undefined,{numeric:true})||da.localeCompare(db));
             });
-            {const count=$('browser-count');if(query){const chip=document.createElement('button');chip.type='button';chip.className='browser-query-clear';chip.setAttribute('aria-label','清除搜尋「'+$('query').dataset.lastQuery+'」');const term=document.createElement('span');term.className='browser-query-term';term.textContent='「'+$('query').dataset.lastQuery+'」';chip.append('搜尋',term,'✕');chip.onclick=()=>{clearBrowserQuery();returnToCatalogControls()};count.replaceChildren(chip,' · '+rows.length+' 張')}else count.textContent=(filter.size?'已篩選 '+rows.length+' / '+entries.length+' 張卡牌 · '+filter.size+' 種稀有度':rows.length+' 張卡牌')+(rows.length?' · 點擊查看':'')}
+            {const count=$('browser-count');if(query){const chip=document.createElement('button');chip.type='button';chip.className='browser-query-clear';chip.setAttribute('aria-label','清除搜尋「'+$('query').dataset.lastQuery+'」');chip.textContent='清除搜尋 ✕';chip.onclick=()=>{clearBrowserQuery();returnToCatalogControls()};const found=document.createElement('span');found.textContent='找到 '+rows.length+' 張';count.replaceChildren(found,chip)}else count.textContent=(filter.size?'已篩選 '+rows.length+' / '+entries.length+' 張卡牌 · '+filter.size+' 種稀有度':rows.length+' 張卡牌')+(rows.length?' · 點擊查看':'')}
             const start=append&&!reset?grid.children.length:0;if(!start)grid.replaceChildren();const limit=Number(root.dataset.limit)||25;
             for(const [index,{code,entry,ed,usd}] of rows.slice(start,limit).entries()){const market={[code]:{usd}};
                 const tile=document.createElement('button');tile.type='button';tile.className='browser-card';tile.dataset.rarity=entry.rarity;tile.setAttribute('aria-label',code+' '+entry.name+'，'+entry.rarity+'，查看價格');if(append){tile.classList.add("browser-enter");tile.style.setProperty("--browser-delay",Math.min(index,23)*35+"ms")}
