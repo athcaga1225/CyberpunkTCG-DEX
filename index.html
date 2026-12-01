@@ -2585,7 +2585,11 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 /* The sticky filter bar only gets a solid background while it is stuck over the cards. */
 .browser-toolbar{background:transparent}
 .browser-toolbar.is-stuck{background:var(--dex-black,#0b0d10)}
-@media(min-width:761px){.browser-toolbar .browser-sort{align-self:flex-start;margin-top:2px}}
+/* Sort sits on the card-count line, right-aligned. */
+.browser-countbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 16px}
+.browser-countbar #browser-count{margin:0;min-width:0}
+.browser-countbar .browser-sort{flex:none;margin-left:auto}
+.browser-countbar .browser-sort select{min-height:40px}
 </style>
 </head>
 
@@ -2695,7 +2699,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
         </section>
 
     <dialog id="browser-detail-dialog" aria-labelledby="name"><div class="browser-dialog-head"><button type="button" id="browser-detail-close" aria-label="關閉卡牌價格"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="browser-detail-scroll"></div><button class="detail-scroll-hint" type="button" tabindex="-1"><span>點擊或向下滑動查看更多</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></dialog>
-    <section id="card-browser" aria-labelledby="browser-title"><div class="browser-head"><h2 id="browser-title">CARD DATABASE / 卡牌圖鑑</h2><span id="browser-total" hidden></span></div><div class="browser-toolbar"><div id="browser-rarities" role="group" aria-label="稀有度篩選"><div id="browser-rarity-scroll"></div></div><div class="browser-editions" role="group" aria-label="圖鑑版本"><button type="button" data-browser-edition="all" aria-pressed="false">ALL</button><button type="button" data-browser-edition="beta" aria-pressed="true">BETA</button><button type="button" data-browser-edition="retail" aria-pressed="false">RETAIL</button></div><label class="browser-sort">排序 <select id="browser-sort"><option value="high">價格高 → 低</option><option value="rarity">稀有度高 → 低</option><option value="code">卡牌編號 小 → 大</option><option value="code-desc">卡牌編號 大 → 小</option></select></label></div><p id="browser-count" role="status"></p><div id="browser-grid"></div><button type="button" id="browser-more" class="primary dex-load-more" aria-controls="browser-grid" hidden>顯示更多 <span aria-hidden="true">↓</span></button></section>
+    <section id="card-browser" aria-labelledby="browser-title"><div class="browser-head"><h2 id="browser-title">CARD DATABASE / 卡牌圖鑑</h2><span id="browser-total" hidden></span></div><div class="browser-toolbar"><div id="browser-rarities" role="group" aria-label="稀有度篩選"><div id="browser-rarity-scroll"></div></div><div class="browser-editions" role="group" aria-label="圖鑑版本"><button type="button" data-browser-edition="all" aria-pressed="false">ALL</button><button type="button" data-browser-edition="beta" aria-pressed="true">BETA</button><button type="button" data-browser-edition="retail" aria-pressed="false">RETAIL</button></div></div><div class="browser-countbar"><p id="browser-count" role="status"></p><label class="browser-sort">排序 <select id="browser-sort"><option value="high">價格高 → 低</option><option value="rarity">稀有度高 → 低</option><option value="code">卡牌編號 小 → 大</option><option value="code-desc">卡牌編號 大 → 小</option></select></label></div><div id="browser-grid"></div><button type="button" id="browser-more" class="primary dex-load-more" aria-controls="browser-grid" hidden>顯示更多 <span aria-hidden="true">↓</span></button></section>
         <footer>CyberDEX 是非官方收藏工具。與 Cyberpunk TCG、TCGplayer 無關；卡圖版權歸原權利人所有。價格不能作為保證成交報價。</footer>
 </main>
     <script>
