@@ -1,0 +1,420 @@
+{
+  "version": 2,
+  "notes": "Retail starter decks, 20 unique cards per product. Card images link to TCGplayer CDN product scans, using product IDs mapped in TCG.DIRECTORY Retail starter checklists (The Heist 715265–715284; Embracing Power 715219–715238). Beta art is never substituted. Images loaded from external CDN; availability may vary.",
+  "sets": {
+    "heist": {
+      "label": "The Heist · Retail",
+      "code": "SD01",
+      "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/the-heist-retail-starter-deck",
+      "cards": {
+        "001": {
+          "name": "Viktor Vektor: Sit Down and Relax",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715265",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715265_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715265
+        },
+        "002": {
+          "name": "Dexter DeShawn: One Last Chance",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715266",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715266_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715266
+        },
+        "003": {
+          "name": "Heywood Ripperdoc",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715267",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715267_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715267
+        },
+        "004": {
+          "name": "Offduty Malfini",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715268",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715268_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715268
+        },
+        "005": {
+          "name": "Secondhand Bombus",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715269",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715269_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715269
+        },
+        "006": {
+          "name": "T-Bug: Amateur Philosopher",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715270",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715270_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715270
+        },
+        "007": {
+          "name": "Kiroshi Optics",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715271",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715271_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715271
+        },
+        "008": {
+          "name": "Mandibular Upgrade",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715272",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715272_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715272
+        },
+        "009": {
+          "name": "Zetatech Faceplate",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715273",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715273_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715273
+        },
+        "010": {
+          "name": "Afterparty at Lizzie's",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715274",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715274_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715274
+        },
+        "011": {
+          "name": "Jackie Welles: Pour One Out For Me",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715275",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715275_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715275
+        },
+        "012": {
+          "name": "V: Corporate Exile",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715276",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715276_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715276
+        },
+        "013": {
+          "name": "Delamain Cab",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715277",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715277_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715277
+        },
+        "014": {
+          "name": "Evelyn Parker: Scheming Siren",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715278",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715278_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715278
+        },
+        "015": {
+          "name": "MT0D12 Flathead",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715279",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715279_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715279
+        },
+        "016": {
+          "name": "Psycho Squad",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715280",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715280_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715280
+        },
+        "017": {
+          "name": "Dying Night: V's Pistol",
+          "rarity": "Rare",
+          "rarityCode": "R",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715281",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715281_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715281
+        },
+        "018": {
+          "name": "Tetratonic Rippler",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715282",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715282_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715282
+        },
+        "019": {
+          "name": "Floor It",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715283",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715283_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715283
+        },
+        "020": {
+          "name": "Reboot Optics",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD01",
+          "sourceUrl": "https://www.tcgplayer.com/product/715284",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715284_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715284
+        }
+      }
+    },
+    "power": {
+      "label": "Embracing Power · Retail",
+      "code": "SD02",
+      "sourceUrl": "https://holohoard.app/explore/game/cyberpunk-tcg/embracing-power-retail-starter-deck",
+      "cards": {
+        "001": {
+          "name": "Yorinobu Arasaka: Embracing Destruction",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715219",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715219_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715219
+        },
+        "002": {
+          "name": "Chrome Fang",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715220",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715220_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715220
+        },
+        "003": {
+          "name": "Minotaur",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715221",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715221_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715221
+        },
+        "004": {
+          "name": "Ruthless Lowlife",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715222",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715222_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715222
+        },
+        "005": {
+          "name": "Swordwise Huscle",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715223",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715223_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715223
+        },
+        "006": {
+          "name": "Arasaka Emergency Radioport",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715224",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715224_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715224
+        },
+        "007": {
+          "name": "Mantis Blades",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715225",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715225_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715225
+        },
+        "008": {
+          "name": "Satori: Sword of Saburo",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715226",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715226_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715226
+        },
+        "009": {
+          "name": "Industrial Assembly",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715227",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715227_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715227
+        },
+        "010": {
+          "name": "Over the Edge",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715228",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715228_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715228
+        },
+        "011": {
+          "name": "Shattered Memories",
+          "rarity": "Rare",
+          "rarityCode": "R",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715229",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715229_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715229
+        },
+        "012": {
+          "name": "Goro Takemura: Hands Unclean",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715230",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715230_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715230
+        },
+        "013": {
+          "name": "Saburo Arasaka: Stubborn Patriarch",
+          "rarity": "Epic",
+          "rarityCode": "E",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715231",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715231_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715231
+        },
+        "014": {
+          "name": "Corpo Security",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715232",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715232_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715232
+        },
+        "015": {
+          "name": "Emergency Atlus",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715233",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715233_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715233
+        },
+        "016": {
+          "name": "Field Operator",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715234",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715234_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715234
+        },
+        "017": {
+          "name": "Goro Takemura: Losing His Way",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715235",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715235_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715235
+        },
+        "018": {
+          "name": "MaxTac AV",
+          "rarity": "Common",
+          "rarityCode": "C",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715236",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715236_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715236
+        },
+        "019": {
+          "name": "Sandevistan",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715237",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715237_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715237
+        },
+        "020": {
+          "name": "Corporate Surveillance",
+          "rarity": "Uncommon",
+          "rarityCode": "UC",
+          "setCode": "SD02",
+          "sourceUrl": "https://www.tcgplayer.com/product/715238",
+          "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/715238_original.jpg",
+          "imageSource": "TCGplayer — Retail starter deck printing",
+          "tcgplayerProductId": 715238
+        }
+      }
+    }
+  }
+}
