@@ -3141,8 +3141,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             if(!q){$('loadstate').textContent=collectionStatusText();return 0}
             const matches=[...$('browser-grid').querySelectorAll('.browser-card')];
             $('loadstate').textContent=matches.length?'找到 '+$('browser-count').textContent.match(/(\d+) 張/)?.[1]+' 張卡牌，已列在下方卡牌圖鑑。':'找不到符合的卡牌。';
-            if(open&&matches.length===1&&$('browser-more').hidden){matches[0].click();return 1}
-            if(open){const target=$('card-browser');target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+                        if(open){const target=$('card-browser');target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
             return matches.length;
         }
         function clearBrowserQuery(){browserQuery='';$('query').value='';$('query').dataset.lastQuery='';renderBrowser();$('loadstate').textContent=collectionStatusText()}
@@ -3150,9 +3149,8 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             const raw=$('query').value.trim();
             if(!raw&&browserQuery){clearBrowserQuery();return}
             if(!raw){setSearchError('請輸入卡號或卡名。');return}
-            // An exact card number opens that card; anything else lists the matches in the card grid below.
-            const code=activeEdition==='retail'?normalize(raw).replace(/^B(?=\d{3}[AB]?$)/,''):normalize(raw);
-            if(!browseAll&&currentCatalog()[code]){browserQuery='';show(raw,true)}else applyBrowserQuery(raw,true);
+            // Every search (name or number) lists the matching cards in the grid below; tap a card for details.
+            applyBrowserQuery(raw,true);
             if(!keyboard)return;
             if(browserDetailDialog.open)return;
             if($('result').classList.contains('open'))$('name').focus({preventScroll:true});
