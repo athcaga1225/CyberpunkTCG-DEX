@@ -1,39 +1,39 @@
 {
   "version": 1,
   "edition": "Welcome to Night City — Retail",
-  "observedDate": "2026-11-30",
+  "observedDate": "2026-12-02",
   "priceType": "market_reference",
   "currency": "USD",
   "notes": "178 verified Retail market-reference prices (172 main-set cards and six Box Toppers), independently checked against ValueMyCard / TCGplayer US. Quote dates come from the source, not the collection date. Not completed sales; Beta prices are never substituted.",
   "prices": {
     "100": {
-      "usd": 0.22,
+      "usd": 0.21,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715074-memory-relapse-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "101": {
-      "usd": 0.36,
+      "usd": 0.32,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715092-peace-offering-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "102": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715119-synapse-burnout-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "103": {
-      "usd": 0.18,
+      "usd": 0.19,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715121-take-control-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -41,159 +41,159 @@
     "104": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715140-we-gotta-live-together-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "105": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715142-wild-in-the-streets-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "106": {
-      "usd": 0.77,
+      "usd": 0.76,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715013-alt-cunningham-soulkiller-architect-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "107": {
-      "usd": 0.26,
+      "usd": 0.22,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715036-evelyn-parker-beautiful-enigma-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "108": {
-      "usd": 0.92,
+      "usd": 0.81,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715056-judy-alvarez-braindance-maestro-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "109": {
-      "usd": 8.9,
+      "usd": 8.33,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715111-sasha-yakovleva-won-t-let-you-down-secret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "110": {
-      "usd": 0.17,
+      "usd": 0.18,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715139-wakako-okada-peace-and-harmony-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "111": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715028-delamain-rideshare-ai-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "112": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715029-delamain-cab-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "113": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715037-evelyn-parker-scheming-siren-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "114": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715045-hacked-corpo-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "115": {
-      "usd": 0.15,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715050-jacked-in-voodoo-boy-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "116": {
-      "usd": 4.83,
+      "usd": 4.37,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715057-judy-alvarez-nothing-to-doubt-secret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "117": {
-      "usd": 0.23,
+      "usd": 0.21,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715064-lizzy-wizzy-delicate-weapon-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "118": {
-      "usd": 0.15,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715067-maman-brigitte-spirit-of-death-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "119": {
-      "usd": 0.17,
+      "usd": 0.15,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715076-misty-olszewski-mender-of-broken-spirits-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "120": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715077-modded-kusanagi-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "121": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715078-modded-muramasa-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "122": {
-      "usd": 0.15,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715079-mox-inciters-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "123": {
-      "usd": 0.16,
+      "usd": 0.15,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715094-placide-voodoo-sentinel-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -201,79 +201,79 @@
     "124": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715095-psycho-squad-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "125": {
-      "usd": 0.47,
+      "usd": 0.41,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715100-rita-wheeler-no-stupid-questions-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "126": {
-      "usd": 1.09,
+      "usd": 0.98,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715104-rogue-amendiares-queen-of-the-afterlife-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "127": {
-      "usd": 0.09,
+      "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715141-westbrook-netrunner-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "128": {
-      "usd": 0.16,
+      "usd": 0.14,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715033-dying-night-v-s-pistol-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "129": {
-      "usd": 0.26,
+      "usd": 0.21,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715082-netwatch-netdriver-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "130": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715122-tetratronic-rippler-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "131": {
-      "usd": 0.14,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715023-chrome-reverie-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "132": {
-      "usd": 0.12,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715039-floor-it-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "133": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715062-les-elemens-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -281,47 +281,47 @@
     "134": {
       "usd": 0.27,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715083-nocturne-op55-n1-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "135": {
-      "usd": 0.22,
+      "usd": 0.26,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715096-pyramid-song-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "136": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715097-reboot-optics-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "137": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715125-three-mouths-one-desire-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "138": {
-      "usd": 9.22,
+      "usd": 8.68,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715126-towerfall-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "139": {
-      "usd": 0.13,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715129-trust-no-one-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -329,311 +329,311 @@
     "140": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715131-unlikely-bond-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "141": {
-      "usd": 86.68,
+      "usd": 86.04,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729822-adam-smasher-ender-of-legends-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "142": {
-      "usd": 36.39,
+      "usd": 35.83,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729823-dexter-deshawn-off-the-grid-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "143": {
-      "usd": 29.99,
+      "usd": 27.56,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729824-royce-psycho-on-the-edge-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "144": {
-      "usd": 92.21,
+      "usd": 90.62,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729825-v-streetkid-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "145": {
-      "usd": 39.79,
+      "usd": 39.08,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729826-dum-dum-maelstrom-triggerman-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "146": {
-      "usd": 51.41,
+      "usd": 49.7,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729827-kerry-eurodyne-axe-attitude-audience-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "147": {
-      "usd": 37.03,
+      "usd": 34.89,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729828-muamar-reyes-el-capitan-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "148": {
-      "usd": 63.99,
+      "usd": 63.4,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729829-river-ward-detective-on-the-hunt-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "149": {
-      "usd": 52.97,
+      "usd": 50.06,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729830-rogue-amendiares-preem-solo-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "150": {
-      "usd": 47.51,
+      "usd": 47.35,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729831-goro-takemura-vengeful-bodyguard-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "151": {
-      "usd": 92.76,
+      "usd": 87.67,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729832-hanako-arasaka-daughter-of-the-emperor-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "152": {
-      "usd": 51.46,
+      "usd": 49.61,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729833-jackie-welles-mama-s-favorite-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "153": {
-      "usd": 35.25,
+      "usd": 36.54,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729834-padre-man-of-the-cross-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "154": {
-      "usd": 86.83,
+      "usd": 85.93,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729835-panam-palmer-nomad-cavalry-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "155": {
-      "usd": 120.2,
+      "usd": 115.7,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729836-alt-cunningham-soulkiller-architect-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "156": {
-      "usd": 57.68,
+      "usd": 58.22,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729837-evelyn-parker-beautiful-enigma-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "157": {
-      "usd": 112.69,
+      "usd": 104.03,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729838-judy-alvarez-braindance-maestro-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "158": {
-      "usd": 40.76,
+      "usd": 40.12,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729839-wakako-okada-peace-and-harmony-ilegend-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "159": {
-      "usd": 32.49,
+      "usd": 31.61,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729840-johnny-silverhand-never-stop-fighting-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "160": {
-      "usd": 13.66,
+      "usd": 13.08,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729841-adam-smasher-metal-over-meat-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "161": {
-      "usd": 11.22,
+      "usd": 10.99,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729842-alt-cunningham-mother-of-daemons-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "162": {
-      "usd": 14.91,
+      "usd": 14.18,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729843-hanako-arasaka-in-a-gilded-cage-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "163": {
-      "usd": 17.38,
+      "usd": 17.14,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729844-the-relic-experimental-biochip-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "164": {
-      "usd": 7.9,
+      "usd": 7.59,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729845-sandayu-oda-hanako-s-guardian-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "165": {
-      "usd": 15.95,
+      "usd": 15.9,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729846-overwatch-panam-s-gift-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "166": {
-      "usd": 11.44,
+      "usd": 11.38,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729847-rogue-amendiares-queen-of-the-afterlife-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "167": {
-      "usd": 18.11,
+      "usd": 17.95,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729848-towerfall-io-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "168": {
-      "usd": 451.16,
+      "usd": 446.76,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729849-johnny-silverhand-rocking-renegade-isecret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "169": {
-      "usd": 508.26,
+      "usd": 499.47,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729850-sasha-yakovleva-won-t-let-you-down-isecret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "170": {
-      "usd": 481.69,
+      "usd": 469.58,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729851-panam-palmer-strength-through-family-isecret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "171": {
-      "usd": 312.72,
+      "usd": 305.58,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/729852-judy-alvarez-nothing-to-doubt-isecret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "001": {
-      "usd": 1.14,
+      "usd": 1.11,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715007-adam-smasher-ender-of-legends-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "002": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715031-dexter-deshawn-off-the-grid-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "003": {
-      "usd": 14.73,
+      "usd": 15.02,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715055-johnny-silverhand-rocking-renegade-secret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "004": {
-      "usd": 0.25,
+      "usd": 0.23,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715106-royce-psycho-on-the-edge-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "005A": {
-      "usd": 0.25,
+      "usd": 0.24,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715133-v-streetkid-a-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "005B": {
-      "usd": 0.15,
+      "usd": 0.17,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715134-v-streetkid-b-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "006": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715006-6th-street-recruits-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -641,7 +641,7 @@
     "007": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715014-animals-wrecker-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -649,31 +649,31 @@
     "008": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715022-chrome-fang-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "009": {
-      "usd": 0.13,
+      "usd": 0.11,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715034-el-sombreron-la-venganza-lenta-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "010": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715053-japantown-jonin-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "011": {
-      "usd": 19.86,
+      "usd": 19.82,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715054-johnny-silverhand-never-stop-fighting-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -681,7 +681,7 @@
     "012": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715059-kerry-eurodyne-the-last-rockerboy-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -689,15 +689,15 @@
     "013": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715061-la-llorona-ghost-of-the-past-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "014": {
-      "usd": 0.62,
+      "usd": 0.51,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715075-meredith-stout-stone-cold-corpo-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -705,7 +705,7 @@
     "015": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715084-octant-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -713,15 +713,15 @@
     "016": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715105-royce-don-t-call-me-simon-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "017": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715107-ruthless-lowlife-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -729,23 +729,23 @@
     "018": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715114-screw-lovelorn-fool-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "019": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715118-swordwise-huscle-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "020": {
-      "usd": 1.22,
+      "usd": 1.1,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715132-v-roamer-of-the-badlands-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -753,23 +753,23 @@
     "021": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715135-valentino-guerrera-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "022": {
-      "usd": 0.72,
+      "usd": 0.69,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715144-yorinobu-arasaka-steel-dragon-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "023": {
-      "usd": 0.1,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715016-arasaka-emergency-radioport-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -777,23 +777,23 @@
     "024": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715027-deadman-transmitter-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "025": {
-      "usd": 0.15,
+      "usd": 0.16,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715069-mantis-blades-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "026": {
-      "usd": 0.18,
+      "usd": 0.17,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715112-satori-sword-of-saburo-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -801,7 +801,7 @@
     "027": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715011-all-is-lost-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -809,23 +809,23 @@
     "028": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715015-appetite-for-destruction-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "029": {
-      "usd": 0.18,
+      "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715018-bonnie-and-clyde-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "030": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715021-carnage-at-the-colosseum-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -833,7 +833,7 @@
     "031": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715030-detonate-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -841,103 +841,103 @@
     "032": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715044-gunpoint-diplomacy-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "033": {
-      "usd": 0.15,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715049-industrial-assembly-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "034": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715086-over-the-edge-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "035": {
-      "usd": 0.24,
+      "usd": 0.15,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715116-shattered-memories-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "036": {
-      "usd": 0.57,
+      "usd": 0.53,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715032-dum-dum-maelstrom-triggerman-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "037": {
-      "usd": 0.19,
+      "usd": 0.2,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715058-kerry-eurodyne-axe-attitude-audience-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "038": {
-      "usd": 0.32,
+      "usd": 0.28,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715080-muamar-reyes-el-capitan-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "039": {
-      "usd": 0.96,
+      "usd": 0.97,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715101-river-ward-detective-on-the-hunt-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "040": {
-      "usd": 0.38,
+      "usd": 0.28,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715103-rogue-amendiares-preem-solo-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "041": {
-      "usd": 1.8,
+      "usd": 1.6,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715008-adam-smasher-metal-over-meat-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "042": {
-      "usd": 0.15,
+      "usd": 0.16,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715012-alt-cunningham-mother-of-daemons-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "043": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715017-augmented-negotiators-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "044": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715020-caliber-totentanz-s-top-dog-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -945,7 +945,7 @@
     "045": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715041-gilded-maton-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -953,7 +953,7 @@
     "046": {
       "usd": 0.08,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715047-hanako-arasaka-in-a-gilded-cage-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -961,47 +961,47 @@
     "047": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715048-heywood-ripperdoc-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "048": {
-      "usd": 5.31,
+      "usd": 4.73,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715052-jackie-welles-ride-or-die-choom-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "049": {
-      "usd": 0.16,
+      "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715065-maelstrom-goons-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "050": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715073-maxtac-suppression-team-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "051": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715085-offduty-malfini-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "052": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715102-rockn-rockerboy-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1009,7 +1009,7 @@
     "053": {
       "usd": 0.17,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715115-secondhand-bombus-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1017,7 +1017,7 @@
     "054": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715117-sketchy-ripper-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1025,7 +1025,7 @@
     "055": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715120-t-bug-amateur-philosopher-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1033,15 +1033,15 @@
     "056": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715128-trauma-team-operatives-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "057": {
-      "usd": 1.04,
+      "usd": 0.92,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715137-viktor-vektor-drop-your-illusions-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1049,15 +1049,15 @@
     "058": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715138-viktor-vektor-you-might-feel-a-little-pinch-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "059": {
-      "usd": 0.14,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715009-adrenaline-converter-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1065,15 +1065,15 @@
     "060": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715042-gorilla-arms-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "061": {
-      "usd": 0.15,
+      "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715060-kiroshi-optics-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1081,15 +1081,15 @@
     "062": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715068-mandibular-upgrade-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "063": {
-      "usd": 2.7,
+      "usd": 2.25,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715124-the-relic-experimental-biochip-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1097,39 +1097,39 @@
     "064": {
       "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715146-zetatech-faceplate-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "065": {
-      "usd": 0.1,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715010-afterparty-at-lizzie-s-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "066": {
-      "usd": 0.14,
+      "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715019-bootleg-black-sapphire-show-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "067": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715026-cyberpsychosis-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "068": {
-      "usd": 0.12,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715063-live-with-the-aftermath-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1137,7 +1137,7 @@
     "069": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715108-safety-override-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1145,55 +1145,55 @@
     "070": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715123-the-heist-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "071": {
-      "usd": 0.29,
+      "usd": 0.28,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715043-goro-takemura-vengeful-bodyguard-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "072": {
-      "usd": 0.57,
+      "usd": 0.65,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715046-hanako-arasaka-daughter-of-the-emperor-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "073": {
-      "usd": 0.19,
+      "usd": 0.21,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715051-jackie-welles-mama-s-favorite-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "074": {
-      "usd": 0.33,
+      "usd": 0.32,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715089-padre-man-of-the-cross-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "075": {
-      "usd": 0.34,
+      "usd": 0.32,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715090-panam-palmer-nomad-cavalry-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "076": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715024-corpo-security-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1201,7 +1201,7 @@
     "077": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715035-emergency-atlus-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1209,7 +1209,7 @@
     "078": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715038-field-operator-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1217,7 +1217,7 @@
     "079": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715066-maelstrom-zealots-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1225,7 +1225,7 @@
     "080": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715070-maxtac-av-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1233,39 +1233,39 @@
     "081": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715071-maxtac-heavy-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "082": {
-      "usd": 0.1,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715072-maxtac-squadron-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "083": {
-      "usd": 0.13,
+      "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715081-nadia-fighting-through-grief-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "084": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715088-pacifica-netrunner-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "085": {
-      "usd": 6.71,
+      "usd": 6.49,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715091-panam-palmer-strength-through-family-secret-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1273,31 +1273,31 @@
     "086": {
       "usd": 0.26,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715093-pepe-najarro-working-doubles-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "087": {
-      "usd": 0.31,
+      "usd": 0.32,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715098-riding-nomad-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "088": {
-      "usd": 0.09,
+      "usd": 0.13,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715109-sandayu-oda-hanako-s-guardian-rare-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "089": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715113-saul-bright-stormrider-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1305,15 +1305,15 @@
     "090": {
       "usd": 0.07,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715130-tyger-s-whisper-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "091": {
-      "usd": 0.12,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715136-valentino-street-racer-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1321,15 +1321,15 @@
     "092": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715143-wraith-marauders-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "093": {
-      "usd": 2.95,
+      "usd": 3.52,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715087-overwatch-panam-s-gift-epic-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
@@ -1337,95 +1337,95 @@
     "094": {
       "usd": 0.16,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715099-riot-shield-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "095": {
-      "usd": 0.34,
+      "usd": 0.29,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715110-sandevistan-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "096": {
-      "usd": 0.11,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715145-zetatech-berserk-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "097": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715025-corporate-surveillance-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "098": {
-      "usd": 0.15,
+      "usd": 0.14,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715005-don-t-fear-the-reaper-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "099": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715040-fool-on-the-hill-cyberpunk-tcg-welcome-to-night-city-retail",
       "priceType": "market_reference"
     },
     "T001": {
-      "usd": 2.89,
+      "usd": 2.77,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715199-yorinobu-arasaka-embracing-destruction-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
     },
     "T002": {
-      "usd": 9.24,
+      "usd": 9.17,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715198-viktor-vektor-sit-down-and-relax-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
     },
     "T003": {
-      "usd": 2.92,
+      "usd": 3.28,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715197-goro-takemura-hands-unclean-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
     },
     "T004": {
-      "usd": 4.32,
+      "usd": 4.46,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715196-saburo-arasaka-stubborn-patriarch-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
     },
     "T005": {
-      "usd": 13.13,
+      "usd": 12.89,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715195-jackie-welles-pour-one-out-for-me-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
     },
     "T006": {
-      "usd": 8.88,
+      "usd": 8.58,
       "printing": "Foil",
-      "observedDate": "2026-11-30",
+      "observedDate": "2026-12-02",
       "sourceName": "ValueMyCard / TCGplayer US market reference",
       "sourceUrl": "https://valuemycard.com/card/715194-v-corporate-exile-cyberpunk-tcg-box-toppers-retail",
       "priceType": "market_reference"
