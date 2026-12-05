@@ -2,17 +2,17 @@
   "beta": {
     "edition": "beta",
     "cardsCompared": 178,
-    "exactMatches": 121,
-    "within5pct": 154,
+    "exactMatches": 89,
+    "within5pct": 130,
     "flagged": 0,
-    "medianAbsPct": 0.0
+    "medianAbsPct": 0.1
   },
   "retail": {
     "edition": "retail",
     "cardsCompared": 178,
-    "exactMatches": 93,
-    "within5pct": 136,
+    "exactMatches": 78,
+    "within5pct": 120,
     "flagged": 0,
-    "medianAbsPct": 0.0
+    "medianAbsPct": 0.7
   }
 }
