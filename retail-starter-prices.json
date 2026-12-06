@@ -7,22 +7,22 @@
       "label": "The Heist · Retail",
       "setCode": "SD01",
       "sourceUrl": "https://www.tcgplayer.com/search/cyberpunk-tcg/product?setName=all&productLineName=cyberpunk-tcg&groupId=24859",
-      "observedDate": "2026-12-04",
+      "observedDate": "2026-12-05",
       "prices": {
         "001": {
-          "usd": 3.88,
+          "usd": 3.82,
           "printing": "Foil",
           "name": "Viktor Vektor: Sit Down and Relax",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715265/cyberpunk-tcg-the-heist-retail-starter-deck-viktor-vektor-sit-down-and-relax",
           "condition": "Ungraded market reference"
         },
         "002": {
-          "usd": 10.51,
+          "usd": 10.47,
           "printing": "Normal",
           "name": "Dexter DeShawn: One Last Chance",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715266/cyberpunk-tcg-the-heist-retail-starter-deck-dexter-deshawn-one-last-chance",
           "condition": "Ungraded market reference"
@@ -31,7 +31,7 @@
           "usd": 0.1,
           "printing": "Normal",
           "name": "Heywood Ripperdoc",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715267/cyberpunk-tcg-the-heist-retail-starter-deck-heywood-ripperdoc",
           "condition": "Ungraded market reference"
@@ -40,7 +40,7 @@
           "usd": 0.13,
           "printing": "Normal",
           "name": "Offduty Malfini",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715268/cyberpunk-tcg-the-heist-retail-starter-deck-offduty-malfini",
           "condition": "Ungraded market reference"
@@ -49,7 +49,7 @@
           "usd": 0.44,
           "printing": "Normal",
           "name": "Secondhand Bombus",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715269/cyberpunk-tcg-the-heist-retail-starter-deck-secondhand-bombus",
           "condition": "Ungraded market reference"
@@ -58,7 +58,7 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "Kiroshi Optics",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715271/cyberpunk-tcg-the-heist-retail-starter-deck-kiroshi-optics",
           "condition": "Ungraded market reference"
@@ -67,7 +67,7 @@
           "usd": 0.12,
           "printing": "Normal",
           "name": "Mandibular Upgrade",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715272/cyberpunk-tcg-the-heist-retail-starter-deck-mandibular-upgrade",
           "condition": "Ungraded market reference"
@@ -76,7 +76,7 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "Zetatech Faceplate",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715273/cyberpunk-tcg-the-heist-retail-starter-deck-zetatech-faceplate",
           "condition": "Ungraded market reference"
@@ -85,25 +85,25 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "Afterparty at Lizzie's",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715274/cyberpunk-tcg-the-heist-retail-starter-deck-afterparty-at-lizzies",
           "condition": "Ungraded market reference"
         },
         "011": {
-          "usd": 10.62,
+          "usd": 10.41,
           "printing": "Foil",
           "name": "Jackie Welles: Pour One Out For Me",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715275/cyberpunk-tcg-the-heist-retail-starter-deck-jackie-welles-pour-one-out-for-me",
           "condition": "Ungraded market reference"
         },
         "012": {
-          "usd": 3.35,
+          "usd": 3.08,
           "printing": "Foil",
           "name": "V: Corporate Exile",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715276/cyberpunk-tcg-the-heist-retail-starter-deck-v-corporate-exile",
           "condition": "Ungraded market reference"
@@ -112,7 +112,7 @@
           "usd": 0.1,
           "printing": "Normal",
           "name": "Delamain Cab",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715277/cyberpunk-tcg-the-heist-retail-starter-deck-delamain-cab",
           "condition": "Ungraded market reference"
@@ -121,16 +121,16 @@
           "usd": 0.16,
           "printing": "Normal",
           "name": "Evelyn Parker: Scheming Siren",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715278/cyberpunk-tcg-the-heist-retail-starter-deck-evelyn-parker-scheming-siren",
           "condition": "Ungraded market reference"
         },
         "015": {
-          "usd": 5.3,
+          "usd": 5.18,
           "printing": "Normal",
           "name": "MT0D12 Flathead",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715279/cyberpunk-tcg-the-heist-retail-starter-deck-mt0d12-flathead",
           "condition": "Ungraded market reference"
@@ -139,7 +139,7 @@
           "usd": 0.12,
           "printing": "Normal",
           "name": "Psycho Squad",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715280/cyberpunk-tcg-the-heist-retail-starter-deck-psycho-squad",
           "condition": "Ungraded market reference"
@@ -148,7 +148,7 @@
           "usd": 0.17,
           "printing": "Foil",
           "name": "Dying Night: V's Pistol",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715281/cyberpunk-tcg-the-heist-retail-starter-deck-dying-night-vs-pistol",
           "condition": "Ungraded market reference"
@@ -157,7 +157,7 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "Tetratonic Rippler",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715282/cyberpunk-tcg-the-heist-retail-starter-deck-tetratonic-rippler",
           "condition": "Ungraded market reference"
@@ -166,7 +166,7 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "Floor It",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715283/cyberpunk-tcg-the-heist-retail-starter-deck-floor-it",
           "condition": "Ungraded market reference"
@@ -175,7 +175,7 @@
           "usd": 0.14,
           "printing": "Normal",
           "name": "Reboot Optics",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715284/cyberpunk-tcg-the-heist-retail-starter-deck-reboot-optics",
           "condition": "Ungraded market reference"
@@ -186,22 +186,22 @@
       "label": "Embracing Power · Retail",
       "setCode": "SD02",
       "sourceUrl": "https://www.tcgplayer.com/search/cyberpunk-tcg/product?setName=all&productLineName=cyberpunk-tcg&groupId=24858",
-      "observedDate": "2026-12-04",
+      "observedDate": "2026-12-05",
       "prices": {
         "001": {
           "usd": 3.0,
           "printing": "Foil",
           "name": "Yorinobu Arasaka: Embracing Destruction",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715219/cyberpunk-tcg-embracing-power-retail-starter-deck-yorinobu-arasaka-embracing-destruction",
           "condition": "Ungraded market reference"
         },
         "003": {
-          "usd": 5.79,
+          "usd": 5.76,
           "printing": "Normal",
           "name": "Minotaur",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715221/cyberpunk-tcg-embracing-power-retail-starter-deck-minotaur",
           "condition": "Ungraded market reference"
@@ -210,7 +210,7 @@
           "usd": 0.14,
           "printing": "Normal",
           "name": "Swordwise Huscle",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715223/cyberpunk-tcg-embracing-power-retail-starter-deck-swordwise-huscle",
           "condition": "Ungraded market reference"
@@ -219,7 +219,7 @@
           "usd": 0.1,
           "printing": "Normal",
           "name": "Arasaka Emergency Radioport",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715224/cyberpunk-tcg-embracing-power-retail-starter-deck-arasaka-emergency-radioport",
           "condition": "Ungraded market reference"
@@ -228,7 +228,7 @@
           "usd": 0.18,
           "printing": "Normal",
           "name": "Mantis Blades",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715225/cyberpunk-tcg-embracing-power-retail-starter-deck-mantis-blades",
           "condition": "Ungraded market reference"
@@ -237,7 +237,7 @@
           "usd": 0.42,
           "printing": "Normal",
           "name": "Satori: Sword of Saburo",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715226/cyberpunk-tcg-embracing-power-retail-starter-deck-satori-sword-of-saburo",
           "condition": "Ungraded market reference"
@@ -252,10 +252,10 @@
           "condition": "Ungraded market reference"
         },
         "012": {
-          "usd": 5.5,
+          "usd": 5.27,
           "printing": "Foil",
           "name": "Goro Takemura: Hands Unclean",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715230/cyberpunk-tcg-embracing-power-retail-starter-deck-goro-takemura-hands-unclean",
           "condition": "Ungraded market reference"
@@ -264,7 +264,7 @@
           "usd": 4.75,
           "printing": "Foil",
           "name": "Saburo Arasaka: Stubborn Patriarch",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715231/cyberpunk-tcg-embracing-power-retail-starter-deck-saburo-arasaka-stubborn-patriarch",
           "condition": "Ungraded market reference"
@@ -273,16 +273,16 @@
           "usd": 0.1,
           "printing": "Normal",
           "name": "Corpo Security",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715232/cyberpunk-tcg-embracing-power-retail-starter-deck-corpo-security",
           "condition": "Ungraded market reference"
         },
         "017": {
-          "usd": 8.68,
+          "usd": 8.54,
           "printing": "Normal",
           "name": "Goro Takemura: Losing His Way",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715235/cyberpunk-tcg-embracing-power-retail-starter-deck-goro-takemura-losing-his-way",
           "condition": "Ungraded market reference"
@@ -291,7 +291,7 @@
           "usd": 0.15,
           "printing": "Normal",
           "name": "MaxTac AV",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715236/cyberpunk-tcg-embracing-power-retail-starter-deck-maxtac-av",
           "condition": "Ungraded market reference"
@@ -300,7 +300,7 @@
           "usd": 0.14,
           "printing": "Normal",
           "name": "Sandevistan",
-          "observedDate": "2026-12-04",
+          "observedDate": "2026-12-05",
           "source": "TCGCSV / TCGplayer US market price",
           "sourceUrl": "https://www.tcgplayer.com/product/715237/cyberpunk-tcg-embracing-power-retail-starter-deck-sandevistan",
           "condition": "Ungraded market reference"
@@ -308,5 +308,5 @@
       }
     }
   },
-  "observedDate": "2026-12-04"
+  "observedDate": "2026-12-05"
 }
