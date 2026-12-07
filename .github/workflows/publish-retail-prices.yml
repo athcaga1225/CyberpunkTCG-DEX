@@ -7,9 +7,8 @@ on:
       - '.github/workflows/publish-retail-prices.yml'
       - 'scripts/update-retail-prices.py'
   workflow_dispatch:
-  schedule:
-    # Daily at 10:30 Asia/Taipei (02:30 UTC); GitHub schedules can be delayed.
-    - cron: '30 2 * * *'
+  # Daily schedule removed 2026-12-07: ValueMyCard stopped updating after 2026-12-03.
+  # Prices now come from TCGCSV (tcgcsv-shadow-prices.yml). Can still be run by hand.
 permissions:
   contents: write
 concurrency:

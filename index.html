@@ -3056,7 +3056,8 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             else usd.textContent = '尚無報價';
             const twd = $('twd'); twd.replaceChildren(); if (p && Number.isFinite(p.usd)) { const prefix = document.createElement('span'); prefix.className = 'twd-prefix'; prefix.textContent = '約 NT$'; const amount = document.createElement('span'); twd.append(prefix, amount); animateMarketAmount(amount,Math.round(p.usd*rate),Number.isFinite(oldTWD)?oldTWD:0,n=>Math.round(n).toLocaleString('zh-TW')); }
             $('pricenote').textContent = p ? '報價日期：' + (p.observedDate || (activeEdition === 'retail' ? retailPriceDate : priceDate)) + '。' + (activeSection === "starter" ? '初始牌組獨立報價（' + p.printing + '），不沿用主系列同號價格' + (activeEdition === 'retail' ? '。' : '；尚無價格走勢。') : activeEdition === "retail" ? '來源：' + (p.sourceName || "未註明") + '。' : '不同來源日期可能不同。') : '尚未建立這張卡的價格紀錄。';
-            $('tcg').href = 'https://www.tcgplayer.com/search/all/product?q=' + encodeURIComponent("Cyberpunk TCG " + (activeSection === "starter" ? (activeStarter === "heist" ? "The Heist " + (activeEdition === "retail" ? "Retail" : "Beta") + " starter " : "Embracing Power " + (activeEdition === "retail" ? "Retail" : "Beta") + " starter ") : "Welcome to Night City " + (activeEdition === "retail" ? "Retail " : "Beta ")) + code + " " + entry.name);
+            // Link straight to the card's TCGplayer product page when the price record has one; otherwise search.
+            $('tcg').href = /^https:\/\/www\.tcgplayer\.com\/product\//.test(p?.sourceUrl || '') ? p.sourceUrl : 'https://www.tcgplayer.com/search/all/product?q=' + encodeURIComponent("Cyberpunk TCG " + (activeSection === "starter" ? (activeStarter === "heist" ? "The Heist " + (activeEdition === "retail" ? "Retail" : "Beta") + " starter " : "Embracing Power " + (activeEdition === "retail" ? "Retail" : "Beta") + " starter ") : "Welcome to Night City " + (activeEdition === "retail" ? "Retail " : "Beta ")) + code + " " + entry.name);
             // Use only individually verified official printing URLs. Unverified entries
             // fall back to the official database instead of constructing guessed slugs.
             const verifiedBetaPrintings = {
@@ -3226,7 +3227,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             const today=new Date().toISOString().slice(0,10);
             const threshold=days?new Date(Date.now()-days*86400000).toISOString().slice(0,10):"2026-09-10";
             const points=all.filter(p=>p.date>=threshold&&p.date<=today);
-            note.textContent="ValueMyCard / TCGplayer 市場參考價（USD），非逐筆成交價；缺少資料的日期不補值。";
+            note.textContent="TCGplayer 市場參考價（USD），2026/12/3 前取自 ValueMyCard，之後取自 TCGCSV；非逐筆成交價，缺少資料的日期不補值。";
             // The summary always compares the latest two weeks, independent of the chart's visible range.
             const latest=all.filter(p=>p.date<=today).at(-1);
             const twoWeekStart=latest?new Date(Date.parse(latest.date+"T00:00:00Z")-14*86400000).toISOString().slice(0,10):null;

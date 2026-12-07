@@ -1,8 +1,9 @@
-name: TCGCSV shadow prices (comparison only)
+name: TCGCSV prices (daily)
 
-# Collects TCGplayer market prices from TCGCSV into tcgcsv/ and writes a
-# comparison report against the live ValueMyCard data. It never modifies
-# prices.json, retail-prices.json or their history files.
+# Collects TCGplayer market prices from TCGCSV into tcgcsv/ (validated by number,
+# name and rarity), then publishes them as the site's Beta and Retail prices:
+# prices.json, retail-prices.json and their history files. Since 2026-12-07 this
+# replaces the ValueMyCard workflows, whose source stopped updating on 2026-12-03.
 
 on:
   schedule:
@@ -46,6 +47,9 @@ jobs:
             python scripts/update-tcgcsv-prices.py
           fi
 
+      - name: Publish site prices
+        run: python scripts/publish-tcgcsv-prices.py
+
       - name: Show comparison summary
         if: always()
         run: |
@@ -53,16 +57,17 @@ jobs:
             cat tcgcsv/compare-report.md >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: Commit shadow data
+      - name: Commit prices
         run: |
-          if git diff --quiet -- tcgcsv && [ -z "$(git ls-files --others --exclude-standard tcgcsv)" ]; then
+          files="tcgcsv prices.json price-history.json retail-prices.json retail-price-history.json"
+          if git diff --quiet -- $files && [ -z "$(git ls-files --others --exclude-standard tcgcsv)" ]; then
             echo "No new TCGCSV observations."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tcgcsv
-          git commit -m "Update TCGCSV shadow prices"
+          git add $files
+          git commit -m "data: TCGplayer market prices from TCGCSV"
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 5
