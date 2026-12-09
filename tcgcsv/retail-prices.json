@@ -1,29 +1,29 @@
 {
   "version": 1,
   "edition": "Welcome to Night City — Retail",
-  "observedDate": "2026-12-07",
-  "sourceUpdatedAt": "2026-12-07T20:06:16+0000",
+  "observedDate": "2026-12-08",
+  "sourceUpdatedAt": "2026-12-08T20:09:21+0000",
   "priceType": "market_reference",
   "currency": "USD",
   "notes": "178 TCGplayer US market prices via TCGCSV (category 92, groups 24855 and 24857). usd = marketPrice; null when TCGplayer has too few sales (0 cards). Shadow data for comparison only — not used by the site yet. Not completed sales.",
   "prices": {
     "001": {
-      "usd": 0.97,
+      "usd": 0.94,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715007/cyberpunk-tcg-welcome-to-night-city-retail-adam-smasher-ender-of-legends-epic",
       "priceType": "market_reference",
       "productId": 715007,
       "tcgplayerName": "Adam Smasher - Ender of Legends (Epic)",
-      "lowPrice": 0.75,
-      "midPrice": 1.89,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 0.79,
+      "midPrice": 1.87,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "002": {
-      "usd": 0.17,
+      "usd": 0.16,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715031/cyberpunk-tcg-welcome-to-night-city-retail-dexter-deshawn-off-the-grid-rare",
       "priceType": "market_reference",
@@ -31,64 +31,64 @@
       "tcgplayerName": "Dexter DeShawn - Off the Grid (Rare)",
       "lowPrice": 0.05,
       "midPrice": 0.23,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "003": {
-      "usd": 14.94,
+      "usd": 14.47,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715055/cyberpunk-tcg-welcome-to-night-city-retail-johnny-silverhand-rocking-renegade-secret",
       "priceType": "market_reference",
       "productId": 715055,
       "tcgplayerName": "Johnny Silverhand - Rocking Renegade (Secret)",
-      "lowPrice": 13.93,
-      "midPrice": 15.7,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 10.0,
+      "midPrice": 15.6,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "004": {
       "usd": 0.2,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715106/cyberpunk-tcg-welcome-to-night-city-retail-royce-psycho-on-the-edge-rare",
       "priceType": "market_reference",
       "productId": 715106,
       "tcgplayerName": "Royce - Psycho on the Edge (Rare)",
-      "lowPrice": 0.08,
+      "lowPrice": 0.1,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "005A": {
       "usd": 0.19,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715133/cyberpunk-tcg-welcome-to-night-city-retail-v-streetkid-a",
       "priceType": "market_reference",
       "productId": 715133,
       "tcgplayerName": "V - Streetkid (a)",
       "lowPrice": 0.08,
-      "midPrice": 0.3,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.25,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "005B": {
       "usd": 0.2,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715134/cyberpunk-tcg-welcome-to-night-city-retail-v-streetkid-b",
       "priceType": "market_reference",
       "productId": 715134,
       "tcgplayerName": "V - Streetkid (b)",
       "lowPrice": 0.05,
-      "midPrice": 0.23,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.25,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "006": {
-      "usd": 0.11,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715006/cyberpunk-tcg-welcome-to-night-city-retail-6th-street-recruits",
       "priceType": "market_reference",
@@ -96,12 +96,12 @@
       "tcgplayerName": "6th Street Recruits",
       "lowPrice": 0.02,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "007": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715014/cyberpunk-tcg-welcome-to-night-city-retail-animals-wrecker",
       "priceType": "market_reference",
@@ -109,12 +109,12 @@
       "tcgplayerName": "Animals Wrecker",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "008": {
       "usd": 0.07,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715022/cyberpunk-tcg-welcome-to-night-city-retail-chrome-fang",
       "priceType": "market_reference",
@@ -122,12 +122,12 @@
       "tcgplayerName": "Chrome Fang",
       "lowPrice": 0.01,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "009": {
       "usd": 0.1,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715034/cyberpunk-tcg-welcome-to-night-city-retail-el-sombreron-la-venganza-lenta",
       "priceType": "market_reference",
@@ -135,12 +135,12 @@
       "tcgplayerName": "El Sombreron - La Venganza Lenta",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "010": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715053/cyberpunk-tcg-welcome-to-night-city-retail-japantown-jonin",
       "priceType": "market_reference",
@@ -148,25 +148,25 @@
       "tcgplayerName": "Japantown Jonin",
       "lowPrice": 0.04,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "011": {
-      "usd": 16.17,
+      "usd": 16.35,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715054/cyberpunk-tcg-welcome-to-night-city-retail-johnny-silverhand-never-stop-fighting-epic",
       "priceType": "market_reference",
       "productId": 715054,
       "tcgplayerName": "Johnny Silverhand - Never Stop Fighting (Epic)",
       "lowPrice": 14.0,
-      "midPrice": 19.99,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 19.87,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "012": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715059/cyberpunk-tcg-welcome-to-night-city-retail-kerry-eurodyne-the-last-rockerboy",
       "priceType": "market_reference",
@@ -174,38 +174,38 @@
       "tcgplayerName": "Kerry Eurodyne - The Last Rockerboy",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "013": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715061/cyberpunk-tcg-welcome-to-night-city-retail-la-llorona-ghost-of-the-past",
       "priceType": "market_reference",
       "productId": 715061,
       "tcgplayerName": "La Llorona - Ghost of the Past",
       "lowPrice": 0.05,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "014": {
-      "usd": 0.59,
+      "usd": 0.6,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715075/cyberpunk-tcg-welcome-to-night-city-retail-meredith-stout-stone-cold-corpo",
       "priceType": "market_reference",
       "productId": 715075,
       "tcgplayerName": "Meredith Stout - Stone Cold Corpo",
       "lowPrice": 0.23,
-      "midPrice": 0.64,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.62,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "015": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715084/cyberpunk-tcg-welcome-to-night-city-retail-octant",
       "priceType": "market_reference",
@@ -213,25 +213,25 @@
       "tcgplayerName": "Octant",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "016": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715105/cyberpunk-tcg-welcome-to-night-city-retail-royce-dont-call-me-simon",
       "priceType": "market_reference",
       "productId": 715105,
       "tcgplayerName": "Royce - Don't Call Me Simon",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.2,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "017": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715107/cyberpunk-tcg-welcome-to-night-city-retail-ruthless-lowlife",
       "priceType": "market_reference",
@@ -239,12 +239,12 @@
       "tcgplayerName": "Ruthless Lowlife",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "018": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715114/cyberpunk-tcg-welcome-to-night-city-retail-screw-lovelorn-fool",
       "priceType": "market_reference",
@@ -252,12 +252,12 @@
       "tcgplayerName": "Screw - Lovelorn Fool",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "019": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715118/cyberpunk-tcg-welcome-to-night-city-retail-swordwise-huscle",
       "priceType": "market_reference",
@@ -265,77 +265,77 @@
       "tcgplayerName": "Swordwise Huscle",
       "lowPrice": 0.02,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "020": {
-      "usd": 0.92,
+      "usd": 1.01,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715132/cyberpunk-tcg-welcome-to-night-city-retail-v-roamer-of-the-badlands",
       "priceType": "market_reference",
       "productId": 715132,
       "tcgplayerName": "V - Roamer of the Badlands",
       "lowPrice": 0.5,
-      "midPrice": 1.57,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 1.51,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "021": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715135/cyberpunk-tcg-welcome-to-night-city-retail-valentino-guerrera",
       "priceType": "market_reference",
       "productId": 715135,
       "tcgplayerName": "Valentino Guerrera",
       "lowPrice": 0.04,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "022": {
       "usd": 0.67,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715144/cyberpunk-tcg-welcome-to-night-city-retail-yorinobu-arasaka-steel-dragon",
       "priceType": "market_reference",
       "productId": 715144,
       "tcgplayerName": "Yorinobu Arasaka - Steel Dragon",
       "lowPrice": 0.5,
-      "midPrice": 0.98,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.96,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "023": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715016/cyberpunk-tcg-welcome-to-night-city-retail-arasaka-emergency-radioport",
       "priceType": "market_reference",
       "productId": 715016,
       "tcgplayerName": "Arasaka Emergency Radioport",
       "lowPrice": 0.02,
-      "midPrice": 0.18,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "024": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715027/cyberpunk-tcg-welcome-to-night-city-retail-deadman-transmitter",
       "priceType": "market_reference",
       "productId": 715027,
       "tcgplayerName": "Deadman Transmitter",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "025": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715069/cyberpunk-tcg-welcome-to-night-city-retail-mantis-blades",
       "priceType": "market_reference",
@@ -343,12 +343,12 @@
       "tcgplayerName": "Mantis Blades",
       "lowPrice": 0.06,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "026": {
       "usd": 0.17,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715112/cyberpunk-tcg-welcome-to-night-city-retail-satori-sword-of-saburo",
       "priceType": "market_reference",
@@ -356,12 +356,12 @@
       "tcgplayerName": "Satori - Sword of Saburo",
       "lowPrice": 0.05,
       "midPrice": 0.22,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "027": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715011/cyberpunk-tcg-welcome-to-night-city-retail-all-is-lost",
       "priceType": "market_reference",
@@ -369,64 +369,64 @@
       "tcgplayerName": "All is Lost",
       "lowPrice": 0.03,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "028": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715015/cyberpunk-tcg-welcome-to-night-city-retail-appetite-for-destruction",
       "priceType": "market_reference",
       "productId": 715015,
       "tcgplayerName": "Appetite for Destruction",
       "lowPrice": 0.03,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "029": {
-      "usd": 0.13,
+      "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715018/cyberpunk-tcg-welcome-to-night-city-retail-bonnie-and-clyde",
       "priceType": "market_reference",
       "productId": 715018,
       "tcgplayerName": "Bonnie and Clyde",
       "lowPrice": 0.04,
-      "midPrice": 0.22,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.2,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "030": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715021/cyberpunk-tcg-welcome-to-night-city-retail-carnage-at-the-colosseum",
       "priceType": "market_reference",
       "productId": 715021,
       "tcgplayerName": "Carnage at the Colosseum",
       "lowPrice": 0.03,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "031": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715030/cyberpunk-tcg-welcome-to-night-city-retail-detonate",
       "priceType": "market_reference",
       "productId": 715030,
       "tcgplayerName": "Detonate",
       "lowPrice": 0.03,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "032": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715044/cyberpunk-tcg-welcome-to-night-city-retail-gunpoint-diplomacy",
       "priceType": "market_reference",
@@ -434,25 +434,25 @@
       "tcgplayerName": "Gunpoint Diplomacy",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "033": {
-      "usd": 0.12,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715049/cyberpunk-tcg-welcome-to-night-city-retail-industrial-assembly",
       "priceType": "market_reference",
       "productId": 715049,
       "tcgplayerName": "Industrial Assembly",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "034": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715086/cyberpunk-tcg-welcome-to-night-city-retail-over-the-edge",
       "priceType": "market_reference",
@@ -460,12 +460,12 @@
       "tcgplayerName": "Over the Edge",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "035": {
-      "usd": 0.15,
+      "usd": 0.14,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715116/cyberpunk-tcg-welcome-to-night-city-retail-shattered-memories",
       "priceType": "market_reference",
@@ -473,25 +473,25 @@
       "tcgplayerName": "Shattered Memories",
       "lowPrice": 0.08,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "036": {
-      "usd": 0.48,
+      "usd": 0.49,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715032/cyberpunk-tcg-welcome-to-night-city-retail-dum-dum-maelstrom-triggerman-rare",
       "priceType": "market_reference",
       "productId": 715032,
       "tcgplayerName": "Dum Dum - Maelstrom Triggerman (Rare)",
       "lowPrice": 0.2,
-      "midPrice": 0.67,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.65,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "037": {
       "usd": 0.21,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715058/cyberpunk-tcg-welcome-to-night-city-retail-kerry-eurodyne-axe-attitude-audience-rare",
       "priceType": "market_reference",
@@ -499,38 +499,38 @@
       "tcgplayerName": "Kerry Eurodyne - Axe, Attitude, Audience (Rare)",
       "lowPrice": 0.15,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "038": {
       "usd": 0.2,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715080/cyberpunk-tcg-welcome-to-night-city-retail-muamar-reyes-el-capitan-rare",
       "priceType": "market_reference",
       "productId": 715080,
       "tcgplayerName": "Muamar Reyes - El Capitan (Rare)",
       "lowPrice": 0.05,
-      "midPrice": 0.32,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.3,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "039": {
-      "usd": 0.84,
+      "usd": 0.78,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715101/cyberpunk-tcg-welcome-to-night-city-retail-river-ward-detective-on-the-hunt-rare",
       "priceType": "market_reference",
       "productId": 715101,
       "tcgplayerName": "River Ward - Detective on the Hunt (Rare)",
       "lowPrice": 0.25,
-      "midPrice": 0.98,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.99,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "040": {
-      "usd": 0.29,
+      "usd": 0.28,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715103/cyberpunk-tcg-welcome-to-night-city-retail-rogue-amendiares-preem-solo-rare",
       "priceType": "market_reference",
@@ -538,12 +538,12 @@
       "tcgplayerName": "Rogue Amendiares - Preem Solo (Rare)",
       "lowPrice": 0.18,
       "midPrice": 0.4,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "041": {
-      "usd": 1.0,
+      "usd": 1.01,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715008/cyberpunk-tcg-welcome-to-night-city-retail-adam-smasher-metal-over-meat-epic",
       "priceType": "market_reference",
@@ -551,12 +551,12 @@
       "tcgplayerName": "Adam Smasher - Metal Over Meat (Epic)",
       "lowPrice": 0.5,
       "midPrice": 1.65,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "042": {
-      "usd": 0.16,
+      "usd": 0.15,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715012/cyberpunk-tcg-welcome-to-night-city-retail-alt-cunningham-mother-of-daemons-rare",
       "priceType": "market_reference",
@@ -564,12 +564,12 @@
       "tcgplayerName": "Alt Cunningham - Mother of Daemons (Rare)",
       "lowPrice": 0.08,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "043": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715017/cyberpunk-tcg-welcome-to-night-city-retail-augmented-negotiators",
       "priceType": "market_reference",
@@ -577,12 +577,12 @@
       "tcgplayerName": "Augmented Negotiators",
       "lowPrice": 0.05,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "044": {
       "usd": 0.11,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715020/cyberpunk-tcg-welcome-to-night-city-retail-caliber-totentanzs-top-dog",
       "priceType": "market_reference",
@@ -590,38 +590,38 @@
       "tcgplayerName": "Caliber - Totentanz's Top Dog",
       "lowPrice": 0.05,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "045": {
       "usd": 0.07,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715041/cyberpunk-tcg-welcome-to-night-city-retail-gilded-maton",
       "priceType": "market_reference",
       "productId": 715041,
       "tcgplayerName": "Gilded Maton",
       "lowPrice": 0.01,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "046": {
-      "usd": 0.09,
+      "usd": 0.1,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715047/cyberpunk-tcg-welcome-to-night-city-retail-hanako-arasaka-in-a-gilded-cage-rare",
       "priceType": "market_reference",
       "productId": 715047,
       "tcgplayerName": "Hanako Arasaka - In a Gilded Cage (Rare)",
       "lowPrice": 0.01,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "047": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715048/cyberpunk-tcg-welcome-to-night-city-retail-heywood-ripperdoc",
       "priceType": "market_reference",
@@ -629,64 +629,64 @@
       "tcgplayerName": "Heywood Ripperdoc",
       "lowPrice": 0.04,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "048": {
-      "usd": 4.17,
+      "usd": 3.98,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715052/cyberpunk-tcg-welcome-to-night-city-retail-jackie-welles-ride-or-die-choom",
       "priceType": "market_reference",
       "productId": 715052,
       "tcgplayerName": "Jackie Welles - Ride or Die Choom",
-      "lowPrice": 2.87,
-      "midPrice": 5.37,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 2.49,
+      "midPrice": 5.34,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "049": {
-      "usd": 0.14,
+      "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715065/cyberpunk-tcg-welcome-to-night-city-retail-maelstrom-goons",
       "priceType": "market_reference",
       "productId": 715065,
       "tcgplayerName": "Maelstrom Goons",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "050": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715073/cyberpunk-tcg-welcome-to-night-city-retail-maxtac-suppression-team",
       "priceType": "market_reference",
       "productId": 715073,
       "tcgplayerName": "MaxTac Suppression Team",
       "lowPrice": 0.04,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "051": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715085/cyberpunk-tcg-welcome-to-night-city-retail-offduty-malfini",
       "priceType": "market_reference",
       "productId": 715085,
       "tcgplayerName": "Offduty Malfini",
       "lowPrice": 0.05,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "052": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715102/cyberpunk-tcg-welcome-to-night-city-retail-rockn-rockerboy",
       "priceType": "market_reference",
@@ -694,12 +694,12 @@
       "tcgplayerName": "Rockn' Rockerboy",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "053": {
       "usd": 0.17,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715115/cyberpunk-tcg-welcome-to-night-city-retail-secondhand-bombus",
       "priceType": "market_reference",
@@ -707,12 +707,12 @@
       "tcgplayerName": "Secondhand Bombus",
       "lowPrice": 0.1,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "054": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715117/cyberpunk-tcg-welcome-to-night-city-retail-sketchy-ripper",
       "priceType": "market_reference",
@@ -720,12 +720,12 @@
       "tcgplayerName": "Sketchy Ripper",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "055": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715120/cyberpunk-tcg-welcome-to-night-city-retail-t-bug-amateur-philosopher",
       "priceType": "market_reference",
@@ -733,12 +733,12 @@
       "tcgplayerName": "T-Bug - Amateur Philosopher",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "056": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715128/cyberpunk-tcg-welcome-to-night-city-retail-trauma-team-operatives",
       "priceType": "market_reference",
@@ -746,12 +746,12 @@
       "tcgplayerName": "Trauma Team Operatives",
       "lowPrice": 0.05,
       "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "057": {
-      "usd": 1.11,
+      "usd": 1.12,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715137/cyberpunk-tcg-welcome-to-night-city-retail-viktor-vektor-drop-your-illusions",
       "priceType": "market_reference",
@@ -759,12 +759,12 @@
       "tcgplayerName": "Viktor Vektor - Drop Your Illusions",
       "lowPrice": 0.9,
       "midPrice": 1.02,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "058": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715138/cyberpunk-tcg-welcome-to-night-city-retail-viktor-vektor-you-might-feel-a-little-pinch",
       "priceType": "market_reference",
@@ -772,38 +772,38 @@
       "tcgplayerName": "Viktor Vektor - You Might Feel a Little Pinch",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "059": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715009/cyberpunk-tcg-welcome-to-night-city-retail-adrenaline-converter",
       "priceType": "market_reference",
       "productId": 715009,
       "tcgplayerName": "Adrenaline Converter",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "060": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715042/cyberpunk-tcg-welcome-to-night-city-retail-gorilla-arms",
       "priceType": "market_reference",
       "productId": 715042,
       "tcgplayerName": "Gorilla Arms",
       "lowPrice": 0.05,
-      "midPrice": 0.18,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "061": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715060/cyberpunk-tcg-welcome-to-night-city-retail-kiroshi-optics",
       "priceType": "market_reference",
@@ -811,25 +811,25 @@
       "tcgplayerName": "Kiroshi Optics",
       "lowPrice": 0.04,
       "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "062": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715068/cyberpunk-tcg-welcome-to-night-city-retail-mandibular-upgrade",
       "priceType": "market_reference",
       "productId": 715068,
       "tcgplayerName": "Mandibular Upgrade",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.18,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "063": {
-      "usd": 2.69,
+      "usd": 2.54,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715124/cyberpunk-tcg-welcome-to-night-city-retail-the-relic-experimental-biochip-epic",
       "priceType": "market_reference",
@@ -837,12 +837,12 @@
       "tcgplayerName": "The Relic - Experimental Biochip (Epic)",
       "lowPrice": 2.0,
       "midPrice": 3.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "064": {
       "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715146/cyberpunk-tcg-welcome-to-night-city-retail-zetatech-faceplate",
       "priceType": "market_reference",
@@ -850,51 +850,51 @@
       "tcgplayerName": "Zetatech Faceplate",
       "lowPrice": 0.1,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "065": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715010/cyberpunk-tcg-welcome-to-night-city-retail-afterparty-at-lizzies",
       "priceType": "market_reference",
       "productId": 715010,
       "tcgplayerName": "Afterparty at Lizzie's",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "066": {
-      "usd": 0.15,
+      "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715019/cyberpunk-tcg-welcome-to-night-city-retail-bootleg-black-sapphire-show",
       "priceType": "market_reference",
       "productId": 715019,
       "tcgplayerName": "Bootleg Black Sapphire Show",
       "lowPrice": 0.05,
-      "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.2,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "067": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715026/cyberpunk-tcg-welcome-to-night-city-retail-cyberpsychosis",
       "priceType": "market_reference",
       "productId": 715026,
       "tcgplayerName": "Cyberpsychosis",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "068": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715063/cyberpunk-tcg-welcome-to-night-city-retail-live-with-the-aftermath",
       "priceType": "market_reference",
@@ -902,12 +902,12 @@
       "tcgplayerName": "Live with the Aftermath",
       "lowPrice": 0.07,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "069": {
-      "usd": 0.13,
+      "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715108/cyberpunk-tcg-welcome-to-night-city-retail-safety-override",
       "priceType": "market_reference",
@@ -915,12 +915,12 @@
       "tcgplayerName": "Safety Override",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "070": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715123/cyberpunk-tcg-welcome-to-night-city-retail-the-heist",
       "priceType": "market_reference",
@@ -928,25 +928,25 @@
       "tcgplayerName": "The Heist",
       "lowPrice": 0.05,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "071": {
       "usd": 0.23,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715043/cyberpunk-tcg-welcome-to-night-city-retail-goro-takemura-vengeful-bodyguard-rare",
       "priceType": "market_reference",
       "productId": 715043,
       "tcgplayerName": "Goro Takemura - Vengeful Bodyguard (Rare)",
       "lowPrice": 0.05,
-      "midPrice": 0.28,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.27,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "072": {
-      "usd": 0.62,
+      "usd": 0.67,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715046/cyberpunk-tcg-welcome-to-night-city-retail-hanako-arasaka-daughter-of-the-emperor-rare",
       "priceType": "market_reference",
@@ -954,64 +954,64 @@
       "tcgplayerName": "Hanako Arasaka - Daughter of the Emperor (Rare)",
       "lowPrice": 0.43,
       "midPrice": 0.73,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "073": {
       "usd": 0.23,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715051/cyberpunk-tcg-welcome-to-night-city-retail-jackie-welles-mamas-favorite-rare",
       "priceType": "market_reference",
       "productId": 715051,
       "tcgplayerName": "Jackie Welles - Mama's Favorite (Rare)",
       "lowPrice": 0.12,
-      "midPrice": 0.27,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.25,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "074": {
       "usd": 0.37,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715089/cyberpunk-tcg-welcome-to-night-city-retail-padre-man-of-the-cross-rare",
       "priceType": "market_reference",
       "productId": 715089,
       "tcgplayerName": "Padre - Man of the Cross (Rare)",
-      "lowPrice": 0.15,
-      "midPrice": 0.44,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 0.19,
+      "midPrice": 0.43,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "075": {
       "usd": 0.32,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715090/cyberpunk-tcg-welcome-to-night-city-retail-panam-palmer-nomad-cavalry-epic",
       "priceType": "market_reference",
       "productId": 715090,
       "tcgplayerName": "Panam Palmer - Nomad Cavalry (Epic)",
-      "lowPrice": 0.1,
+      "lowPrice": 0.13,
       "midPrice": 0.4,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "076": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715024/cyberpunk-tcg-welcome-to-night-city-retail-corpo-security",
       "priceType": "market_reference",
       "productId": 715024,
       "tcgplayerName": "Corpo Security",
       "lowPrice": 0.05,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "077": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715035/cyberpunk-tcg-welcome-to-night-city-retail-emergency-atlus",
       "priceType": "market_reference",
@@ -1019,64 +1019,64 @@
       "tcgplayerName": "Emergency Atlus",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "078": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715038/cyberpunk-tcg-welcome-to-night-city-retail-field-operator",
       "priceType": "market_reference",
       "productId": 715038,
       "tcgplayerName": "Field Operator",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "079": {
       "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715066/cyberpunk-tcg-welcome-to-night-city-retail-maelstrom-zealots",
       "priceType": "market_reference",
       "productId": 715066,
       "tcgplayerName": "Maelstrom Zealots",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "080": {
       "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715070/cyberpunk-tcg-welcome-to-night-city-retail-maxtac-av",
       "priceType": "market_reference",
       "productId": 715070,
       "tcgplayerName": "MaxTac AV",
       "lowPrice": 0.05,
-      "midPrice": 0.18,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "081": {
-      "usd": 0.12,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715071/cyberpunk-tcg-welcome-to-night-city-retail-maxtac-heavy",
       "priceType": "market_reference",
       "productId": 715071,
       "tcgplayerName": "MaxTac Heavy",
       "lowPrice": 0.05,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "082": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715072/cyberpunk-tcg-welcome-to-night-city-retail-maxtac-squadron",
       "priceType": "market_reference",
@@ -1084,25 +1084,25 @@
       "tcgplayerName": "MaxTac Squadron",
       "lowPrice": 0.05,
       "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "083": {
       "usd": 0.16,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715081/cyberpunk-tcg-welcome-to-night-city-retail-nadia-fighting-through-grief",
       "priceType": "market_reference",
       "productId": 715081,
       "tcgplayerName": "Nadia - Fighting Through Grief",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "084": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715088/cyberpunk-tcg-welcome-to-night-city-retail-pacifica-netrunner",
       "priceType": "market_reference",
@@ -1110,12 +1110,12 @@
       "tcgplayerName": "Pacifica Netrunner",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "085": {
-      "usd": 6.22,
+      "usd": 6.23,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715091/cyberpunk-tcg-welcome-to-night-city-retail-panam-palmer-strength-through-family-secret",
       "priceType": "market_reference",
@@ -1123,38 +1123,38 @@
       "tcgplayerName": "Panam Palmer - Strength Through Family (Secret)",
       "lowPrice": 5.5,
       "midPrice": 7.75,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "086": {
-      "usd": 0.31,
+      "usd": 0.28,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715093/cyberpunk-tcg-welcome-to-night-city-retail-pepe-najarro-working-doubles",
       "priceType": "market_reference",
       "productId": 715093,
       "tcgplayerName": "Pepe Najarro - Working Doubles",
       "lowPrice": 0.2,
-      "midPrice": 0.33,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.31,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "087": {
-      "usd": 0.28,
+      "usd": 0.25,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715098/cyberpunk-tcg-welcome-to-night-city-retail-riding-nomad",
       "priceType": "market_reference",
       "productId": 715098,
       "tcgplayerName": "Riding Nomad",
       "lowPrice": 0.05,
-      "midPrice": 0.32,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.3,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "088": {
       "usd": 0.13,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715109/cyberpunk-tcg-welcome-to-night-city-retail-sandayu-oda-hanakos-guardian-rare",
       "priceType": "market_reference",
@@ -1162,12 +1162,12 @@
       "tcgplayerName": "Sandayu Oda - Hanako's Guardian (Rare)",
       "lowPrice": 0.05,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "089": {
       "usd": 0.15,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715113/cyberpunk-tcg-welcome-to-night-city-retail-saul-bright-stormrider",
       "priceType": "market_reference",
@@ -1175,12 +1175,12 @@
       "tcgplayerName": "Saul Bright - Stormrider",
       "lowPrice": 0.09,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "090": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715130/cyberpunk-tcg-welcome-to-night-city-retail-tygers-whisper",
       "priceType": "market_reference",
@@ -1188,25 +1188,25 @@
       "tcgplayerName": "Tyger's Whisper",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "091": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715136/cyberpunk-tcg-welcome-to-night-city-retail-valentino-street-racer",
       "priceType": "market_reference",
       "productId": 715136,
       "tcgplayerName": "Valentino Street Racer",
       "lowPrice": 0.05,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "092": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715143/cyberpunk-tcg-welcome-to-night-city-retail-wraith-marauders",
       "priceType": "market_reference",
@@ -1214,38 +1214,38 @@
       "tcgplayerName": "Wraith Marauders",
       "lowPrice": 0.05,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "093": {
-      "usd": 4.05,
+      "usd": 4.07,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715087/cyberpunk-tcg-welcome-to-night-city-retail-overwatch-panams-gift-epic",
       "priceType": "market_reference",
       "productId": 715087,
       "tcgplayerName": "Overwatch - Panam's Gift (Epic)",
-      "lowPrice": 3.18,
-      "midPrice": 4.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 3.1,
+      "midPrice": 4.03,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "094": {
       "usd": 0.19,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715099/cyberpunk-tcg-welcome-to-night-city-retail-riot-shield",
       "priceType": "market_reference",
       "productId": 715099,
       "tcgplayerName": "Riot Shield",
-      "lowPrice": 0.09,
+      "lowPrice": 0.08,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "095": {
-      "usd": 0.22,
+      "usd": 0.25,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715110/cyberpunk-tcg-welcome-to-night-city-retail-sandevistan",
       "priceType": "market_reference",
@@ -1253,12 +1253,12 @@
       "tcgplayerName": "Sandevistan",
       "lowPrice": 0.1,
       "midPrice": 0.3,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "096": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715145/cyberpunk-tcg-welcome-to-night-city-retail-zetatech-berserk",
       "priceType": "market_reference",
@@ -1266,25 +1266,25 @@
       "tcgplayerName": "Zetatech Berserk",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "097": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715025/cyberpunk-tcg-welcome-to-night-city-retail-corporate-surveillance",
       "priceType": "market_reference",
       "productId": 715025,
       "tcgplayerName": "Corporate Surveillance",
       "lowPrice": 0.05,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "098": {
-      "usd": 0.21,
+      "usd": 0.2,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715005/cyberpunk-tcg-welcome-to-night-city-retail-dont-fear-the-reaper",
       "priceType": "market_reference",
@@ -1292,12 +1292,12 @@
       "tcgplayerName": "(Don't Fear) The Reaper",
       "lowPrice": 0.1,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "099": {
       "usd": 0.13,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715040/cyberpunk-tcg-welcome-to-night-city-retail-fool-on-the-hill",
       "priceType": "market_reference",
@@ -1305,12 +1305,12 @@
       "tcgplayerName": "Fool on the Hill",
       "lowPrice": 0.01,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "100": {
       "usd": 0.23,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715074/cyberpunk-tcg-welcome-to-night-city-retail-memory-relapse",
       "priceType": "market_reference",
@@ -1318,25 +1318,25 @@
       "tcgplayerName": "Memory Relapse",
       "lowPrice": 0.15,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "101": {
-      "usd": 0.26,
+      "usd": 0.25,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715092/cyberpunk-tcg-welcome-to-night-city-retail-peace-offering",
       "priceType": "market_reference",
       "productId": 715092,
       "tcgplayerName": "Peace Offering",
       "lowPrice": 0.1,
-      "midPrice": 0.39,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.35,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "102": {
-      "usd": 0.13,
+      "usd": 0.14,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715119/cyberpunk-tcg-welcome-to-night-city-retail-synapse-burnout",
       "priceType": "market_reference",
@@ -1344,25 +1344,25 @@
       "tcgplayerName": "Synapse Burnout",
       "lowPrice": 0.09,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "103": {
-      "usd": 0.15,
+      "usd": 0.16,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715121/cyberpunk-tcg-welcome-to-night-city-retail-take-control",
       "priceType": "market_reference",
       "productId": 715121,
       "tcgplayerName": "Take Control",
-      "lowPrice": 0.1,
+      "lowPrice": 0.09,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "104": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715140/cyberpunk-tcg-welcome-to-night-city-retail-we-gotta-live-together",
       "priceType": "market_reference",
@@ -1370,38 +1370,38 @@
       "tcgplayerName": "We Gotta Live Together",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "105": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715142/cyberpunk-tcg-welcome-to-night-city-retail-wild-in-the-streets",
       "priceType": "market_reference",
       "productId": 715142,
       "tcgplayerName": "Wild in the Streets",
       "lowPrice": 0.05,
-      "midPrice": 0.18,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "106": {
-      "usd": 0.74,
+      "usd": 0.75,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715013/cyberpunk-tcg-welcome-to-night-city-retail-alt-cunningham-soulkiller-architect-rare",
       "priceType": "market_reference",
       "productId": 715013,
       "tcgplayerName": "Alt Cunningham - Soulkiller Architect (Rare)",
       "lowPrice": 0.41,
-      "midPrice": 0.81,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.8,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "107": {
-      "usd": 0.23,
+      "usd": 0.24,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715036/cyberpunk-tcg-welcome-to-night-city-retail-evelyn-parker-beautiful-enigma-rare",
       "priceType": "market_reference",
@@ -1409,12 +1409,12 @@
       "tcgplayerName": "Evelyn Parker - Beautiful Enigma (Rare)",
       "lowPrice": 0.05,
       "midPrice": 0.27,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "108": {
-      "usd": 0.72,
+      "usd": 0.73,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715056/cyberpunk-tcg-welcome-to-night-city-retail-judy-alvarez-braindance-maestro-epic",
       "priceType": "market_reference",
@@ -1422,25 +1422,25 @@
       "tcgplayerName": "Judy Alvarez - Braindance Maestro (Epic)",
       "lowPrice": 0.3,
       "midPrice": 1.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "109": {
-      "usd": 8.32,
+      "usd": 8.21,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715111/cyberpunk-tcg-welcome-to-night-city-retail-sasha-yakovleva-wont-let-you-down-secret",
       "priceType": "market_reference",
       "productId": 715111,
       "tcgplayerName": "Sasha Yakovleva - Won't Let You Down (Secret)",
-      "lowPrice": 7.99,
-      "midPrice": 10.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 6.0,
+      "midPrice": 9.99,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "110": {
       "usd": 0.18,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715139/cyberpunk-tcg-welcome-to-night-city-retail-wakako-okada-peace-and-harmony-rare",
       "priceType": "market_reference",
@@ -1448,51 +1448,51 @@
       "tcgplayerName": "Wakako Okada - Peace and Harmony (Rare)",
       "lowPrice": 0.1,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "111": {
-      "usd": 0.09,
+      "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715028/cyberpunk-tcg-welcome-to-night-city-retail-delamain-rideshare-ai",
       "priceType": "market_reference",
       "productId": 715028,
       "tcgplayerName": "Delamain - Rideshare AI",
       "lowPrice": 0.02,
-      "midPrice": 0.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.15,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "112": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715029/cyberpunk-tcg-welcome-to-night-city-retail-delamain-cab",
       "priceType": "market_reference",
       "productId": 715029,
       "tcgplayerName": "Delamain Cab",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "113": {
       "usd": 0.12,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715037/cyberpunk-tcg-welcome-to-night-city-retail-evelyn-parker-scheming-siren",
       "priceType": "market_reference",
       "productId": 715037,
       "tcgplayerName": "Evelyn Parker - Scheming Siren",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "114": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715045/cyberpunk-tcg-welcome-to-night-city-retail-hacked-corpo",
       "priceType": "market_reference",
@@ -1500,12 +1500,12 @@
       "tcgplayerName": "Hacked Corpo",
       "lowPrice": 0.03,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "115": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715050/cyberpunk-tcg-welcome-to-night-city-retail-jacked-in-voodoo-boy",
       "priceType": "market_reference",
@@ -1513,25 +1513,25 @@
       "tcgplayerName": "Jacked-In Voodoo Boy",
       "lowPrice": 0.05,
       "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "116": {
-      "usd": 3.31,
+      "usd": 3.37,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715057/cyberpunk-tcg-welcome-to-night-city-retail-judy-alvarez-nothing-to-doubt-secret",
       "priceType": "market_reference",
       "productId": 715057,
       "tcgplayerName": "Judy Alvarez - Nothing to Doubt (Secret)",
-      "lowPrice": 2.94,
-      "midPrice": 5.05,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 3.0,
+      "midPrice": 5.14,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "117": {
-      "usd": 0.24,
+      "usd": 0.23,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715064/cyberpunk-tcg-welcome-to-night-city-retail-lizzy-wizzy-delicate-weapon",
       "priceType": "market_reference",
@@ -1539,25 +1539,25 @@
       "tcgplayerName": "Lizzy Wizzy - Delicate Weapon",
       "lowPrice": 0.16,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "118": {
-      "usd": 0.1,
+      "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715067/cyberpunk-tcg-welcome-to-night-city-retail-maman-brigitte-spirit-of-death",
       "priceType": "market_reference",
       "productId": 715067,
       "tcgplayerName": "Maman Brigitte - Spirit of Death",
       "lowPrice": 0.04,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "119": {
       "usd": 0.16,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715076/cyberpunk-tcg-welcome-to-night-city-retail-misty-olszewski-mender-of-broken-spirits",
       "priceType": "market_reference",
@@ -1565,51 +1565,51 @@
       "tcgplayerName": "Misty Olszewski - Mender of Broken Spirits",
       "lowPrice": 0.05,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "120": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715077/cyberpunk-tcg-welcome-to-night-city-retail-modded-kusanagi",
       "priceType": "market_reference",
       "productId": 715077,
       "tcgplayerName": "Modded Kusanagi",
       "lowPrice": 0.05,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "121": {
       "usd": 0.08,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715078/cyberpunk-tcg-welcome-to-night-city-retail-modded-muramasa",
       "priceType": "market_reference",
       "productId": 715078,
       "tcgplayerName": "Modded Muramasa",
       "lowPrice": 0.01,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "122": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715079/cyberpunk-tcg-welcome-to-night-city-retail-mox-inciters",
       "priceType": "market_reference",
       "productId": 715079,
       "tcgplayerName": "Mox Inciters",
       "lowPrice": 0.05,
-      "midPrice": 0.19,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "123": {
-      "usd": 0.18,
+      "usd": 0.19,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715094/cyberpunk-tcg-welcome-to-night-city-retail-placide-voodoo-sentinel",
       "priceType": "market_reference",
@@ -1617,12 +1617,12 @@
       "tcgplayerName": "Placide - Voodoo Sentinel",
       "lowPrice": 0.05,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "124": {
       "usd": 0.13,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715095/cyberpunk-tcg-welcome-to-night-city-retail-psycho-squad",
       "priceType": "market_reference",
@@ -1630,51 +1630,51 @@
       "tcgplayerName": "Psycho Squad",
       "lowPrice": 0.04,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "125": {
-      "usd": 0.35,
+      "usd": 0.3,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715100/cyberpunk-tcg-welcome-to-night-city-retail-rita-wheeler-no-stupid-questions",
       "priceType": "market_reference",
       "productId": 715100,
       "tcgplayerName": "Rita Wheeler - No Stupid Questions",
       "lowPrice": 0.06,
-      "midPrice": 0.48,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.47,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "126": {
-      "usd": 0.92,
+      "usd": 0.95,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715104/cyberpunk-tcg-welcome-to-night-city-retail-rogue-amendiares-queen-of-the-afterlife-epic",
       "priceType": "market_reference",
       "productId": 715104,
       "tcgplayerName": "Rogue Amendiares - Queen of the Afterlife (Epic)",
-      "lowPrice": 0.49,
+      "lowPrice": 0.78,
       "midPrice": 1.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "127": {
       "usd": 0.07,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715141/cyberpunk-tcg-welcome-to-night-city-retail-westbrook-netrunner",
       "priceType": "market_reference",
       "productId": 715141,
       "tcgplayerName": "Westbrook Netrunner",
       "lowPrice": 0.01,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "128": {
       "usd": 0.18,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715033/cyberpunk-tcg-welcome-to-night-city-retail-dying-night-vs-pistol",
       "priceType": "market_reference",
@@ -1682,12 +1682,12 @@
       "tcgplayerName": "Dying Night - V's Pistol",
       "lowPrice": 0.01,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "129": {
       "usd": 0.18,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715082/cyberpunk-tcg-welcome-to-night-city-retail-netwatch-netdriver",
       "priceType": "market_reference",
@@ -1695,12 +1695,12 @@
       "tcgplayerName": "NetWatch Netdriver",
       "lowPrice": 0.05,
       "midPrice": 0.26,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "130": {
-      "usd": 0.11,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715122/cyberpunk-tcg-welcome-to-night-city-retail-tetratronic-rippler",
       "priceType": "market_reference",
@@ -1708,38 +1708,38 @@
       "tcgplayerName": "Tetratronic Rippler",
       "lowPrice": 0.02,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "131": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715023/cyberpunk-tcg-welcome-to-night-city-retail-chrome-reverie",
       "priceType": "market_reference",
       "productId": 715023,
       "tcgplayerName": "Chrome Reverie",
       "lowPrice": 0.04,
-      "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.17,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "132": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715039/cyberpunk-tcg-welcome-to-night-city-retail-floor-it",
       "priceType": "market_reference",
       "productId": 715039,
       "tcgplayerName": "Floor It",
       "lowPrice": 0.03,
-      "midPrice": 0.17,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "133": {
-      "usd": 0.14,
+      "usd": 0.15,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715062/cyberpunk-tcg-welcome-to-night-city-retail-les-elemens",
       "priceType": "market_reference",
@@ -1747,38 +1747,38 @@
       "tcgplayerName": "Les Elemens",
       "lowPrice": 0.09,
       "midPrice": 0.25,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "134": {
-      "usd": 0.27,
+      "usd": 0.28,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715083/cyberpunk-tcg-welcome-to-night-city-retail-nocturne-op55-n1",
       "priceType": "market_reference",
       "productId": 715083,
       "tcgplayerName": "Nocturne OP55 N1",
       "lowPrice": 0.18,
-      "midPrice": 0.35,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.33,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "135": {
-      "usd": 0.28,
+      "usd": 0.29,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715096/cyberpunk-tcg-welcome-to-night-city-retail-pyramid-song",
       "priceType": "market_reference",
       "productId": 715096,
       "tcgplayerName": "Pyramid Song",
       "lowPrice": 0.1,
-      "midPrice": 0.32,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 0.31,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "136": {
       "usd": 0.11,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715097/cyberpunk-tcg-welcome-to-night-city-retail-reboot-optics",
       "priceType": "market_reference",
@@ -1786,12 +1786,12 @@
       "tcgplayerName": "Reboot Optics",
       "lowPrice": 0.05,
       "midPrice": 0.15,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "137": {
       "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715125/cyberpunk-tcg-welcome-to-night-city-retail-three-mouths-one-desire",
       "priceType": "market_reference",
@@ -1799,25 +1799,25 @@
       "tcgplayerName": "Three Mouths, One Desire",
       "lowPrice": 0.04,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "138": {
-      "usd": 8.55,
+      "usd": 8.24,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715126/cyberpunk-tcg-welcome-to-night-city-retail-towerfall-epic",
       "priceType": "market_reference",
       "productId": 715126,
       "tcgplayerName": "Towerfall (Epic)",
       "lowPrice": 6.51,
-      "midPrice": 9.08,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 8.97,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "139": {
-      "usd": 0.09,
+      "usd": 0.1,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715129/cyberpunk-tcg-welcome-to-night-city-retail-trust-no-one",
       "priceType": "market_reference",
@@ -1825,12 +1825,12 @@
       "tcgplayerName": "Trust No One",
       "lowPrice": 0.03,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "140": {
-      "usd": 0.1,
+      "usd": 0.09,
       "printing": "Normal",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715131/cyberpunk-tcg-welcome-to-night-city-retail-unlikely-bond",
       "priceType": "market_reference",
@@ -1838,142 +1838,142 @@
       "tcgplayerName": "Unlikely Bond",
       "lowPrice": 0.01,
       "midPrice": 0.2,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "141": {
-      "usd": 85.16,
+      "usd": 85.1,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729822/cyberpunk-tcg-welcome-to-night-city-retail-adam-smasher-ender-of-legends-ilegend",
       "priceType": "market_reference",
       "productId": 729822,
       "tcgplayerName": "Adam Smasher - Ender of Legends (ILegend)",
-      "lowPrice": 89.0,
-      "midPrice": 94.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 80.0,
+      "midPrice": 89.97,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "142": {
       "usd": 35.83,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729823/cyberpunk-tcg-welcome-to-night-city-retail-dexter-deshawn-off-the-grid-ilegend",
       "priceType": "market_reference",
       "productId": 729823,
       "tcgplayerName": "Dexter DeShawn - Off the Grid (ILegend)",
-      "lowPrice": 30.0,
+      "lowPrice": 29.5,
       "midPrice": 35.83,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "143": {
       "usd": 24.19,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729824/cyberpunk-tcg-welcome-to-night-city-retail-royce-psycho-on-the-edge-ilegend",
       "priceType": "market_reference",
       "productId": 729824,
       "tcgplayerName": "Royce - Psycho on the Edge (ILegend)",
       "lowPrice": 20.0,
-      "midPrice": 25.46,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 24.92,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "144": {
-      "usd": 92.44,
+      "usd": 92.64,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729825/cyberpunk-tcg-welcome-to-night-city-retail-v-streetkid-ilegend",
       "priceType": "market_reference",
       "productId": 729825,
       "tcgplayerName": "V - Streetkid (ILegend)",
-      "lowPrice": 92.44,
-      "midPrice": 110.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 90.0,
+      "midPrice": 109.16,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "145": {
       "usd": 38.48,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729826/cyberpunk-tcg-welcome-to-night-city-retail-dum-dum-maelstrom-triggerman-ilegend",
       "priceType": "market_reference",
       "productId": 729826,
       "tcgplayerName": "Dum Dum - Maelstrom Triggerman (ILegend)",
-      "lowPrice": 32.0,
-      "midPrice": 38.48,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 28.0,
+      "midPrice": 38.35,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "146": {
-      "usd": 49.68,
+      "usd": 48.86,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729827/cyberpunk-tcg-welcome-to-night-city-retail-kerry-eurodyne-axe-attitude-audience-ilegend",
       "priceType": "market_reference",
       "productId": 729827,
       "tcgplayerName": "Kerry Eurodyne - Axe, Attitude, Audience (ILegend)",
-      "lowPrice": 41.39,
-      "midPrice": 45.9,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 40.51,
+      "midPrice": 45.12,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "147": {
-      "usd": 34.33,
+      "usd": 33.35,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729828/cyberpunk-tcg-welcome-to-night-city-retail-muamar-reyes-el-capitan-ilegend",
       "priceType": "market_reference",
       "productId": 729828,
       "tcgplayerName": "Muamar Reyes - El Capitan (ILegend)",
-      "lowPrice": 24.5,
-      "midPrice": 34.52,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 22.99,
+      "midPrice": 34.33,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "148": {
-      "usd": 62.86,
+      "usd": 62.11,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729829/cyberpunk-tcg-welcome-to-night-city-retail-river-ward-detective-on-the-hunt-ilegend",
       "priceType": "market_reference",
       "productId": 729829,
       "tcgplayerName": "River Ward - Detective on the Hunt (ILegend)",
-      "lowPrice": 58.0,
-      "midPrice": 63.86,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 56.25,
+      "midPrice": 63.85,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "149": {
-      "usd": 48.48,
+      "usd": 47.6,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729830/cyberpunk-tcg-welcome-to-night-city-retail-rogue-amendiares-preem-solo-ilegend",
       "priceType": "market_reference",
       "productId": 729830,
       "tcgplayerName": "Rogue Amendiares - Preem Solo (ILegend)",
-      "lowPrice": 42.99,
-      "midPrice": 49.48,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 42.0,
+      "midPrice": 49.19,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "150": {
       "usd": 43.23,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729831/cyberpunk-tcg-welcome-to-night-city-retail-goro-takemura-vengeful-bodyguard-ilegend",
       "priceType": "market_reference",
       "productId": 729831,
       "tcgplayerName": "Goro Takemura - Vengeful Bodyguard (ILegend)",
-      "lowPrice": 29.99,
-      "midPrice": 46.99,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 29.78,
+      "midPrice": 46.97,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "151": {
-      "usd": 86.91,
+      "usd": 85.24,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729832/cyberpunk-tcg-welcome-to-night-city-retail-hanako-arasaka-daughter-of-the-emperor-ilegend",
       "priceType": "market_reference",
@@ -1981,116 +1981,116 @@
       "tcgplayerName": "Hanako Arasaka - Daughter of the Emperor (ILegend)",
       "lowPrice": 84.0,
       "midPrice": 100.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "152": {
-      "usd": 48.81,
+      "usd": 48.38,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729833/cyberpunk-tcg-welcome-to-night-city-retail-jackie-welles-mamas-favorite-ilegend",
       "priceType": "market_reference",
       "productId": 729833,
       "tcgplayerName": "Jackie Welles - Mama's Favorite (ILegend)",
       "lowPrice": 43.93,
-      "midPrice": 51.13,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 50.95,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "153": {
       "usd": 35.98,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729834/cyberpunk-tcg-welcome-to-night-city-retail-padre-man-of-the-cross-ilegend",
       "priceType": "market_reference",
       "productId": 729834,
       "tcgplayerName": "Padre - Man of the Cross (ILegend)",
-      "lowPrice": 33.46,
-      "midPrice": 40.23,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 32.0,
+      "midPrice": 39.99,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "154": {
       "usd": 85.45,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729835/cyberpunk-tcg-welcome-to-night-city-retail-panam-palmer-nomad-cavalry-ilegend",
       "priceType": "market_reference",
       "productId": 729835,
       "tcgplayerName": "Panam Palmer - Nomad Cavalry (ILegend)",
       "lowPrice": 82.0,
-      "midPrice": 88.59,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 86.45,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "155": {
       "usd": 110.71,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729836/cyberpunk-tcg-welcome-to-night-city-retail-alt-cunningham-soulkiller-architect-ilegend",
       "priceType": "market_reference",
       "productId": 729836,
       "tcgplayerName": "Alt Cunningham - Soulkiller Architect (ILegend)",
-      "lowPrice": 100.0,
-      "midPrice": 115.09,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 97.0,
+      "midPrice": 115.05,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "156": {
       "usd": 57.69,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729837/cyberpunk-tcg-welcome-to-night-city-retail-evelyn-parker-beautiful-enigma-ilegend",
       "priceType": "market_reference",
       "productId": 729837,
       "tcgplayerName": "Evelyn Parker - Beautiful Enigma (ILegend)",
       "lowPrice": 47.44,
-      "midPrice": 56.45,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 54.09,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "157": {
       "usd": 102.53,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729838/cyberpunk-tcg-welcome-to-night-city-retail-judy-alvarez-braindance-maestro-ilegend",
       "priceType": "market_reference",
       "productId": 729838,
       "tcgplayerName": "Judy Alvarez - Braindance Maestro (ILegend)",
       "lowPrice": 92.28,
-      "midPrice": 107.5,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 104.49,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "158": {
       "usd": 39.57,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729839/cyberpunk-tcg-welcome-to-night-city-retail-wakako-okada-peace-and-harmony-ilegend",
       "priceType": "market_reference",
       "productId": 729839,
       "tcgplayerName": "Wakako Okada - Peace and Harmony (ILegend)",
-      "lowPrice": 28.99,
-      "midPrice": 39.99,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 25.0,
+      "midPrice": 35.61,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "159": {
-      "usd": 29.26,
+      "usd": 28.99,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729840/cyberpunk-tcg-welcome-to-night-city-retail-johnny-silverhand-never-stop-fighting-io",
       "priceType": "market_reference",
       "productId": 729840,
       "tcgplayerName": "Johnny Silverhand - Never Stop Fighting (IO)",
-      "lowPrice": 26.0,
-      "midPrice": 34.16,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 25.0,
+      "midPrice": 34.07,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "160": {
       "usd": 11.99,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729841/cyberpunk-tcg-welcome-to-night-city-retail-adam-smasher-metal-over-meat-io",
       "priceType": "market_reference",
@@ -2098,77 +2098,77 @@
       "tcgplayerName": "Adam Smasher - Metal Over Meat (IO)",
       "lowPrice": 10.99,
       "midPrice": 16.96,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "161": {
       "usd": 10.82,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729842/cyberpunk-tcg-welcome-to-night-city-retail-alt-cunningham-mother-of-daemons-io",
       "priceType": "market_reference",
       "productId": 729842,
       "tcgplayerName": "Alt Cunningham - Mother of Daemons (IO)",
-      "lowPrice": 9.53,
-      "midPrice": 12.69,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 9.0,
+      "midPrice": 12.26,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "162": {
-      "usd": 13.32,
+      "usd": 13.08,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729843/cyberpunk-tcg-welcome-to-night-city-retail-hanako-arasaka-in-a-gilded-cage-io",
       "priceType": "market_reference",
       "productId": 729843,
       "tcgplayerName": "Hanako Arasaka - In a Gilded Cage (IO)",
-      "lowPrice": 12.89,
-      "midPrice": 15.53,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 10.57,
+      "midPrice": 15.43,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "163": {
-      "usd": 16.94,
+      "usd": 16.61,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729844/cyberpunk-tcg-welcome-to-night-city-retail-the-relic-experimental-biochip-io",
       "priceType": "market_reference",
       "productId": 729844,
       "tcgplayerName": "The Relic - Experimental Biochip (IO)",
-      "lowPrice": 14.0,
-      "midPrice": 17.43,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 12.0,
+      "midPrice": 17.63,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "164": {
       "usd": 7.25,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729845/cyberpunk-tcg-welcome-to-night-city-retail-sandayu-oda-hanakos-guardian-io",
       "priceType": "market_reference",
       "productId": 729845,
       "tcgplayerName": "Sandayu Oda - Hanako's Guardian (IO)",
-      "lowPrice": 6.75,
-      "midPrice": 8.39,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 4.5,
+      "midPrice": 7.99,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "165": {
-      "usd": 15.04,
+      "usd": 15.06,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729846/cyberpunk-tcg-welcome-to-night-city-retail-overwatch-panams-gift-io",
       "priceType": "market_reference",
       "productId": 729846,
       "tcgplayerName": "Overwatch - Panam's Gift (IO)",
-      "lowPrice": 13.99,
-      "midPrice": 16.5,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 12.5,
+      "midPrice": 16.37,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "166": {
-      "usd": 11.27,
+      "usd": 10.86,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729847/cyberpunk-tcg-welcome-to-night-city-retail-rogue-amendiares-queen-of-the-afterlife-io",
       "priceType": "market_reference",
@@ -2176,38 +2176,38 @@
       "tcgplayerName": "Rogue Amendiares - Queen of the Afterlife (IO)",
       "lowPrice": 8.99,
       "midPrice": 11.9,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "167": {
-      "usd": 16.9,
+      "usd": 16.52,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729848/cyberpunk-tcg-welcome-to-night-city-retail-towerfall-io",
       "priceType": "market_reference",
       "productId": 729848,
       "tcgplayerName": "Towerfall (IO)",
-      "lowPrice": 15.0,
-      "midPrice": 19.21,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 14.75,
+      "midPrice": 18.49,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "168": {
       "usd": 438.64,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729849/cyberpunk-tcg-welcome-to-night-city-retail-johnny-silverhand-rocking-renegade-isecret",
       "priceType": "market_reference",
       "productId": 729849,
       "tcgplayerName": "Johnny Silverhand - Rocking Renegade (ISecret)",
-      "lowPrice": 344.47,
+      "lowPrice": 344.73,
       "midPrice": 438.64,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "169": {
       "usd": 481.02,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729850/cyberpunk-tcg-welcome-to-night-city-retail-sasha-yakovleva-wont-let-you-down-isecret",
       "priceType": "market_reference",
@@ -2215,111 +2215,111 @@
       "tcgplayerName": "Sasha Yakovleva - Won't Let You Down (ISecret)",
       "lowPrice": 321.99,
       "midPrice": 449.99,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "170": {
       "usd": 469.58,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729851/cyberpunk-tcg-welcome-to-night-city-retail-panam-palmer-strength-through-family-isecret",
       "priceType": "market_reference",
       "productId": 729851,
       "tcgplayerName": "Panam Palmer - Strength Through Family (ISecret)",
-      "lowPrice": 310.65,
-      "midPrice": 434.79,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 305.95,
+      "midPrice": 350.0,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "171": {
       "usd": 287.78,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/729852/cyberpunk-tcg-welcome-to-night-city-retail-judy-alvarez-nothing-to-doubt-isecret",
       "priceType": "market_reference",
       "productId": 729852,
       "tcgplayerName": "Judy Alvarez - Nothing to Doubt (ISecret)",
-      "lowPrice": 200.51,
-      "midPrice": 300.0,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 199.99,
+      "midPrice": 299.98,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T001": {
       "usd": 2.78,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715199/cyberpunk-tcg-box-toppers-retail-yorinobu-arasaka-embracing-destruction",
       "priceType": "market_reference",
       "productId": 715199,
       "tcgplayerName": "Yorinobu Arasaka - Embracing Destruction",
-      "lowPrice": 2.49,
-      "midPrice": 3.27,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 2.22,
+      "midPrice": 3.04,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T002": {
       "usd": 9.52,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715198/cyberpunk-tcg-box-toppers-retail-viktor-vektor-sit-down-and-relax",
       "priceType": "market_reference",
       "productId": 715198,
       "tcgplayerName": "Viktor Vektor - Sit Down and Relax",
-      "lowPrice": 8.52,
-      "midPrice": 10.02,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "lowPrice": 7.95,
+      "midPrice": 10.0,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T003": {
       "usd": 3.36,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715197/cyberpunk-tcg-box-toppers-retail-goro-takemura-hands-unclean",
       "priceType": "market_reference",
       "productId": 715197,
       "tcgplayerName": "Goro Takemura - Hands Unclean",
       "lowPrice": 2.99,
-      "midPrice": 4.45,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 4.6,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T004": {
-      "usd": 4.17,
+      "usd": 4.15,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715196/cyberpunk-tcg-box-toppers-retail-saburo-arasaka-stubborn-patriarch",
       "priceType": "market_reference",
       "productId": 715196,
       "tcgplayerName": "Saburo Arasaka - Stubborn Patriarch",
       "lowPrice": 3.0,
-      "midPrice": 4.56,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 4.62,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T005": {
-      "usd": 12.58,
+      "usd": 12.52,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715195/cyberpunk-tcg-box-toppers-retail-jackie-welles-pour-one-out-for-me",
       "priceType": "market_reference",
       "productId": 715195,
       "tcgplayerName": "Jackie Welles - Pour One Out For Me",
       "lowPrice": 11.0,
-      "midPrice": 13.22,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 13.31,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     },
     "T006": {
-      "usd": 8.14,
+      "usd": 8.12,
       "printing": "Foil",
-      "observedDate": "2026-12-07",
+      "observedDate": "2026-12-08",
       "sourceName": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715194/cyberpunk-tcg-box-toppers-retail-v-corporate-exile",
       "priceType": "market_reference",
       "productId": 715194,
       "tcgplayerName": "V - Corporate Exile",
       "lowPrice": 7.45,
-      "midPrice": 9.9,
-      "sourceUpdatedAt": "2026-12-07T20:06:16+0000"
+      "midPrice": 9.89,
+      "sourceUpdatedAt": "2026-12-08T20:09:21+0000"
     }
   }
 }
