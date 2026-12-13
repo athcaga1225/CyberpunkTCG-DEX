@@ -7,9 +7,8 @@ on:
       - '.github/workflows/publish-beta-prices.yml'
       - 'scripts/update-beta-prices.py'
   workflow_dispatch:
-  schedule:
-    # Daily at 09:00 Asia/Taipei (01:00 UTC); GitHub may start late.
-    - cron: '0 1 * * *'
+  # Daily schedule removed 2026-12-07: ValueMyCard stopped updating after 2026-12-03.
+  # Prices now come from TCGCSV (tcgcsv-shadow-prices.yml). Can still be run by hand.
 permissions:
   contents: write
 jobs:
