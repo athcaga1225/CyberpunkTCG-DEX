@@ -2856,7 +2856,6 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
         $('browser-more').addEventListener('click',e=>{const root=$('card-browser'),first=$('browser-grid').children.length;root.dataset.limit=String((Number(root.dataset.limit)||25)+25);renderBrowser(false,true);if(e.detail===0)$('browser-grid').children[first]?.focus()});
         function chooseEdition(edition) {
             clearCardMatches();
-            if (activeEdition !== edition) $('query').value = "";
             activeEdition = edition;
             updateSearchInput();
             chooseSection(activeSection, activeStarter);
@@ -2889,8 +2888,11 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
             
             setSearchError('');
             $('loadstate').textContent = collectionStatusText();
-            renderBrowser();
-            $('query').value=browserQuery?($('query').dataset.lastQuery||''):'';
+            // Keep what is typed in the search box; if it has text, the new series is filtered by it.
+            const typed=$('query').value.trim();
+            if(typed&&normalizeSearchName(typed)!==browserQuery)applyBrowserQuery(typed,false);
+            else if(!typed&&browserQuery){browserQuery='';$('query').dataset.lastQuery='';renderBrowser()}
+            else renderBrowser();
         }
         // Switching series/edition re-renders the status text and grid, which can change the height of
         // content above; keep the control the user touched at the same screen position, then let the
@@ -2919,7 +2921,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
         // Mark the sticky filter bar while it is actually stuck, so it only needs a background then.
         {const bar=document.querySelector('.browser-toolbar');if(bar){let raf=0;const check=()=>{raf=0;const top=parseFloat(getComputedStyle(bar).top)||0,r=bar.getBoundingClientRect(),grid=document.getElementById('browser-grid');bar.classList.toggle('is-stuck',r.top<=top+.5&&!!grid&&grid.getBoundingClientRect().top<r.bottom+2)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(check)},{passive:true});addEventListener('resize',check);check()}}
         function setBrowseAll(on){browseAll=on;try{localStorage.setItem("cyberdex-browse-all",on?"1":"0")}catch{}}
-        function pickEdition(edition){const keepQuery=browserQuery;if(edition==="all"){setBrowseAll(true);chooseSection(activeSection,activeStarter)}else{setBrowseAll(false);chooseEdition(edition)}if(keepQuery){$('query').value=$('query').dataset.lastQuery||'';applyBrowserQuery($('query').value,false)}}
+        function pickEdition(edition){const keepQuery=browserQuery;if(edition==="all"){setBrowseAll(true);chooseSection(activeSection,activeStarter)}else{setBrowseAll(false);chooseEdition(edition)}if(keepQuery&&$('query').value.trim())applyBrowserQuery($('query').value,false)}
         $('edition-all').onclick = () => keepPlace($('edition-all'), () => pickEdition("all"));
         $('edition-beta').onclick = () => keepPlace($('edition-beta'), () => pickEdition("beta"));
         $('edition-retail').onclick = () => keepPlace($('edition-retail'), () => pickEdition("retail"));
