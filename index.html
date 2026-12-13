@@ -2606,6 +2606,8 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 }
 /* Mobile card detail: badge above the card number; empty header row collapses. */
 @media(max-width:760px){#result.variant-in-info #variant{display:inline-block;max-width:100%;margin:0 0 10px;white-space:normal}#browser-detail-dialog #result.variant-in-info>.row.space{display:none}#browser-detail-dialog #result.variant-in-info .cardgrid{margin-top:0!important}}
+/* Card detail: the card art stays put while the info column scrolls, then leaves with it before the price history. */
+#browser-detail-dialog #result .cardgrid>div:first-child{position:sticky;top:12px;align-self:start;z-index:1}
 </style>
 </head>
 
