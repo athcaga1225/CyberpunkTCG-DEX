@@ -2595,6 +2595,8 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 .browser-countbar .browser-sort select{min-height:40px}
 /* Desktop: rarity filters stretch to the full content width so the row lines up with the controls above. */
 @media(min-width:761px){#browser-rarities button{flex:1 1 auto;justify-content:center}}
+/* Card detail (mobile): title on one line, edition badge on the line below. */
+@media(max-width:760px){#browser-detail-dialog #result .detail-title-en{display:inline}#browser-detail-dialog #result>.row.space{flex-wrap:wrap;justify-content:flex-start;row-gap:12px}#browser-detail-dialog #result>.row.space>.section-heading{flex:1 0 100%;white-space:nowrap}}
 </style>
 </head>
 
