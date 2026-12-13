@@ -3157,6 +3157,8 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
         });
         function applyBrowserQuery(raw,open=true){
             const q=normalizeSearchName(raw||'');browserQuery=q;$('query').dataset.lastQuery=String(raw||'').trim();clearCardMatches();setSearchError('');
+            // A search looks across every rarity: a remembered rarity filter would otherwise hide the match.
+            if(q){renderBrowser();const root=$('card-browser');if(root&&root.dataset.rarities&&root.dataset.rarities!=='[]')root.dataset.rarities='[]'}
             renderBrowser();
             if(!q){$('loadstate').textContent=collectionStatusText();return 0}
             const matches=[...$('browser-grid').querySelectorAll('.browser-card')];
