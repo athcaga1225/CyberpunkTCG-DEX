@@ -1,11 +1,5 @@
 name: Publish complete Beta prices
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - '.github/workflows/publish-beta-prices.yml'
-      - 'scripts/update-beta-prices.py'
   workflow_dispatch:
   # Daily schedule removed 2026-12-07: ValueMyCard stopped updating after 2026-12-03.
   # Prices now come from TCGCSV (tcgcsv-shadow-prices.yml). Can still be run by hand.
