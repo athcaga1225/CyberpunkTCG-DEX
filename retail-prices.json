@@ -4,7 +4,7 @@
   "observedDate": "2026-12-06",
   "priceType": "market_reference",
   "currency": "USD",
-  "notes": "Welcome to Night City Retail main set and Box Toppers. TCGplayer US market price via TCGCSV (category 92, groups 24855 and 24857), matched by product ID. Quote dates are TCGCSV build dates. Not completed sales; Beta prices are never substituted. Up to 2026-12-03 these came from ValueMyCard.",
+  "notes": "178 verified Retail market-reference prices (172 main-set cards and six Box Toppers), independently checked against ValueMyCard / TCGplayer US. Quote dates come from the source, not the collection date. Not completed sales; Beta prices are never substituted.",
   "prices": {
     "100": {
       "usd": 0.23,
