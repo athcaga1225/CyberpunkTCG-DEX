@@ -1,16 +1,16 @@
 {
   "source": "TCGCSV / TCGplayer US market price",
   "sourceUrl": "https://tcgcsv.com/tcgplayer/92/groups",
-  "observedDate": "2026-12-12",
+  "observedDate": "2026-12-13",
   "kind": "daily TCGplayer market-price snapshot",
   "notes": "Welcome to Night City Beta main set and Box Toppers. TCGplayer US market price via TCGCSV (category 92, groups 24845 and 24848), matched by product ID. Market references, not completed sales. Up to 2026-12-03 these came from ValueMyCard.",
   "prices": {
     "T001": {
-      "usd": 6.59,
+      "usd": 6.48,
       "name": "Yorinobu Arasaka: Embracing Destruction",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715185/cyberpunk-tcg-box-toppers-beta-yorinobu-arasaka-embracing-destruction",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B001 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715185
@@ -20,57 +20,57 @@
       "name": "Viktor Vektor: Sit Down and Relax",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715181/cyberpunk-tcg-box-toppers-beta-viktor-vektor-sit-down-and-relax",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B002 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715181
     },
     "T003": {
-      "usd": 12.06,
+      "usd": 12.02,
       "name": "Goro Takemura: Hands Unclean",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715179/cyberpunk-tcg-box-toppers-beta-goro-takemura-hands-unclean",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B003 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715179
     },
     "T004": {
-      "usd": 9.95,
+      "usd": 9.89,
       "name": "Saburo Arasaka: Stubborn Patriarch",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715174/cyberpunk-tcg-box-toppers-beta-saburo-arasaka-stubborn-patriarch",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B004 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715174
     },
     "T005": {
-      "usd": 25.25,
+      "usd": 25.1,
       "name": "Jackie Welles: Pour One Out For Me",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715170/cyberpunk-tcg-box-toppers-beta-jackie-welles-pour-one-out-for-me",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B005 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715170
     },
     "T006": {
-      "usd": 14.09,
+      "usd": 14.04,
       "name": "V: Corporate Exile",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/715166/cyberpunk-tcg-box-toppers-beta-v-corporate-exile",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Box Toppers Beta B006 Nova Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 715166
     },
     "B001": {
-      "usd": 1.7,
+      "usd": 1.79,
       "name": "Adam Smasher: Ender of Legends",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714162/cyberpunk-tcg-welcome-to-night-city-beta-adam-smasher-ender-of-legends-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B001 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714162
@@ -80,7 +80,7 @@
       "name": "Dexter DeShawn: Off the Grid",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714163/cyberpunk-tcg-welcome-to-night-city-beta-dexter-deshawn-off-the-grid-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B002 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714163
@@ -90,7 +90,7 @@
       "name": "Johnny Silverhand: Rocking Renegade",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714164/cyberpunk-tcg-welcome-to-night-city-beta-johnny-silverhand-rocking-renegade-secret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B003 Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714164
@@ -100,7 +100,7 @@
       "name": "Royce: Psycho on the Edge",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714165/cyberpunk-tcg-welcome-to-night-city-beta-royce-psycho-on-the-edge-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B004 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714165
@@ -110,7 +110,7 @@
       "name": "V: Streetkid",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714166/cyberpunk-tcg-welcome-to-night-city-beta-v-streetkid-a",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B005A Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714166
@@ -120,7 +120,7 @@
       "name": "V: Streetkid",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714167/cyberpunk-tcg-welcome-to-night-city-beta-v-streetkid-b",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B005B Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714167
@@ -130,7 +130,7 @@
       "name": "6th Street Recruits",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714168/cyberpunk-tcg-welcome-to-night-city-beta-6th-street-recruits",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B006 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714168
@@ -140,7 +140,7 @@
       "name": "Animals Wrecker",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714169/cyberpunk-tcg-welcome-to-night-city-beta-animals-wrecker",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B007 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714169
@@ -150,17 +150,17 @@
       "name": "Chrome Fang",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714170/cyberpunk-tcg-welcome-to-night-city-beta-chrome-fang",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B008 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714170
     },
     "B009": {
-      "usd": 0.12,
+      "usd": 0.13,
       "name": "El Sombrerón: La Venganza Lenta",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714171/cyberpunk-tcg-welcome-to-night-city-beta-el-sombreron-la-venganza-lenta",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B009 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714171
@@ -170,17 +170,17 @@
       "name": "Japantown Jonin",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714172/cyberpunk-tcg-welcome-to-night-city-beta-japantown-jonin",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B010 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714172
     },
     "B011": {
-      "usd": 18.19,
+      "usd": 18.1,
       "name": "Johnny Silverhand: Never Stop Fighting",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714173/cyberpunk-tcg-welcome-to-night-city-beta-johnny-silverhand-never-stop-fighting-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B011 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714173
@@ -190,7 +190,7 @@
       "name": "Kerry Eurodyne: The Last Rockerboy",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714174/cyberpunk-tcg-welcome-to-night-city-beta-kerry-eurodyne-the-last-rockerboy",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B012 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714174
@@ -200,17 +200,17 @@
       "name": "La Llorona: Ghost of the Past",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714175/cyberpunk-tcg-welcome-to-night-city-beta-la-llorona-ghost-of-the-past",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B013 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714175
     },
     "B014": {
-      "usd": 0.4,
+      "usd": 0.43,
       "name": "Meredith Stout: Stone Cold Corpo",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714176/cyberpunk-tcg-welcome-to-night-city-beta-meredith-stout-stone-cold-corpo",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B014 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714176
@@ -220,7 +220,7 @@
       "name": "Octant",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714177/cyberpunk-tcg-welcome-to-night-city-beta-octant",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B015 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714177
@@ -230,7 +230,7 @@
       "name": "Royce: Don't Call Me Simon",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714178/cyberpunk-tcg-welcome-to-night-city-beta-royce-dont-call-me-simon",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B016 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714178
@@ -240,7 +240,7 @@
       "name": "Ruthless Lowlife",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714179/cyberpunk-tcg-welcome-to-night-city-beta-ruthless-lowlife",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B017 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714179
@@ -250,7 +250,7 @@
       "name": "Screw: Lovelorn Fool",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714180/cyberpunk-tcg-welcome-to-night-city-beta-screw-lovelorn-fool",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B018 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714180
@@ -260,7 +260,7 @@
       "name": "Swordwise Huscle",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714181/cyberpunk-tcg-welcome-to-night-city-beta-swordwise-huscle",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B019 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714181
@@ -270,7 +270,7 @@
       "name": "V: Roamer of the Badlands",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714182/cyberpunk-tcg-welcome-to-night-city-beta-v-roamer-of-the-badlands",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B020 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714182
@@ -280,17 +280,17 @@
       "name": "Valentino Guerrera",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714183/cyberpunk-tcg-welcome-to-night-city-beta-valentino-guerrera",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B021 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714183
     },
     "B022": {
-      "usd": 0.86,
+      "usd": 0.85,
       "name": "Yorinobu Arasaka: Steel Dragon",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714184/cyberpunk-tcg-welcome-to-night-city-beta-yorinobu-arasaka-steel-dragon",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B022 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714184
@@ -300,7 +300,7 @@
       "name": "Arasaka Emergency Radioport",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714185/cyberpunk-tcg-welcome-to-night-city-beta-arasaka-emergency-radioport",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B023 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714185
@@ -310,7 +310,7 @@
       "name": "Deadman Transmitter",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714186/cyberpunk-tcg-welcome-to-night-city-beta-deadman-transmitter",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B024 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714186
@@ -320,7 +320,7 @@
       "name": "Mantis Blades",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714187/cyberpunk-tcg-welcome-to-night-city-beta-mantis-blades",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B025 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714187
@@ -330,7 +330,7 @@
       "name": "Satori: Sword of Saburo",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714188/cyberpunk-tcg-welcome-to-night-city-beta-satori-sword-of-saburo",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B026 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714188
@@ -340,7 +340,7 @@
       "name": "All is Lost",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714189/cyberpunk-tcg-welcome-to-night-city-beta-all-is-lost",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B027 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714189
@@ -350,7 +350,7 @@
       "name": "Appetite for Destruction",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714190/cyberpunk-tcg-welcome-to-night-city-beta-appetite-for-destruction",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B028 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714190
@@ -360,7 +360,7 @@
       "name": "Bonnie and Clyde",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714191/cyberpunk-tcg-welcome-to-night-city-beta-bonnie-and-clyde",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B029 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714191
@@ -370,7 +370,7 @@
       "name": "Carnage at the Colosseum",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714192/cyberpunk-tcg-welcome-to-night-city-beta-carnage-at-the-colosseum",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B030 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714192
@@ -380,7 +380,7 @@
       "name": "Detonate",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714193/cyberpunk-tcg-welcome-to-night-city-beta-detonate",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B031 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714193
@@ -390,7 +390,7 @@
       "name": "Gunpoint Diplomacy",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714194/cyberpunk-tcg-welcome-to-night-city-beta-gunpoint-diplomacy",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B032 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714194
@@ -400,7 +400,7 @@
       "name": "Industrial Assembly",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714195/cyberpunk-tcg-welcome-to-night-city-beta-industrial-assembly",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B033 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714195
@@ -410,7 +410,7 @@
       "name": "Over the Edge",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714196/cyberpunk-tcg-welcome-to-night-city-beta-over-the-edge",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B034 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714196
@@ -420,37 +420,37 @@
       "name": "Shattered Memories",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714197/cyberpunk-tcg-welcome-to-night-city-beta-shattered-memories",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B035 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714197
     },
     "B036": {
-      "usd": 0.38,
+      "usd": 0.37,
       "name": "Dum Dum: Maelstrom Triggerman",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714198/cyberpunk-tcg-welcome-to-night-city-beta-dum-dum-maelstrom-triggerman-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B036 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714198
     },
     "B037": {
-      "usd": 0.28,
+      "usd": 0.35,
       "name": "Kerry Eurodyne: Axe, Attitude, Audience",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714199/cyberpunk-tcg-welcome-to-night-city-beta-kerry-eurodyne-axe-attitude-audience-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B037 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714199
     },
     "B038": {
-      "usd": 0.3,
+      "usd": 0.31,
       "name": "Muamar Reyes: El Capitán",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714200/cyberpunk-tcg-welcome-to-night-city-beta-muamar-reyes-el-capitan-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B038 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714200
@@ -460,7 +460,7 @@
       "name": "River Ward: Detective on the Hunt",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714201/cyberpunk-tcg-welcome-to-night-city-beta-river-ward-detective-on-the-hunt-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B039 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714201
@@ -470,17 +470,17 @@
       "name": "Rogue Amendiares: Preem Solo",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714202/cyberpunk-tcg-welcome-to-night-city-beta-rogue-amendiares-preem-solo-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B040 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714202
     },
     "B041": {
-      "usd": 1.62,
+      "usd": 1.6,
       "name": "Adam Smasher: Metal Over Meat",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714203/cyberpunk-tcg-welcome-to-night-city-beta-adam-smasher-metal-over-meat-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B041 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714203
@@ -490,7 +490,7 @@
       "name": "Alt Cunningham: Mother of Daemons",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714204/cyberpunk-tcg-welcome-to-night-city-beta-alt-cunningham-mother-of-daemons-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B042 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714204
@@ -500,17 +500,17 @@
       "name": "Augmented Negotiators",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714205/cyberpunk-tcg-welcome-to-night-city-beta-augmented-negotiators",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B043 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714205
     },
     "B044": {
-      "usd": 0.13,
+      "usd": 0.12,
       "name": "Caliber: Totentanz's Top Dog",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714206/cyberpunk-tcg-welcome-to-night-city-beta-caliber-totentanzs-top-dog",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B044 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714206
@@ -520,17 +520,17 @@
       "name": "Gilded Matón",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714207/cyberpunk-tcg-welcome-to-night-city-beta-gilded-maton",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B045 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714207
     },
     "B046": {
-      "usd": 0.22,
+      "usd": 0.25,
       "name": "Hanako Arasaka: In a Gilded Cage",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714208/cyberpunk-tcg-welcome-to-night-city-beta-hanako-arasaka-in-a-gilded-cage-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B046 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714208
@@ -540,17 +540,17 @@
       "name": "Heywood Ripperdoc",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714209/cyberpunk-tcg-welcome-to-night-city-beta-heywood-ripperdoc",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B047 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714209
     },
     "B048": {
-      "usd": 3.51,
+      "usd": 3.49,
       "name": "Jackie Welles: Ride or Die Choom",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714210/cyberpunk-tcg-welcome-to-night-city-beta-jackie-welles-ride-or-die-choom",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B048 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714210
@@ -560,7 +560,7 @@
       "name": "Maelstrom Goons",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714211/cyberpunk-tcg-welcome-to-night-city-beta-maelstrom-goons",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B049 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714211
@@ -570,7 +570,7 @@
       "name": "MaxTac Suppression Team",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714212/cyberpunk-tcg-welcome-to-night-city-beta-maxtac-suppression-team",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B050 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714212
@@ -580,7 +580,7 @@
       "name": "Offduty Malfini",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714213/cyberpunk-tcg-welcome-to-night-city-beta-offduty-malfini",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B051 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714213
@@ -590,7 +590,7 @@
       "name": "Rockn' Rockerboy",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714214/cyberpunk-tcg-welcome-to-night-city-beta-rockn-rockerboy",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B052 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714214
@@ -600,7 +600,7 @@
       "name": "Secondhand Bombus",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714215/cyberpunk-tcg-welcome-to-night-city-beta-secondhand-bombus",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B053 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714215
@@ -610,7 +610,7 @@
       "name": "Sketchy Ripper",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714216/cyberpunk-tcg-welcome-to-night-city-beta-sketchy-ripper",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B054 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714216
@@ -620,7 +620,7 @@
       "name": "T-Bug: Amateur Philosopher",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714217/cyberpunk-tcg-welcome-to-night-city-beta-t-bug-amateur-philosopher",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B055 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714217
@@ -630,7 +630,7 @@
       "name": "Trauma Team Operatives",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714218/cyberpunk-tcg-welcome-to-night-city-beta-trauma-team-operatives",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B056 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714218
@@ -640,7 +640,7 @@
       "name": "Viktor Vektor: Drop Your Illusions",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714219/cyberpunk-tcg-welcome-to-night-city-beta-viktor-vektor-drop-your-illusions",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B057 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714219
@@ -650,7 +650,7 @@
       "name": "Viktor Vektor: You Might Feel a Little Pinch",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714220/cyberpunk-tcg-welcome-to-night-city-beta-viktor-vektor-you-might-feel-a-little-pinch",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B058 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714220
@@ -660,7 +660,7 @@
       "name": "Adrenaline Converter",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714221/cyberpunk-tcg-welcome-to-night-city-beta-adrenaline-converter",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B059 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714221
@@ -670,7 +670,7 @@
       "name": "Gorilla Arms",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714222/cyberpunk-tcg-welcome-to-night-city-beta-gorilla-arms",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B060 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714222
@@ -680,7 +680,7 @@
       "name": "Kiroshi Optics",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714223/cyberpunk-tcg-welcome-to-night-city-beta-kiroshi-optics",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B061 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714223
@@ -690,7 +690,7 @@
       "name": "Mandibular Upgrade",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714224/cyberpunk-tcg-welcome-to-night-city-beta-mandibular-upgrade",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B062 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714224
@@ -700,7 +700,7 @@
       "name": "The Relic: Experimental Biochip",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714225/cyberpunk-tcg-welcome-to-night-city-beta-the-relic-experimental-biochip-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B063 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714225
@@ -710,7 +710,7 @@
       "name": "Zetatech Faceplate",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714226/cyberpunk-tcg-welcome-to-night-city-beta-zetatech-faceplate",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B064 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714226
@@ -720,7 +720,7 @@
       "name": "Afterparty at Lizzie's",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714227/cyberpunk-tcg-welcome-to-night-city-beta-afterparty-at-lizzies",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B065 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714227
@@ -730,7 +730,7 @@
       "name": "Bootleg Black Sapphire Show",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714228/cyberpunk-tcg-welcome-to-night-city-beta-bootleg-black-sapphire-show",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B066 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714228
@@ -740,7 +740,7 @@
       "name": "Cyberpsychosis",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714229/cyberpunk-tcg-welcome-to-night-city-beta-cyberpsychosis",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B067 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714229
@@ -750,7 +750,7 @@
       "name": "Live with the Aftermath",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714230/cyberpunk-tcg-welcome-to-night-city-beta-live-with-the-aftermath",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B068 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714230
@@ -760,7 +760,7 @@
       "name": "Safety Override",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714231/cyberpunk-tcg-welcome-to-night-city-beta-safety-override",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B069 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714231
@@ -770,7 +770,7 @@
       "name": "The Heist",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714232/cyberpunk-tcg-welcome-to-night-city-beta-the-heist",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B070 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714232
@@ -780,7 +780,7 @@
       "name": "Goro Takemura: Vengeful Bodyguard",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714233/cyberpunk-tcg-welcome-to-night-city-beta-goro-takemura-vengeful-bodyguard-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B071 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714233
@@ -790,7 +790,7 @@
       "name": "Hanako Arasaka: Daughter of the Emperor",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714234/cyberpunk-tcg-welcome-to-night-city-beta-hanako-arasaka-daughter-of-the-emperor-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B072 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714234
@@ -800,17 +800,17 @@
       "name": "Jackie Welles: Mama's Favorite",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714235/cyberpunk-tcg-welcome-to-night-city-beta-jackie-welles-mamas-favorite-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B073 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714235
     },
     "B074": {
-      "usd": 0.39,
+      "usd": 0.38,
       "name": "Padre: Man of the Cross",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714236/cyberpunk-tcg-welcome-to-night-city-beta-padre-man-of-the-cross-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B074 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714236
@@ -820,7 +820,7 @@
       "name": "Panam Palmer: Nomad Cavalry",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714237/cyberpunk-tcg-welcome-to-night-city-beta-panam-palmer-nomad-cavalry-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B075 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714237
@@ -830,7 +830,7 @@
       "name": "Corpo Security",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714238/cyberpunk-tcg-welcome-to-night-city-beta-corpo-security",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B076 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714238
@@ -840,7 +840,7 @@
       "name": "Emergency Atlus",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714239/cyberpunk-tcg-welcome-to-night-city-beta-emergency-atlus",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B077 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714239
@@ -850,7 +850,7 @@
       "name": "Field Operator",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714240/cyberpunk-tcg-welcome-to-night-city-beta-field-operator",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B078 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714240
@@ -860,7 +860,7 @@
       "name": "Maelstrom Zealots",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714241/cyberpunk-tcg-welcome-to-night-city-beta-maelstrom-zealots",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B079 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714241
@@ -870,7 +870,7 @@
       "name": "MaxTac AV",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714242/cyberpunk-tcg-welcome-to-night-city-beta-maxtac-av",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B080 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714242
@@ -880,7 +880,7 @@
       "name": "MaxTac Heavy",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714243/cyberpunk-tcg-welcome-to-night-city-beta-maxtac-heavy",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B081 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714243
@@ -890,7 +890,7 @@
       "name": "MaxTac Squadron",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714244/cyberpunk-tcg-welcome-to-night-city-beta-maxtac-squadron",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B082 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714244
@@ -900,7 +900,7 @@
       "name": "Nadia: Fighting Through Grief",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714245/cyberpunk-tcg-welcome-to-night-city-beta-nadia-fighting-through-grief",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B083 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714245
@@ -910,17 +910,17 @@
       "name": "Pacifica Netrunner",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714246/cyberpunk-tcg-welcome-to-night-city-beta-pacifica-netrunner",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B084 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714246
     },
     "B085": {
-      "usd": 6.31,
+      "usd": 6.29,
       "name": "Panam Palmer: Strength Through Family",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714247/cyberpunk-tcg-welcome-to-night-city-beta-panam-palmer-strength-through-family-secret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B085 Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714247
@@ -930,7 +930,7 @@
       "name": "Pepe Najarro: Working Doubles",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714248/cyberpunk-tcg-welcome-to-night-city-beta-pepe-najarro-working-doubles",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B086 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714248
@@ -940,17 +940,17 @@
       "name": "Riding Nomad",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714249/cyberpunk-tcg-welcome-to-night-city-beta-riding-nomad",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B087 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714249
     },
     "B088": {
-      "usd": 0.17,
+      "usd": 0.18,
       "name": "Sandayu Oda: Hanako's Guardian",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714250/cyberpunk-tcg-welcome-to-night-city-beta-sandayu-oda-hanakos-guardian-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B088 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714250
@@ -960,7 +960,7 @@
       "name": "Saul Bright: Stormrider",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714251/cyberpunk-tcg-welcome-to-night-city-beta-saul-bright-stormrider",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B089 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714251
@@ -970,7 +970,7 @@
       "name": "Tyger's Whisper",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714252/cyberpunk-tcg-welcome-to-night-city-beta-tygers-whisper",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B090 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714252
@@ -980,7 +980,7 @@
       "name": "Valentino Street Racer",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714253/cyberpunk-tcg-welcome-to-night-city-beta-valentino-street-racer",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B091 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714253
@@ -990,17 +990,17 @@
       "name": "Wraith Marauders",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714254/cyberpunk-tcg-welcome-to-night-city-beta-wraith-marauders",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B092 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714254
     },
     "B093": {
-      "usd": 3.71,
+      "usd": 3.92,
       "name": "Overwatch: Panam's Gift",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714255/cyberpunk-tcg-welcome-to-night-city-beta-overwatch-panams-gift-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B093 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714255
@@ -1010,7 +1010,7 @@
       "name": "Riot Shield",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714256/cyberpunk-tcg-welcome-to-night-city-beta-riot-shield",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B094 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714256
@@ -1020,7 +1020,7 @@
       "name": "Sandevistan",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714257/cyberpunk-tcg-welcome-to-night-city-beta-sandevistan",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B095 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714257
@@ -1030,7 +1030,7 @@
       "name": "Zetatech Berserk",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714258/cyberpunk-tcg-welcome-to-night-city-beta-zetatech-berserk",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B096 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714258
@@ -1040,7 +1040,7 @@
       "name": "Corporate Surveillance",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714259/cyberpunk-tcg-welcome-to-night-city-beta-corporate-surveillance",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B097 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714259
@@ -1050,7 +1050,7 @@
       "name": "(Don't Fear) The Reaper",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714260/cyberpunk-tcg-welcome-to-night-city-beta-dont-fear-the-reaper",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B098 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714260
@@ -1060,17 +1060,17 @@
       "name": "Fool on the Hill",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714261/cyberpunk-tcg-welcome-to-night-city-beta-fool-on-the-hill",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B099 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714261
     },
     "B100": {
-      "usd": 0.2,
+      "usd": 0.21,
       "name": "Memory Relapse",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714262/cyberpunk-tcg-welcome-to-night-city-beta-memory-relapse",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B100 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714262
@@ -1080,27 +1080,27 @@
       "name": "Peace Offering",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714263/cyberpunk-tcg-welcome-to-night-city-beta-peace-offering",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B101 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714263
     },
     "B102": {
-      "usd": 0.2,
+      "usd": 0.19,
       "name": "Synapse Burnout",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714264/cyberpunk-tcg-welcome-to-night-city-beta-synapse-burnout",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B102 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714264
     },
     "B103": {
-      "usd": 0.2,
+      "usd": 0.21,
       "name": "Take Control",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714265/cyberpunk-tcg-welcome-to-night-city-beta-take-control",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B103 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714265
@@ -1110,47 +1110,47 @@
       "name": "We Gotta Live Together",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714266/cyberpunk-tcg-welcome-to-night-city-beta-we-gotta-live-together",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B104 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714266
     },
     "B105": {
-      "usd": 0.11,
+      "usd": 0.12,
       "name": "Wild in the Streets",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714267/cyberpunk-tcg-welcome-to-night-city-beta-wild-in-the-streets",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B105 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714267
     },
     "B106": {
-      "usd": 0.66,
+      "usd": 0.7,
       "name": "Alt Cunningham: Soulkiller Architect",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714268/cyberpunk-tcg-welcome-to-night-city-beta-alt-cunningham-soulkiller-architect-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B106 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714268
     },
     "B107": {
-      "usd": 0.27,
+      "usd": 0.28,
       "name": "Evelyn Parker: Beautiful Enigma",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714269/cyberpunk-tcg-welcome-to-night-city-beta-evelyn-parker-beautiful-enigma-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B107 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714269
     },
     "B108": {
-      "usd": 0.71,
+      "usd": 0.7,
       "name": "Judy Álvarez: Braindance Maestro",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714270/cyberpunk-tcg-welcome-to-night-city-beta-judy-alvarez-braindance-maestro-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B108 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714270
@@ -1160,7 +1160,7 @@
       "name": "Sasha Yakovleva: Won't Let You Down",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714271/cyberpunk-tcg-welcome-to-night-city-beta-sasha-yakovleva-wont-let-you-down-secret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B109 Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714271
@@ -1170,17 +1170,17 @@
       "name": "Wakako Okada: Peace and Harmony",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714272/cyberpunk-tcg-welcome-to-night-city-beta-wakako-okada-peace-and-harmony-rare",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B110 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714272
     },
     "B111": {
-      "usd": 0.11,
+      "usd": 0.12,
       "name": "Delamain: Rideshare AI",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714273/cyberpunk-tcg-welcome-to-night-city-beta-delamain-rideshare-ai",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B111 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714273
@@ -1190,7 +1190,7 @@
       "name": "Delamain Cab",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714274/cyberpunk-tcg-welcome-to-night-city-beta-delamain-cab",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B112 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714274
@@ -1200,7 +1200,7 @@
       "name": "Evelyn Parker: Scheming Siren",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714275/cyberpunk-tcg-welcome-to-night-city-beta-evelyn-parker-scheming-siren",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B113 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714275
@@ -1210,7 +1210,7 @@
       "name": "Hacked Corpo",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714276/cyberpunk-tcg-welcome-to-night-city-beta-hacked-corpo",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B114 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714276
@@ -1220,7 +1220,7 @@
       "name": "Jacked-In Voodoo Boy",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714277/cyberpunk-tcg-welcome-to-night-city-beta-jacked-in-voodoo-boy",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B115 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714277
@@ -1230,17 +1230,17 @@
       "name": "Judy Álvarez: Nothing to Doubt",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714278/cyberpunk-tcg-welcome-to-night-city-beta-judy-alvarez-nothing-to-doubt-secret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B116 Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714278
     },
     "B117": {
-      "usd": 0.29,
+      "usd": 0.28,
       "name": "Lizzy Wizzy: Delicate Weapon",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714279/cyberpunk-tcg-welcome-to-night-city-beta-lizzy-wizzy-delicate-weapon",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B117 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714279
@@ -1250,7 +1250,7 @@
       "name": "Maman Brigitte: Spirit of Death",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714280/cyberpunk-tcg-welcome-to-night-city-beta-maman-brigitte-spirit-of-death",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B118 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714280
@@ -1260,7 +1260,7 @@
       "name": "Misty Olszewski: Mender of Broken Spirits",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714281/cyberpunk-tcg-welcome-to-night-city-beta-misty-olszewski-mender-of-broken-spirits",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B119 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714281
@@ -1270,7 +1270,7 @@
       "name": "Modded Kusanagi",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714282/cyberpunk-tcg-welcome-to-night-city-beta-modded-kusanagi",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B120 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714282
@@ -1280,7 +1280,7 @@
       "name": "Modded Muramasa",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714283/cyberpunk-tcg-welcome-to-night-city-beta-modded-muramasa",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B121 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714283
@@ -1290,7 +1290,7 @@
       "name": "Mox Inciters",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714284/cyberpunk-tcg-welcome-to-night-city-beta-mox-inciters",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B122 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714284
@@ -1300,7 +1300,7 @@
       "name": "Placide: Voodoo Sentinel",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714285/cyberpunk-tcg-welcome-to-night-city-beta-placide-voodoo-sentinel",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B123 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714285
@@ -1310,37 +1310,37 @@
       "name": "Psycho Squad",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714286/cyberpunk-tcg-welcome-to-night-city-beta-psycho-squad",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B124 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714286
     },
     "B125": {
-      "usd": 0.13,
+      "usd": 0.14,
       "name": "Rita Wheeler: No Stupid Questions",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714287/cyberpunk-tcg-welcome-to-night-city-beta-rita-wheeler-no-stupid-questions",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B125 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714287
     },
     "B126": {
-      "usd": 0.94,
+      "usd": 0.95,
       "name": "Rogue Amendiares: Queen of the Afterlife",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714288/cyberpunk-tcg-welcome-to-night-city-beta-rogue-amendiares-queen-of-the-afterlife-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B126 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714288
     },
     "B127": {
-      "usd": 0.07,
+      "usd": 0.08,
       "name": "Westbrook Netrunner",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714289/cyberpunk-tcg-welcome-to-night-city-beta-westbrook-netrunner",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B127 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714289
@@ -1350,7 +1350,7 @@
       "name": "Dying Night: V's Pistol",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714290/cyberpunk-tcg-welcome-to-night-city-beta-dying-night-vs-pistol",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B128 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714290
@@ -1360,7 +1360,7 @@
       "name": "NetWatch Netdriver",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714291/cyberpunk-tcg-welcome-to-night-city-beta-netwatch-netdriver",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B129 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714291
@@ -1370,7 +1370,7 @@
       "name": "Tetratronic Rippler",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714292/cyberpunk-tcg-welcome-to-night-city-beta-tetratronic-rippler",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B130 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714292
@@ -1380,7 +1380,7 @@
       "name": "Chrome Reverie",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714293/cyberpunk-tcg-welcome-to-night-city-beta-chrome-reverie",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B131 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714293
@@ -1390,7 +1390,7 @@
       "name": "Floor It",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714294/cyberpunk-tcg-welcome-to-night-city-beta-floor-it",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B132 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714294
@@ -1400,17 +1400,17 @@
       "name": "Les Élémens",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714295/cyberpunk-tcg-welcome-to-night-city-beta-les-elemens",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B133 Uncommon Normal",
       "condition": "Ungraded market reference",
       "productId": 714295
     },
     "B134": {
-      "usd": 0.33,
+      "usd": 0.34,
       "name": "Nocturne OP55 N1",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714296/cyberpunk-tcg-welcome-to-night-city-beta-nocturne-op55-n1",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B134 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714296
@@ -1420,7 +1420,7 @@
       "name": "Pyramid Song",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714297/cyberpunk-tcg-welcome-to-night-city-beta-pyramid-song",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B135 Rare Foil",
       "condition": "Ungraded market reference",
       "productId": 714297
@@ -1430,7 +1430,7 @@
       "name": "Reboot Optics",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714298/cyberpunk-tcg-welcome-to-night-city-beta-reboot-optics",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B136 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714298
@@ -1440,17 +1440,17 @@
       "name": "Three Mouths, One Desire",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714299/cyberpunk-tcg-welcome-to-night-city-beta-three-mouths-one-desire",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B137 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714299
     },
     "B138": {
-      "usd": 7.2,
+      "usd": 7.22,
       "name": "Towerfall",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714300/cyberpunk-tcg-welcome-to-night-city-beta-towerfall-epic",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B138 Epic Foil",
       "condition": "Ungraded market reference",
       "productId": 714300
@@ -1460,7 +1460,7 @@
       "name": "Trust No One",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714301/cyberpunk-tcg-welcome-to-night-city-beta-trust-no-one",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B139 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714301
@@ -1470,27 +1470,27 @@
       "name": "Unlikely Bond",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714302/cyberpunk-tcg-welcome-to-night-city-beta-unlikely-bond",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B140 Common Normal",
       "condition": "Ungraded market reference",
       "productId": 714302
     },
     "B141": {
-      "usd": 163.64,
+      "usd": 163.08,
       "name": "Adam Smasher: Ender of Legends",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714303/cyberpunk-tcg-welcome-to-night-city-beta-adam-smasher-ender-of-legends-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B141 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714303
     },
     "B142": {
-      "usd": 44.96,
+      "usd": 44.39,
       "name": "Dexter DeShawn: Off the Grid",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714304/cyberpunk-tcg-welcome-to-night-city-beta-dexter-deshawn-off-the-grid-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B142 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714304
@@ -1500,7 +1500,7 @@
       "name": "Royce: Psycho on the Edge",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714305/cyberpunk-tcg-welcome-to-night-city-beta-royce-psycho-on-the-edge-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B143 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714305
@@ -1510,17 +1510,17 @@
       "name": "V: Streetkid",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714306/cyberpunk-tcg-welcome-to-night-city-beta-v-streetkid-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B144 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714306
     },
     "B145": {
-      "usd": 50.83,
+      "usd": 50.03,
       "name": "Dum Dum: Maelstrom Triggerman",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714307/cyberpunk-tcg-welcome-to-night-city-beta-dum-dum-maelstrom-triggerman-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B145 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714307
@@ -1530,7 +1530,7 @@
       "name": "Kerry Eurodyne: Axe, Attitude, Audience",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714308/cyberpunk-tcg-welcome-to-night-city-beta-kerry-eurodyne-axe-attitude-audience-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B146 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714308
@@ -1540,7 +1540,7 @@
       "name": "Muamar Reyes: El Capitán",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714309/cyberpunk-tcg-welcome-to-night-city-beta-muamar-reyes-el-capitan-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B147 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714309
@@ -1550,17 +1550,17 @@
       "name": "River Ward: Detective on the Hunt",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714310/cyberpunk-tcg-welcome-to-night-city-beta-river-ward-detective-on-the-hunt-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B148 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714310
     },
     "B149": {
-      "usd": 59.64,
+      "usd": 58.8,
       "name": "Rogue Amendiares: Preem Solo",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714311/cyberpunk-tcg-welcome-to-night-city-beta-rogue-amendiares-preem-solo-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B149 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714311
@@ -1570,7 +1570,7 @@
       "name": "Goro Takemura: Vengeful Bodyguard",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714312/cyberpunk-tcg-welcome-to-night-city-beta-goro-takemura-vengeful-bodyguard-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B150 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714312
@@ -1580,17 +1580,17 @@
       "name": "Hanako Arasaka: Daughter of the Emperor",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714313/cyberpunk-tcg-welcome-to-night-city-beta-hanako-arasaka-daughter-of-the-emperor-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B151 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714313
     },
     "B152": {
-      "usd": 68.0,
+      "usd": 68.96,
       "name": "Jackie Welles: Mama's Favorite",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714314/cyberpunk-tcg-welcome-to-night-city-beta-jackie-welles-mamas-favorite-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B152 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714314
@@ -1600,57 +1600,57 @@
       "name": "Padre: Man of the Cross",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714315/cyberpunk-tcg-welcome-to-night-city-beta-padre-man-of-the-cross-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B153 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714315
     },
     "B154": {
-      "usd": 83.32,
+      "usd": 82.37,
       "name": "Panam Palmer: Nomad Cavalry",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714316/cyberpunk-tcg-welcome-to-night-city-beta-panam-palmer-nomad-cavalry-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B154 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714316
     },
     "B155": {
-      "usd": 183.42,
+      "usd": 180.56,
       "name": "Alt Cunningham: Soulkiller Architect",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714317/cyberpunk-tcg-welcome-to-night-city-beta-alt-cunningham-soulkiller-architect-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B155 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714317
     },
     "B156": {
-      "usd": 81.79,
+      "usd": 80.66,
       "name": "Evelyn Parker: Beautiful Enigma",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714318/cyberpunk-tcg-welcome-to-night-city-beta-evelyn-parker-beautiful-enigma-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B156 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714318
     },
     "B157": {
-      "usd": 244.38,
+      "usd": 244.64,
       "name": "Judy Álvarez: Braindance Maestro",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714319/cyberpunk-tcg-welcome-to-night-city-beta-judy-alvarez-braindance-maestro-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B157 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714319
     },
     "B158": {
-      "usd": 38.04,
+      "usd": 37.7,
       "name": "Wakako Okada: Peace and Harmony",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714320/cyberpunk-tcg-welcome-to-night-city-beta-wakako-okada-peace-and-harmony-ilegend",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B158 Iconic Legend Foil",
       "condition": "Ungraded market reference",
       "productId": 714320
@@ -1660,37 +1660,37 @@
       "name": "Johnny Silverhand: Never Stop Fighting",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714321/cyberpunk-tcg-welcome-to-night-city-beta-johnny-silverhand-never-stop-fighting-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B159 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714321
     },
     "B160": {
-      "usd": 35.47,
+      "usd": 34.64,
       "name": "Adam Smasher: Metal Over Meat",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714322/cyberpunk-tcg-welcome-to-night-city-beta-adam-smasher-metal-over-meat-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B160 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714322
     },
     "B161": {
-      "usd": 10.83,
+      "usd": 10.75,
       "name": "Alt Cunningham: Mother of Daemons",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714323/cyberpunk-tcg-welcome-to-night-city-beta-alt-cunningham-mother-of-daemons-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B161 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714323
     },
     "B162": {
-      "usd": 14.6,
+      "usd": 14.71,
       "name": "Hanako Arasaka: In a Gilded Cage",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714324/cyberpunk-tcg-welcome-to-night-city-beta-hanako-arasaka-in-a-gilded-cage-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B162 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714324
@@ -1700,7 +1700,7 @@
       "name": "The Relic: Experimental Biochip",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714325/cyberpunk-tcg-welcome-to-night-city-beta-the-relic-experimental-biochip-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B163 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714325
@@ -1710,47 +1710,47 @@
       "name": "Sandayu Oda: Hanako's Guardian",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714326/cyberpunk-tcg-welcome-to-night-city-beta-sandayu-oda-hanakos-guardian-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B164 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714326
     },
     "B165": {
-      "usd": 20.05,
+      "usd": 20.14,
       "name": "Overwatch: Panam's Gift",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714327/cyberpunk-tcg-welcome-to-night-city-beta-overwatch-panams-gift-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B165 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714327
     },
     "B166": {
-      "usd": 5.8,
+      "usd": 5.95,
       "name": "Rogue Amendiares: Queen of the Afterlife",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714328/cyberpunk-tcg-welcome-to-night-city-beta-rogue-amendiares-queen-of-the-afterlife-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B166 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714328
     },
     "B167": {
-      "usd": 20.4,
+      "usd": 20.53,
       "name": "Towerfall",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714329/cyberpunk-tcg-welcome-to-night-city-beta-towerfall-io",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B167 Iconic Other Foil",
       "condition": "Ungraded market reference",
       "productId": 714329
     },
     "B168": {
-      "usd": 1210.11,
+      "usd": 1208.71,
       "name": "Johnny Silverhand: Rocking Renegade",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714330/cyberpunk-tcg-welcome-to-night-city-beta-johnny-silverhand-rocking-renegade-isecret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B168 Iconic Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714330
@@ -1760,7 +1760,7 @@
       "name": "Sasha Yakovleva: Won't Let You Down",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714331/cyberpunk-tcg-welcome-to-night-city-beta-sasha-yakovleva-wont-let-you-down-isecret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B169 Iconic Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714331
@@ -1770,17 +1770,17 @@
       "name": "Panam Palmer: Strength Through Family",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714332/cyberpunk-tcg-welcome-to-night-city-beta-panam-palmer-strength-through-family-isecret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B170 Iconic Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714332
     },
     "B171": {
-      "usd": 737.47,
+      "usd": 724.51,
       "name": "Judy Álvarez: Nothing to Doubt",
       "source": "TCGCSV / TCGplayer US market price",
       "sourceUrl": "https://www.tcgplayer.com/product/714333/cyberpunk-tcg-welcome-to-night-city-beta-judy-alvarez-nothing-to-doubt-isecret",
-      "observedDate": "2026-12-12",
+      "observedDate": "2026-12-13",
       "printing": "Welcome to Night City Beta B171 Iconic Secret Foil",
       "condition": "Ungraded market reference",
       "productId": 714333
