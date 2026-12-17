@@ -2597,6 +2597,17 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 @media(min-width:761px){#browser-rarities button{flex:1 1 auto;justify-content:center}}
 /* Card detail (mobile): title on one line, edition badge on the line below. */
 @media(max-width:760px){#browser-detail-dialog #result .detail-title-en{display:inline}#browser-detail-dialog #result>.row.space{flex-wrap:wrap;justify-content:flex-start;row-gap:12px}#browser-detail-dialog #result>.row.space>.section-heading{flex:1 0 100%;white-space:nowrap}}
+/* Card detail (mobile): the title sits in the fixed header row next to the close button. */
+#browser-detail-dialog .browser-dialog-title{display:none}
+@media(max-width:760px){
+ #browser-detail-dialog .browser-dialog-head{align-items:center;justify-content:space-between;gap:12px}
+ #browser-detail-dialog .browser-dialog-title{display:block;min-width:0;padding-left:4px;font-family:var(--dex-font);font-size:var(--dex-size-section);font-weight:700;line-height:1.3;color:var(--dex-yellow,#fcee09);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #browser-detail-dialog #result>.row.space>.section-heading{display:none}
+}
+/* Mobile card detail: badge above the card number; empty header row collapses. */
+@media(max-width:760px){#result.variant-in-info #variant{display:inline-block;max-width:100%;margin:0 0 10px;white-space:normal}#browser-detail-dialog #result.variant-in-info>.row.space{display:none}#browser-detail-dialog #result.variant-in-info .cardgrid{margin-top:0!important}}
+/* Card detail: the card art stays put while the info column scrolls, then leaves with it before the price history. */
+#browser-detail-dialog #result .cardgrid>div:first-child{position:sticky;top:0;align-self:start;z-index:1}
 </style>
 </head>
 
@@ -2705,7 +2716,7 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
                     target="_blank" rel="noopener noreferrer">查看卡牌圖鑑</a></div>
         </section>
 
-    <dialog id="browser-detail-dialog" aria-labelledby="name"><div class="browser-dialog-head"><button type="button" id="browser-detail-close" aria-label="關閉卡牌價格"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="browser-detail-scroll"></div><button class="detail-scroll-hint" type="button" tabindex="-1"><span>點擊或向下滑動查看更多</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></dialog>
+    <dialog id="browser-detail-dialog" aria-labelledby="name"><div class="browser-dialog-head"><div class="browser-dialog-title" aria-hidden="true">卡牌資訊 / <span lang="en">CARD DETAIL</span></div><button type="button" id="browser-detail-close" aria-label="關閉卡牌價格"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div id="browser-detail-scroll"></div><button class="detail-scroll-hint" type="button" tabindex="-1"><span>點擊或向下滑動查看更多</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></dialog>
     <section id="card-browser" aria-labelledby="browser-title"><div class="browser-head"><h2 id="browser-title">CARD DATABASE / 卡牌圖鑑</h2><span id="browser-total" hidden></span></div><div class="browser-toolbar"><div id="browser-rarities" role="group" aria-label="稀有度篩選"><div id="browser-rarity-scroll"></div></div><div class="browser-editions" role="group" aria-label="圖鑑版本"><button type="button" data-browser-edition="all" aria-pressed="false">ALL</button><button type="button" data-browser-edition="beta" aria-pressed="true">BETA</button><button type="button" data-browser-edition="retail" aria-pressed="false">RETAIL</button></div></div><div class="browser-countbar"><p id="browser-count" role="status"></p><label class="browser-sort">排序 <select id="browser-sort"><option value="high">價格高 → 低</option><option value="rarity">稀有度高 → 低</option><option value="code">卡牌編號 小 → 大</option><option value="code-desc">卡牌編號 大 → 小</option></select></label></div><div id="browser-grid"></div><button type="button" id="browser-more" class="primary dex-load-more" aria-controls="browser-grid" hidden>顯示更多 <span aria-hidden="true">↓</span></button></section>
         <footer>CyberDEX 是非官方收藏工具。與 Cyberpunk TCG、TCGplayer 無關；卡圖版權歸原權利人所有。價格不能作為保證成交報價。</footer>
 </main>
@@ -2922,6 +2933,9 @@ body .hero-art .hero-art-label,body #draw-dialog .slider-art-index{font-family:u
 
         // Mark the sticky filter bar while it is actually stuck, so it only needs a background then.
         {const bar=document.querySelector('.browser-toolbar');if(bar){let raf=0;const check=()=>{raf=0;const top=parseFloat(getComputedStyle(bar).top)||0,r=bar.getBoundingClientRect(),grid=document.getElementById('browser-grid');bar.classList.toggle('is-stuck',r.top<=top+.5&&!!grid&&grid.getBoundingClientRect().top<r.bottom+2)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(check)},{passive:true});addEventListener('resize',check);check()}}
+
+        // Mobile card detail: the series/edition badge sits at the top of the info column (above the card number).
+        {const mq=matchMedia('(max-width:760px)'),variant=document.getElementById('variant'),home=variant?.parentElement,number=document.getElementById('number');const place=()=>{if(!variant||!home||!number)return;if(mq.matches){if(variant.nextElementSibling!==number)number.before(variant)}else if(variant.parentElement!==home)home.append(variant);document.getElementById('result')?.classList.toggle('variant-in-info',mq.matches)};place();mq.addEventListener?.('change',place)}
         function setBrowseAll(on){browseAll=on;try{localStorage.setItem("cyberdex-browse-all",on?"1":"0")}catch{}}
         function pickEdition(edition){const keepQuery=browserQuery;if(edition==="all"){setBrowseAll(true);chooseSection(activeSection,activeStarter)}else{setBrowseAll(false);chooseEdition(edition)}if(keepQuery&&$('query').value.trim())applyBrowserQuery($('query').value,false)}
         $('edition-all').onclick = () => keepPlace($('edition-all'), () => pickEdition("all"));
