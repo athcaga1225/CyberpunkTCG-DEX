@@ -157,6 +157,11 @@
         "usd": 0.42,
         "low": 0.25,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.42,
+        "low": 0.25,
+        "printing": "Foil"
       }
     },
     "002": {
@@ -311,6 +316,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.35,
+        "low": 0.1,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.35,
         "low": 0.1,
         "printing": "Foil"
@@ -471,6 +481,11 @@
         "usd": 10.07,
         "low": 9.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 10.06,
+        "low": 9.0,
+        "printing": "Foil"
       }
     },
     "004": {
@@ -625,6 +640,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.28,
+        "low": 0.14,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.28,
         "low": 0.14,
         "printing": "Foil"
@@ -785,6 +805,11 @@
         "usd": 0.28,
         "low": 0.08,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.27,
+        "low": 0.08,
+        "printing": "Foil"
       }
     },
     "005B": {
@@ -940,6 +965,11 @@
       },
       "2026-12-30": {
         "usd": 0.35,
+        "low": 0.1,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.36,
         "low": 0.1,
         "printing": "Foil"
       }
@@ -1099,6 +1129,11 @@
         "usd": 0.15,
         "low": 0.02,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.02,
+        "printing": "Normal"
       }
     },
     "007": {
@@ -1256,6 +1291,11 @@
         "usd": 0.14,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "008": {
@@ -1410,6 +1450,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.05,
+        "low": 0.01,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.05,
         "low": 0.01,
         "printing": "Normal"
@@ -1570,6 +1615,11 @@
         "usd": 0.11,
         "low": 0.01,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.11,
+        "low": 0.01,
+        "printing": "Foil"
       }
     },
     "010": {
@@ -1724,6 +1774,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.04,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.04,
         "printing": "Normal"
@@ -1884,6 +1939,11 @@
         "usd": 12.46,
         "low": 12.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 12.6,
+        "low": 12.0,
+        "printing": "Foil"
       }
     },
     "012": {
@@ -2038,6 +2098,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
@@ -2198,6 +2263,11 @@
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "014": {
@@ -2355,6 +2425,11 @@
         "usd": 0.35,
         "low": 0.23,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.34,
+        "low": 0.23,
+        "printing": "Foil"
       }
     },
     "015": {
@@ -2509,6 +2584,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.01,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.01,
         "printing": "Normal"
@@ -2669,6 +2749,11 @@
         "usd": 0.18,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.17,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "017": {
@@ -2823,6 +2908,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.02,
         "printing": "Normal"
@@ -2983,6 +3073,11 @@
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "019": {
@@ -3138,6 +3233,11 @@
       },
       "2026-12-30": {
         "usd": 0.1,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.11,
         "low": 0.02,
         "printing": "Normal"
       }
@@ -3297,6 +3397,11 @@
         "usd": 0.48,
         "low": 0.25,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.55,
+        "low": 0.25,
+        "printing": "Foil"
       }
     },
     "021": {
@@ -3451,6 +3556,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.12,
+        "low": 0.04,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.12,
         "low": 0.04,
         "printing": "Normal"
@@ -3611,6 +3721,11 @@
         "usd": 0.47,
         "low": 0.36,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.47,
+        "low": 0.36,
+        "printing": "Foil"
       }
     },
     "023": {
@@ -3765,6 +3880,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.09,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.09,
         "low": 0.02,
         "printing": "Normal"
@@ -3925,6 +4045,11 @@
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "025": {
@@ -4079,6 +4204,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.16,
+        "low": 0.06,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.16,
         "low": 0.06,
         "printing": "Normal"
@@ -4239,6 +4369,11 @@
         "usd": 0.2,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.2,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "027": {
@@ -4393,6 +4528,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.08,
+        "low": 0.03,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.08,
         "low": 0.03,
         "printing": "Normal"
@@ -4553,6 +4693,11 @@
         "usd": 0.1,
         "low": 0.03,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.1,
+        "low": 0.03,
+        "printing": "Normal"
       }
     },
     "029": {
@@ -4707,6 +4852,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.2,
+        "low": 0.08,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.2,
         "low": 0.08,
         "printing": "Normal"
@@ -4867,6 +5017,11 @@
         "usd": 0.11,
         "low": 0.03,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.11,
+        "low": 0.03,
+        "printing": "Normal"
       }
     },
     "031": {
@@ -5024,6 +5179,11 @@
         "usd": 0.16,
         "low": 0.03,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
+        "low": 0.03,
+        "printing": "Normal"
       }
     },
     "032": {
@@ -5178,6 +5338,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.09,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.09,
         "low": 0.02,
         "printing": "Normal"
@@ -5338,6 +5503,11 @@
         "usd": 0.17,
         "low": 0.08,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
+        "low": 0.08,
+        "printing": "Normal"
       }
     },
     "034": {
@@ -5492,6 +5662,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.05,
         "printing": "Normal"
@@ -5652,6 +5827,11 @@
         "usd": 0.13,
         "low": 0.04,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.04,
+        "printing": "Foil"
       }
     },
     "036": {
@@ -5809,6 +5989,11 @@
         "usd": 0.36,
         "low": 0.2,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.34,
+        "low": 0.2,
+        "printing": "Foil"
       }
     },
     "037": {
@@ -5963,6 +6148,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.23,
+        "low": 0.16,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.23,
         "low": 0.16,
         "printing": "Foil"
@@ -6123,6 +6313,11 @@
         "usd": 0.35,
         "low": 0.1,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.42,
+        "low": 0.1,
+        "printing": "Foil"
       }
     },
     "039": {
@@ -6277,6 +6472,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.55,
+        "low": 0.25,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.55,
         "low": 0.25,
         "printing": "Foil"
@@ -6437,6 +6637,11 @@
         "usd": 0.25,
         "low": 0.11,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.25,
+        "low": 0.11,
+        "printing": "Foil"
       }
     },
     "041": {
@@ -6591,6 +6796,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.58,
+        "low": 0.4,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.58,
         "low": 0.4,
         "printing": "Foil"
@@ -6751,6 +6961,11 @@
         "usd": 0.14,
         "low": 0.04,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.04,
+        "printing": "Foil"
       }
     },
     "043": {
@@ -6906,6 +7121,11 @@
       },
       "2026-12-30": {
         "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
       }
@@ -7065,6 +7285,11 @@
         "usd": 0.14,
         "low": 0.01,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
+        "low": 0.01,
+        "printing": "Foil"
       }
     },
     "045": {
@@ -7219,6 +7444,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.07,
+        "low": 0.01,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.07,
         "low": 0.01,
         "printing": "Normal"
@@ -7379,6 +7609,11 @@
         "usd": 0.1,
         "low": 0.01,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.11,
+        "low": 0.01,
+        "printing": "Foil"
       }
     },
     "047": {
@@ -7534,6 +7769,11 @@
       },
       "2026-12-30": {
         "usd": 0.1,
+        "low": 0.03,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
         "low": 0.03,
         "printing": "Normal"
       }
@@ -7693,6 +7933,11 @@
         "usd": 2.15,
         "low": 1.18,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 2.09,
+        "low": 1.17,
+        "printing": "Foil"
       }
     },
     "049": {
@@ -7847,6 +8092,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
@@ -8007,6 +8257,11 @@
         "usd": 0.18,
         "low": 0.04,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.19,
+        "low": 0.04,
+        "printing": "Normal"
       }
     },
     "051": {
@@ -8161,6 +8416,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.1,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.1,
         "low": 0.05,
         "printing": "Normal"
@@ -8321,6 +8581,11 @@
         "usd": 0.14,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "053": {
@@ -8476,6 +8741,11 @@
       },
       "2026-12-30": {
         "usd": 0.17,
+        "low": 0.1,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
         "low": 0.1,
         "printing": "Normal"
       }
@@ -8635,6 +8905,11 @@
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "055": {
@@ -8789,6 +9064,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.09,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.09,
         "low": 0.02,
         "printing": "Normal"
@@ -8949,6 +9229,11 @@
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "057": {
@@ -9106,6 +9391,11 @@
         "usd": 0.77,
         "low": 0.7,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.77,
+        "low": 0.69,
+        "printing": "Foil"
       }
     },
     "058": {
@@ -9261,6 +9551,11 @@
       },
       "2026-12-30": {
         "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
         "low": 0.05,
         "printing": "Normal"
       }
@@ -9420,6 +9715,11 @@
         "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "060": {
@@ -9577,6 +9877,11 @@
         "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "061": {
@@ -9731,6 +10036,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.15,
+        "low": 0.04,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.15,
         "low": 0.04,
         "printing": "Normal"
@@ -9891,6 +10201,11 @@
         "usd": 0.11,
         "low": 0.04,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.04,
+        "printing": "Normal"
       }
     },
     "063": {
@@ -10045,6 +10360,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 1.78,
+        "low": 0.95,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 1.78,
         "low": 0.95,
         "printing": "Foil"
@@ -10205,6 +10525,11 @@
         "usd": 0.17,
         "low": 0.08,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.17,
+        "low": 0.08,
+        "printing": "Normal"
       }
     },
     "065": {
@@ -10359,6 +10684,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
@@ -10519,6 +10849,11 @@
         "usd": 0.19,
         "low": 0.09,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.18,
+        "low": 0.09,
+        "printing": "Normal"
       }
     },
     "067": {
@@ -10673,6 +11008,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.05,
         "printing": "Normal"
@@ -10833,6 +11173,11 @@
         "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "069": {
@@ -10987,6 +11332,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.14,
+        "low": 0.06,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.14,
         "low": 0.06,
         "printing": "Normal"
@@ -11147,6 +11497,11 @@
         "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "071": {
@@ -11304,6 +11659,11 @@
         "usd": 0.27,
         "low": 0.1,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.24,
+        "low": 0.1,
+        "printing": "Foil"
       }
     },
     "072": {
@@ -11458,6 +11818,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.61,
+        "low": 0.4,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.61,
         "low": 0.4,
         "printing": "Foil"
@@ -11618,6 +11983,11 @@
         "usd": 0.25,
         "low": 0.1,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.25,
+        "low": 0.1,
+        "printing": "Foil"
       }
     },
     "074": {
@@ -11772,6 +12142,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.37,
+        "low": 0.14,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.37,
         "low": 0.14,
         "printing": "Foil"
@@ -11932,6 +12307,11 @@
         "usd": 0.32,
         "low": 0.13,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.33,
+        "low": 0.13,
+        "printing": "Foil"
       }
     },
     "076": {
@@ -12087,6 +12467,11 @@
       },
       "2026-12-30": {
         "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
       }
@@ -12246,6 +12631,11 @@
         "usd": 0.1,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.11,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "078": {
@@ -12403,6 +12793,11 @@
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "079": {
@@ -12557,6 +12952,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
@@ -12717,6 +13117,11 @@
         "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "081": {
@@ -12874,6 +13279,11 @@
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "082": {
@@ -13028,6 +13438,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.14,
         "low": 0.05,
         "printing": "Normal"
@@ -13188,6 +13603,11 @@
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "084": {
@@ -13342,6 +13762,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.1,
+        "low": 0.01,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.1,
         "low": 0.01,
         "printing": "Normal"
@@ -13502,6 +13927,11 @@
         "usd": 4.39,
         "low": 3.25,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 4.33,
+        "low": 2.68,
+        "printing": "Foil"
       }
     },
     "086": {
@@ -13656,6 +14086,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.29,
+        "low": 0.2,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.29,
         "low": 0.2,
         "printing": "Normal"
@@ -13816,6 +14251,11 @@
         "usd": 0.19,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.19,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "088": {
@@ -13971,6 +14411,11 @@
       },
       "2026-12-30": {
         "usd": 0.2,
+        "low": 0.01,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.19,
         "low": 0.01,
         "printing": "Foil"
       }
@@ -14130,6 +14575,11 @@
         "usd": 0.15,
         "low": 0.09,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
+        "low": 0.09,
+        "printing": "Foil"
       }
     },
     "090": {
@@ -14284,6 +14734,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.09,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.09,
         "low": 0.05,
         "printing": "Normal"
@@ -14444,6 +14899,11 @@
         "usd": 0.14,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "092": {
@@ -14598,6 +15058,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.05,
         "printing": "Normal"
@@ -14758,6 +15223,11 @@
         "usd": 3.8,
         "low": 3.25,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 3.87,
+        "low": 3.25,
+        "printing": "Foil"
       }
     },
     "094": {
@@ -14912,6 +15382,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.2,
+        "low": 0.06,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.2,
         "low": 0.06,
         "printing": "Normal"
@@ -15072,6 +15547,11 @@
         "usd": 0.23,
         "low": 0.1,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.24,
+        "low": 0.1,
+        "printing": "Normal"
       }
     },
     "096": {
@@ -15226,6 +15706,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.07,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.07,
         "printing": "Normal"
@@ -15386,6 +15871,11 @@
         "usd": 0.1,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "098": {
@@ -15540,6 +16030,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.23,
+        "low": 0.04,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.23,
         "low": 0.04,
         "printing": "Foil"
@@ -15700,6 +16195,11 @@
         "usd": 0.16,
         "low": 0.01,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
+        "low": 0.01,
+        "printing": "Foil"
       }
     },
     "100": {
@@ -15855,6 +16355,11 @@
       },
       "2026-12-30": {
         "usd": 0.23,
+        "low": 0.15,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.24,
         "low": 0.15,
         "printing": "Normal"
       }
@@ -16014,6 +16519,11 @@
         "usd": 0.24,
         "low": 0.08,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.23,
+        "low": 0.08,
+        "printing": "Normal"
       }
     },
     "102": {
@@ -16168,6 +16678,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.16,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
@@ -16328,6 +16843,11 @@
         "usd": 0.21,
         "low": 0.1,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.2,
+        "low": 0.1,
+        "printing": "Normal"
       }
     },
     "104": {
@@ -16482,6 +17002,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.05,
         "printing": "Normal"
@@ -16642,6 +17167,11 @@
         "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "106": {
@@ -16797,6 +17327,11 @@
       },
       "2026-12-30": {
         "usd": 0.52,
+        "low": 0.25,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.51,
         "low": 0.25,
         "printing": "Foil"
       }
@@ -16956,6 +17491,11 @@
         "usd": 0.31,
         "low": 0.04,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.3,
+        "low": 0.04,
+        "printing": "Foil"
       }
     },
     "108": {
@@ -17111,6 +17651,11 @@
       },
       "2026-12-30": {
         "usd": 0.5,
+        "low": 0.28,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.53,
         "low": 0.28,
         "printing": "Foil"
       }
@@ -17270,6 +17815,11 @@
         "usd": 7.45,
         "low": 7.25,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 7.57,
+        "low": 7.25,
+        "printing": "Foil"
       }
     },
     "110": {
@@ -17425,6 +17975,11 @@
       },
       "2026-12-30": {
         "usd": 0.21,
+        "low": 0.01,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.2,
         "low": 0.01,
         "printing": "Foil"
       }
@@ -17584,6 +18139,11 @@
         "usd": 0.12,
         "low": 0.02,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.1,
+        "low": 0.02,
+        "printing": "Normal"
       }
     },
     "112": {
@@ -17738,6 +18298,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
@@ -17898,6 +18463,11 @@
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "114": {
@@ -18052,6 +18622,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.05,
         "printing": "Normal"
@@ -18212,6 +18787,11 @@
         "usd": 0.16,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "116": {
@@ -18369,6 +18949,11 @@
         "usd": 3.3,
         "low": 2.1,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 3.87,
+        "low": 2.09,
+        "printing": "Foil"
       }
     },
     "117": {
@@ -18523,6 +19108,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.25,
+        "low": 0.14,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.25,
         "low": 0.14,
         "printing": "Foil"
@@ -18683,6 +19273,11 @@
         "usd": 0.14,
         "low": 0.07,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.14,
+        "low": 0.07,
+        "printing": "Normal"
       }
     },
     "119": {
@@ -18840,6 +19435,11 @@
         "usd": 0.17,
         "low": 0.01,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
+        "low": 0.01,
+        "printing": "Foil"
       }
     },
     "120": {
@@ -18994,6 +19594,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.15,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
@@ -19154,6 +19759,11 @@
         "usd": 0.08,
         "low": 0.01,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.08,
+        "low": 0.01,
+        "printing": "Normal"
       }
     },
     "122": {
@@ -19309,6 +19919,11 @@
       },
       "2026-12-30": {
         "usd": 0.16,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.15,
         "low": 0.05,
         "printing": "Normal"
       }
@@ -19468,6 +20083,11 @@
         "usd": 0.21,
         "low": 0.04,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.22,
+        "low": 0.04,
+        "printing": "Foil"
       }
     },
     "124": {
@@ -19622,6 +20242,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.04,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.04,
         "printing": "Normal"
@@ -19782,6 +20407,11 @@
         "usd": 0.3,
         "low": 0.06,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.28,
+        "low": 0.06,
+        "printing": "Normal"
       }
     },
     "126": {
@@ -19936,6 +20566,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.65,
+        "low": 0.49,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.65,
         "low": 0.49,
         "printing": "Foil"
@@ -20096,6 +20731,11 @@
         "usd": 0.07,
         "low": 0.01,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.07,
+        "low": 0.01,
+        "printing": "Normal"
       }
     },
     "128": {
@@ -20250,6 +20890,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.18,
+        "low": 0.01,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.18,
         "low": 0.01,
         "printing": "Foil"
@@ -20410,6 +21055,11 @@
         "usd": 0.18,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.17,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "130": {
@@ -20564,6 +21214,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.11,
+        "low": 0.02,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.11,
         "low": 0.02,
         "printing": "Normal"
@@ -20724,6 +21379,11 @@
         "usd": 0.13,
         "low": 0.04,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.04,
+        "printing": "Normal"
       }
     },
     "132": {
@@ -20878,6 +21538,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.1,
+        "low": 0.05,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.1,
         "low": 0.05,
         "printing": "Normal"
@@ -21038,6 +21703,11 @@
         "usd": 0.18,
         "low": 0.09,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.16,
+        "low": 0.09,
+        "printing": "Normal"
       }
     },
     "134": {
@@ -21195,6 +21865,11 @@
         "usd": 0.31,
         "low": 0.14,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 0.28,
+        "low": 0.14,
+        "printing": "Foil"
       }
     },
     "135": {
@@ -21349,6 +22024,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 0.3,
+        "low": 0.19,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 0.3,
         "low": 0.19,
         "printing": "Foil"
@@ -21509,6 +22189,11 @@
         "usd": 0.12,
         "low": 0.05,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.12,
+        "low": 0.05,
+        "printing": "Normal"
       }
     },
     "137": {
@@ -21664,6 +22349,11 @@
       },
       "2026-12-30": {
         "usd": 0.12,
+        "low": 0.04,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
         "low": 0.04,
         "printing": "Normal"
       }
@@ -21823,6 +22513,11 @@
         "usd": 5.97,
         "low": 3.99,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 6.1,
+        "low": 3.99,
+        "printing": "Foil"
       }
     },
     "139": {
@@ -21977,6 +22672,11 @@
         "printing": "Normal"
       },
       "2026-12-30": {
+        "usd": 0.13,
+        "low": 0.03,
+        "printing": "Normal"
+      },
+      "2026-12-31": {
         "usd": 0.13,
         "low": 0.03,
         "printing": "Normal"
@@ -22137,6 +22837,11 @@
         "usd": 0.13,
         "low": 0.01,
         "printing": "Normal"
+      },
+      "2026-12-31": {
+        "usd": 0.13,
+        "low": 0.01,
+        "printing": "Normal"
       }
     },
     "141": {
@@ -22292,6 +22997,11 @@
       },
       "2026-12-30": {
         "usd": 79.06,
+        "low": 66.5,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 78.26,
         "low": 66.5,
         "printing": "Foil"
       }
@@ -22451,6 +23161,11 @@
         "usd": 30.14,
         "low": 22.32,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 29.8,
+        "low": 22.32,
+        "printing": "Foil"
       }
     },
     "143": {
@@ -22608,6 +23323,11 @@
         "usd": 20.9,
         "low": 20.34,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 20.79,
+        "low": 20.4,
+        "printing": "Foil"
       }
     },
     "144": {
@@ -22763,6 +23483,11 @@
       },
       "2026-12-30": {
         "usd": 74.66,
+        "low": 69.99,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 74.26,
         "low": 69.99,
         "printing": "Foil"
       }
@@ -22922,6 +23647,11 @@
         "usd": 26.43,
         "low": 25.2,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 26.44,
+        "low": 25.2,
+        "printing": "Foil"
       }
     },
     "146": {
@@ -23077,6 +23807,11 @@
       },
       "2026-12-30": {
         "usd": 38.14,
+        "low": 29.07,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 37.14,
         "low": 29.07,
         "printing": "Foil"
       }
@@ -23236,6 +23971,11 @@
         "usd": 23.43,
         "low": 22.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 23.4,
+        "low": 22.0,
+        "printing": "Foil"
       }
     },
     "148": {
@@ -23393,6 +24133,11 @@
         "usd": 57.28,
         "low": 56.09,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 57.22,
+        "low": 56.36,
+        "printing": "Foil"
       }
     },
     "149": {
@@ -23548,6 +24293,11 @@
       },
       "2026-12-30": {
         "usd": 42.47,
+        "low": 38.0,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 42.35,
         "low": 38.0,
         "printing": "Foil"
       }
@@ -23707,6 +24457,11 @@
         "usd": 28.17,
         "low": 22.5,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 27.62,
+        "low": 22.99,
+        "printing": "Foil"
       }
     },
     "151": {
@@ -23864,6 +24619,11 @@
         "usd": 73.01,
         "low": 68.95,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 72.46,
+        "low": 69.0,
+        "printing": "Foil"
       }
     },
     "152": {
@@ -24019,6 +24779,11 @@
       },
       "2026-12-30": {
         "usd": 44.06,
+        "low": 42.4,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 44.16,
         "low": 42.4,
         "printing": "Foil"
       }
@@ -24178,6 +24943,11 @@
         "usd": 33.91,
         "low": 33.77,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 33.98,
+        "low": 34.0,
+        "printing": "Foil"
       }
     },
     "154": {
@@ -24332,6 +25102,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 78.23,
+        "low": 65.0,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 78.23,
         "low": 65.0,
         "printing": "Foil"
@@ -24492,6 +25267,11 @@
         "usd": 86.17,
         "low": 82.68,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 86.17,
+        "low": 82.68,
+        "printing": "Foil"
       }
     },
     "156": {
@@ -24648,6 +25428,11 @@
       "2026-12-30": {
         "usd": 41.2,
         "low": 37.95,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 39.98,
+        "low": 37.92,
         "printing": "Foil"
       }
     },
@@ -24806,6 +25591,11 @@
         "usd": 92.34,
         "low": 80.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 91.72,
+        "low": 74.49,
+        "printing": "Foil"
       }
     },
     "158": {
@@ -24962,6 +25752,11 @@
       "2026-12-30": {
         "usd": 28.62,
         "low": 24.99,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 28.22,
+        "low": 24.5,
         "printing": "Foil"
       }
     },
@@ -25120,6 +25915,11 @@
         "usd": 26.01,
         "low": 24.39,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 26.01,
+        "low": 23.44,
+        "printing": "Foil"
       }
     },
     "160": {
@@ -25276,6 +26076,11 @@
       "2026-12-30": {
         "usd": 8.32,
         "low": 7.75,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 8.32,
+        "low": 7.74,
         "printing": "Foil"
       }
     },
@@ -25434,6 +26239,11 @@
         "usd": 7.62,
         "low": 6.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 7.63,
+        "low": 6.0,
+        "printing": "Foil"
       }
     },
     "162": {
@@ -25588,6 +26398,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 10.67,
+        "low": 8.98,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 10.67,
         "low": 8.98,
         "printing": "Foil"
@@ -25748,6 +26563,11 @@
         "usd": 12.39,
         "low": 10.38,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 12.39,
+        "low": 10.38,
+        "printing": "Foil"
       }
     },
     "164": {
@@ -25905,6 +26725,11 @@
         "usd": 4.93,
         "low": 4.77,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 4.93,
+        "low": 4.0,
+        "printing": "Foil"
       }
     },
     "165": {
@@ -26060,6 +26885,11 @@
       },
       "2026-12-30": {
         "usd": 16.26,
+        "low": 13.08,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 15.98,
         "low": 13.08,
         "printing": "Foil"
       }
@@ -26219,6 +27049,11 @@
         "usd": 9.22,
         "low": 7.68,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 9.2,
+        "low": 7.68,
+        "printing": "Foil"
       }
     },
     "167": {
@@ -26375,6 +27210,11 @@
       "2026-12-30": {
         "usd": 14.82,
         "low": 13.38,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 14.83,
+        "low": 12.99,
         "printing": "Foil"
       }
     },
@@ -26533,6 +27373,11 @@
         "usd": 365.66,
         "low": 245.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 355.82,
+        "low": 240.0,
+        "printing": "Foil"
       }
     },
     "169": {
@@ -26688,6 +27533,11 @@
       },
       "2026-12-30": {
         "usd": 372.13,
+        "low": 279.0,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 363.33,
         "low": 279.0,
         "printing": "Foil"
       }
@@ -26847,6 +27697,11 @@
         "usd": 436.9,
         "low": 245.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 436.9,
+        "low": 240.0,
+        "printing": "Foil"
       }
     },
     "171": {
@@ -27001,6 +27856,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 235.41,
+        "low": 159.0,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 235.41,
         "low": 159.0,
         "printing": "Foil"
@@ -27161,6 +28021,11 @@
         "usd": 1.95,
         "low": 1.47,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 1.97,
+        "low": 1.47,
+        "printing": "Foil"
       }
     },
     "T002": {
@@ -27318,6 +28183,11 @@
         "usd": 6.58,
         "low": 4.99,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 6.37,
+        "low": 5.0,
+        "printing": "Foil"
       }
     },
     "T003": {
@@ -27473,6 +28343,11 @@
       },
       "2026-12-30": {
         "usd": 2.74,
+        "low": 2.49,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 2.71,
         "low": 2.49,
         "printing": "Foil"
       }
@@ -27632,6 +28507,11 @@
         "usd": 2.48,
         "low": 2.0,
         "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 2.47,
+        "low": 2.0,
+        "printing": "Foil"
       }
     },
     "T005": {
@@ -27786,6 +28666,11 @@
         "printing": "Foil"
       },
       "2026-12-30": {
+        "usd": 8.4,
+        "low": 7.79,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
         "usd": 8.4,
         "low": 7.79,
         "printing": "Foil"
@@ -27944,6 +28829,11 @@
       },
       "2026-12-30": {
         "usd": 5.97,
+        "low": 4.99,
+        "printing": "Foil"
+      },
+      "2026-12-31": {
+        "usd": 5.98,
         "low": 4.99,
         "printing": "Foil"
       }
